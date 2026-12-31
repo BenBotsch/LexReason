@@ -416,6 +416,119 @@ def test_financing_needs_the_day_of_the_contract(sale: Case) -> None:
             assert (selection.reason_code, selection.question) == (reason, CONTRACT)
 
 
+SECTION_434 = "bgb/par-434"
+START = date(2026, 7, 31)
+END = date(2027, 12, 31)
+BUYER, SELLER = FactKey.BUYER_STATUS, FactKey.SELLER_STATUS
+
+
+def parties(case: Case, buyer: str | None, seller: str | None) -> Case:
+    values = {BUYER: buyer, SELLER: seller}
+    facts = tuple(
+        replace(
+            fact,
+            value=values[fact.key],
+            state=FactState.UNKNOWN if values[fact.key] is None else FactState.REPORTED,
+        )
+        if fact.key in values
+        else fact
+        for fact in case.facts
+    )
+    return replace(case, facts=facts)
+
+
+def select_434(case: Case, provision: str = SECTION_434, key: FactKey = CONTRACT) -> Selection:
+    versions = tuple(replace(item, provision=provision) for item in (CURRENT, FORMER))
+    return select(case, *RECORDS, versions=versions, key=key, provision=provision)
+
+
+def test_contract_between_businesses_abstains(sale: Case) -> None:
+    case = dated(parties(sale, "business", "business"), START)
+    for part in ("", "/abs-3", "/abs-3/satz-2"):
+        assert select_434(case, SECTION_434 + part) == Selection(
+            CONTRACT,
+            FactState.REPORTED,
+            None,
+            Reason.PARTLY_APPLICABLE_VERSION,
+            CURRENT.evidence_ids,
+        )
+    assert select_434(case).question is None
+    # Neither an earlier reason nor the check of the financing is replaced.
+    selection = select(case, *RECORDS, versions=(), provision=SECTION_434)
+    assert selection.reason_code is Reason.MISSING_VERSION
+    assert select_434(financed(case, True)).reason_code is Reason.FINANCED_PURCHASE
+
+
+def test_repairability_on_the_key_dates(sale: Case) -> None:
+    case = parties(sale, "business", "business")
+    for day in (START, END):
+        assert select_434(dated(case, day)).reason_code is Reason.PARTLY_APPLICABLE_VERSION
+    after = select_434(dated(case, END + timedelta(days=1)))
+    assert after.version_id == "fictional-current"
+    # The rule for the first sentence decides about the day before.
+    before = select_434(dated(case, START - timedelta(days=1)))
+    assert (before.version_id, before.rule_id) == ("fictional-current", REPAIR.id)
+
+
+def test_consumer_is_not_affected(sale: Case) -> None:
+    for buyer, seller in (
+        ("consumer", "business"),
+        ("business", "consumer"),
+        ("consumer", None),
+        (None, "consumer"),
+    ):
+        case = dated(parties(sale, buyer, seller), START)
+        assert select_434(case).version_id == "fictional-current"
+
+
+def test_unknown_status_asks(sale: Case) -> None:
+    case = dated(sale, START)
+    businesses = parties(case, "business", "business")
+    for changed, question in (
+        (parties(case, None, "business"), BUYER),
+        (parties(case, "business", None), SELLER),
+        (parties(case, None, None), BUYER),
+        (replace(businesses, disputed=(BUYER,)), BUYER),
+        (replace(businesses, disputed=(SELLER,)), SELLER),
+        (replace(parties(case, "consumer", "business"), disputed=(BUYER,)), BUYER),
+    ):
+        selection = select_434(changed)
+        assert (selection.reason_code, selection.question) == (Reason.UNKNOWN_STATUS, question)
+        assert selection.date_key is CONTRACT
+        # The answer does not matter for a contract after the period.
+        assert select_434(dated(changed, END + timedelta(days=1))).question is None
+
+
+def test_repairability_needs_the_day_of_the_contract(sale: Case) -> None:
+    versions = (replace(CURRENT, provision=SECTION_434),)
+    for buyer in ("business", None):
+        case = dated(parties(sale, buyer, "business"), START, DELIVERY)
+        for changed, reason in (
+            (dated(case, None), Reason.UNKNOWN_DATE),
+            (replace(case, disputed=(CONTRACT,)), Reason.DISPUTED_DATE),
+        ):
+            # Without a transitional rule, the delivery alone would lead to a version.
+            selection = select(changed, versions=versions, key=DELIVERY, provision=SECTION_434)
+            assert (selection.reason_code, selection.question) == (reason, CONTRACT)
+
+
+@pytest.mark.parametrize(
+    "provision",
+    [
+        "bgb/par-434/abs-1",
+        "bgb/par-434/abs-3/satz-1",
+        "bgb/par-434/abs-3/satz-4",
+        "bgb/par-434a",
+        "bgb/par-477",
+        "bgbeg/art-434",
+        "xgb/par-434",
+    ],
+)
+def test_other_parts_of_section_434(sale: Case, provision: str) -> None:
+    case = dated(parties(sale, "business", "business"), START)
+    assert select_434(case, provision).version_id == "fictional-current"
+
+
 @pytest.mark.parametrize(
     ("law", "first", "last", "message"),
     [

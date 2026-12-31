@@ -1,6 +1,6 @@
 # ADR-015 Later start of repairability between businesses
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -38,4 +38,4 @@ A contract between businesses from this period never receives a version of the w
 
 ## Origin
 
-The provision is not part of the guide. The addresses, the reasons and the order of the check are new assumptions, and the maintainer has not confirmed them yet.
+The provision is not part of the guide. The addresses, the reasons and the order of the check were new assumptions, and the maintainer accepted them on 2026-12-31.

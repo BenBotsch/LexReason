@@ -2,7 +2,7 @@
 id: LX-01-12
 title: "Later start of repairability between businesses"
 epic: LX-01
-status: idea
+status: done
 priority: p1
 owner: unassigned
 depends_on: [LX-01-11]
@@ -37,13 +37,13 @@ The limits of the epic apply as well.
 
 ## Acceptance
 
-- [ ] A contract between businesses from 31 July 2026 up to and including 31 December 2027 leads to `partly_applicable_version` where a version of an affected address would otherwise be selected
-- [ ] A contract of 30 July 2026 and a contract of 1 January 2028 are selected as before
-- [ ] A contract with a party that is certainly a consumer is selected as before
-- [ ] An unknown or disputed status leads to `unknown_status` and a question if the answer matters
-- [ ] An unknown or disputed day of the contract leads to a question for this day if the answer matters
-- [ ] Other addresses in § 434 BGB are selected as before
-- [ ] The digest of the pilot, the gold label and both reports are unchanged
+- [x] A contract between businesses from 31 July 2026 up to and including 31 December 2027 leads to `partly_applicable_version` where a version of an affected address would otherwise be selected
+- [x] A contract of 30 July 2026 and a contract of 1 January 2028 are selected as before
+- [x] A contract with a party that is certainly a consumer is selected as before
+- [x] An unknown or disputed status leads to `unknown_status` and a question if the answer matters
+- [x] An unknown or disputed day of the contract leads to a question for this day if the answer matters
+- [x] Other addresses in § 434 BGB are selected as before
+- [x] The digest of the pilot, the gold label and both reports are unchanged
 
 The [definition of done](../definition-of-done.md) applies as well.
 
@@ -72,3 +72,5 @@ Art. 229 § 72 sentence 2 EGBGB and § 434 (3) sentence 2 BGB in the confirmed c
 ## History
 
 - 2026-12-31: Planned at the request of the maintainer after reading both provisions in the confirmed copies. The feature stays an idea until ADR-015 is accepted. No implementation and no measurement yet.
+- 2026-12-31: The maintainer accepted ADR-015. Added the check and both reasons. A selection now names an open fact that is not a date in `open_fact`, and the question about the financing uses the same field.
+- 2026-12-31: The tests named above pass, and the digest of the pilot, the gold label and both reports are unchanged. All versions in the tests are fictional. Nothing was measured, and no lawyer reviewed the check. The definition of done asks for no demo, model card or hardware here, because the feature adds no demo, model or measurement. The tests ran on Windows only, and the run on Linux follows in CI after a push.

@@ -21,7 +21,7 @@ Select the version of a norm that applies to the case date, or abstain with a re
 | [LX-01-09](features/LX-01-09-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | done | p0 | LX-01-04 |
 | [LX-01-10](features/LX-01-10-federal-law-gazette.md) | Connector for the Federal Law Gazette | blocked | p1 | LX-01-02 |
 | [LX-01-11](features/LX-01-11-financed-purchases.md) | Financed purchases in the case file | done | p1 | LX-01-09 |
-| [LX-01-12](features/LX-01-12-repairability-between-businesses.md) | Later start of repairability between businesses | idea | p1 | LX-01-11 |
+| [LX-01-12](features/LX-01-12-repairability-between-businesses.md) | Later start of repairability between businesses | done | p1 | LX-01-11 |
 
 ## [LX-02](epics/LX-02-retrieval-ladder.md) Retrieval ladder from L0 to L5
 

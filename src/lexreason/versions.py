@@ -31,6 +31,8 @@ class Reason(StrEnum):
     CONFLICTING_RULES = "conflicting_rules"
     UNKNOWN_FINANCING = "unknown_financing"
     FINANCED_PURCHASE = "financed_purchase"
+    UNKNOWN_STATUS = "unknown_status"
+    PARTLY_APPLICABLE_VERSION = "partly_applicable_version"
 
 
 _QUESTIONS = frozenset({Reason.UNKNOWN_DATE, Reason.DISPUTED_DATE})
@@ -39,6 +41,12 @@ _QUESTIONS = frozenset({Reason.UNKNOWN_DATE, Reason.DISPUTED_DATE})
 # order with § 72 is open, so no version is selected for them.
 _CREDIT_REFORM = date(2026, 11, 20)
 _CREDIT_LAWS = frozenset({"bgb", "bgbeg"})
+
+# Art. 229 § 72 sentence 2 EGBGB: between businesses, repairability in § 434 (3) sentence 2 BGB
+# counts only after the last of these days. The addresses are those that contain the sentence.
+_REPAIRABILITY_FIRST = date(2026, 7, 31)
+_REPAIRABILITY_LAST = date(2027, 12, 31)
+_REPAIRABILITY = frozenset({"bgb/par-434", "bgb/par-434/abs-3", "bgb/par-434/abs-3/satz-2"})
 
 
 @dataclass(frozen=True, slots=True)
@@ -109,6 +117,7 @@ class Selection:
         reason_code: Reason for the abstention, or `None`.
         evidence_ids: Evidence for the intervals that led to the result.
         rule_id: Transitional rule that led to the result, or `None`.
+        open_fact: Unknown or disputed fact other than a date that led to the abstention.
     """
 
     date_key: FactKey
@@ -117,6 +126,7 @@ class Selection:
     reason_code: Reason | None = None
     evidence_ids: frozenset[EvidenceId] = frozenset()
     rule_id: str | None = None
+    open_fact: FactKey | None = None
 
     def __post_init__(self) -> None:
         if (self.version_id is None) == (self.reason_code is None):
@@ -125,9 +135,7 @@ class Selection:
     @property
     def question(self) -> FactKey | None:
         """The fact to ask for, or `None` if an answer would not change the result."""
-        if self.reason_code is Reason.UNKNOWN_FINANCING:
-            return FactKey.FINANCED
-        return self.date_key if self.reason_code in _QUESTIONS else None
+        return self.date_key if self.reason_code in _QUESTIONS else self.open_fact
 
 
 def select_version(  # noqa: PLR0913
@@ -145,7 +153,9 @@ def select_version(  # noqa: PLR0913
     Transitional rules are examined first, in the order of their priority. The day of the
     fact is compared with the periods of validity only if no rule applies. A version of the BGB
     or the EGBGB is withheld at the end if the purchase was or may have been financed and the
-    contract is not known to be from 20 November 2026 or later.
+    contract is not known to be from 20 November 2026 or later. A version that contains § 434 (3)
+    sentence 2 BGB is withheld if the contract is or may be one between businesses from 31 July
+    2026 up to and including 31 December 2027.
 
     Args:
         case: Case file.
@@ -234,9 +244,11 @@ def _by_validity(  # noqa: PLR0913, PLR0917
     if reviewed[0].snapshot not in active:
         reason = Reason.MISSING_SOURCE if rule is None else Reason.MISSING_HISTORICAL_SOURCE
         return _abstain(case, key, reason, reviewed, rule)
-    withheld = _financing(case, key, reviewed[0].provision)
-    if withheld is not None:
-        return _abstain(case, *withheld, reviewed, rule)
+    for check in (_financing, _repairability):
+        withheld = check(case, key, reviewed[0].provision)
+        if withheld is not None:
+            decisive, reason, open_fact = withheld
+            return _abstain(case, decisive, reason, reviewed, rule, open_fact)
     return Selection(
         date_key=key,
         date_state=case.fact(key).state,
@@ -246,7 +258,11 @@ def _by_validity(  # noqa: PLR0913, PLR0917
     )
 
 
-def _financing(case: Case, key: FactKey, provision: str) -> tuple[FactKey, Reason] | None:
+# Decisive date, reason and the open fact, if it is not this date.
+type _Withheld = tuple[FactKey, Reason, FactKey | None]
+
+
+def _financing(case: Case, key: FactKey, provision: str) -> _Withheld | None:
     """Return why a version must not be used while the order of §§ 71 and 72 is open."""
     financed = case.fact(FactKey.FINANCED).value
     disputed = FactKey.FINANCED in case.disputed
@@ -255,20 +271,40 @@ def _financing(case: Case, key: FactKey, provision: str) -> tuple[FactKey, Reaso
         return None
     day = _day_of(case, FactKey.CONTRACT_DATE)
     if isinstance(day, Reason):
-        return FactKey.CONTRACT_DATE, day
+        return FactKey.CONTRACT_DATE, day, None
     if day >= _CREDIT_REFORM:
         return None
     if financed is None or disputed:
-        return key, Reason.UNKNOWN_FINANCING
-    return key, Reason.FINANCED_PURCHASE
+        return key, Reason.UNKNOWN_FINANCING, FactKey.FINANCED
+    return key, Reason.FINANCED_PURCHASE, None
 
 
-def _abstain(
+def _repairability(case: Case, key: FactKey, provision: str) -> _Withheld | None:
+    """Return why a version must not be used while one of its sentences may not fully apply."""
+    if provision not in _REPAIRABILITY:
+        return None
+    parties = (FactKey.BUYER_STATUS, FactKey.SELLER_STATUS)
+    certain = {name: case.fact(name).value for name in parties if name not in case.disputed}
+    if "consumer" in certain.values():
+        return None
+    day = _day_of(case, FactKey.CONTRACT_DATE)
+    if isinstance(day, Reason):
+        return FactKey.CONTRACT_DATE, day, None
+    if not _REPAIRABILITY_FIRST <= day <= _REPAIRABILITY_LAST:
+        return None
+    for name in parties:
+        if certain.get(name) is None:
+            return key, Reason.UNKNOWN_STATUS, name
+    return key, Reason.PARTLY_APPLICABLE_VERSION, None
+
+
+def _abstain(  # noqa: PLR0913, PLR0917
     case: Case,
     key: FactKey,
     reason: Reason,
     found: Iterable[Version] = (),
     rule: TransitionalRule | None = None,
+    open_fact: FactKey | None = None,
 ) -> Selection:
     return Selection(
         date_key=key,
@@ -276,4 +312,5 @@ def _abstain(
         reason_code=reason,
         evidence_ids=frozenset(id_ for version in found for id_ in version.evidence_ids),
         rule_id=None if rule is None else rule.id,
+        open_fact=open_fact,
     )
