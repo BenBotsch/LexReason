@@ -17,4 +17,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-011](ADR-011-passage-links.md) | Links from explicit references only | accepted |
 | [ADR-012](ADR-012-robustness-cases.md) | Later statements and separate difficult cases | accepted |
 | [ADR-013](ADR-013-first-further-source.md) | Federal Law Gazette as the first further source | accepted |
-| [ADR-014](ADR-014-financed-purchases.md) | Financed purchases in the case file | proposed |
+| [ADR-014](ADR-014-financed-purchases.md) | Financed purchases in the case file | accepted |

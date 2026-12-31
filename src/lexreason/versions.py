@@ -29,9 +29,16 @@ class Reason(StrEnum):
     MISSING_HISTORICAL_SOURCE = "missing_historical_source"
     UNREVIEWED_RULE = "unreviewed_rule"
     CONFLICTING_RULES = "conflicting_rules"
+    UNKNOWN_FINANCING = "unknown_financing"
+    FINANCED_PURCHASE = "financed_purchase"
 
 
 _QUESTIONS = frozenset({Reason.UNKNOWN_DATE, Reason.DISPUTED_DATE})
+
+# Art. 229 § 71 EGBGB keeps the earlier law for linked purchases from before this day. Its
+# order with § 72 is open, so no version is selected for them.
+_CREDIT_REFORM = date(2026, 11, 20)
+_CREDIT_LAWS = frozenset({"bgb", "bgbeg"})
 
 
 @dataclass(frozen=True, slots=True)
@@ -118,6 +125,8 @@ class Selection:
     @property
     def question(self) -> FactKey | None:
         """The fact to ask for, or `None` if an answer would not change the result."""
+        if self.reason_code is Reason.UNKNOWN_FINANCING:
+            return FactKey.FINANCED
         return self.date_key if self.reason_code in _QUESTIONS else None
 
 
@@ -134,7 +143,9 @@ def select_version(  # noqa: PLR0913
     """Select the version of a provision that applies to a case.
 
     Transitional rules are examined first, in the order of their priority. The day of the
-    fact is compared with the periods of validity only if no rule applies.
+    fact is compared with the periods of validity only if no rule applies. A version of the BGB
+    or the EGBGB is withheld at the end if the purchase was or may have been financed and the
+    contract is not known to be from 20 November 2026 or later.
 
     Args:
         case: Case file.
@@ -223,6 +234,9 @@ def _by_validity(  # noqa: PLR0913, PLR0917
     if reviewed[0].snapshot not in active:
         reason = Reason.MISSING_SOURCE if rule is None else Reason.MISSING_HISTORICAL_SOURCE
         return _abstain(case, key, reason, reviewed, rule)
+    withheld = _financing(case, key, reviewed[0].provision)
+    if withheld is not None:
+        return _abstain(case, *withheld, reviewed, rule)
     return Selection(
         date_key=key,
         date_state=case.fact(key).state,
@@ -230,6 +244,23 @@ def _by_validity(  # noqa: PLR0913, PLR0917
         evidence_ids=reviewed[0].evidence_ids,
         rule_id=None if rule is None else rule.id,
     )
+
+
+def _financing(case: Case, key: FactKey, provision: str) -> tuple[FactKey, Reason] | None:
+    """Return why a version must not be used while the order of §§ 71 and 72 is open."""
+    financed = case.fact(FactKey.FINANCED).value
+    disputed = FactKey.FINANCED in case.disputed
+    law = provision.split("/", maxsplit=1)[0]
+    if law not in _CREDIT_LAWS or (financed is False and not disputed):
+        return None
+    day = _day_of(case, FactKey.CONTRACT_DATE)
+    if isinstance(day, Reason):
+        return FactKey.CONTRACT_DATE, day
+    if day >= _CREDIT_REFORM:
+        return None
+    if financed is None or disputed:
+        return key, Reason.UNKNOWN_FINANCING
+    return key, Reason.FINANCED_PURCHASE
 
 
 def _abstain(

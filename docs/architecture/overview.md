@@ -50,7 +50,7 @@ flowchart TD
 
 [sale-017.json](../../data/synthetic_examples/sale-017.json) shows the input format, and `lexreason.case` reads and checks it. The case file separates parties and roles, consumer and business status, new goods, conclusion of the contract, transfer of risk, appearance of the defect, communication, disputed points, goals, evidence and missing documents. A delivery date is not automatically a legally verified transfer of risk. No deadline is calculated while the relevant event is unclear.
 
-Each fact has a source and one of the states `reported`, `verified` and `unknown`. All facts have to be listed, so a gap is visible in the file. `Case.verified_day` returns a date only if exactly this fact was verified, and it never falls back to another date. `lexreason.pilot` builds the date variants of the [temporal pilot](../adr/ADR-004-temporal-pilot.md) and checks its split.
+Each fact has a source and one of the states `reported`, `verified` and `unknown`. All facts have to be listed, so a gap is visible in the file. `Case.verified_day` returns a date only if exactly this fact was verified, and it never falls back to another date. The format `legal-case@2` adds whether the purchase was financed, and [ADR-014](../adr/ADR-014-financed-purchases.md) describes how the selection uses this fact. `lexreason.pilot` builds the date variants of the [temporal pilot](../adr/ADR-004-temporal-pilot.md) and checks its split.
 
 ## Source pipeline
 

@@ -1,6 +1,6 @@
 # ADR-014 Financed purchases in the case file
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -36,4 +36,4 @@ A financed purchase from before the key date never receives a version, even if b
 
 ## Origin
 
-[ADR-009](ADR-009-sections-in-the-scope.md) names the gap. The fact, the second format and the order of the check are new assumptions, and the maintainer has not confirmed them yet.
+[ADR-009](ADR-009-sections-in-the-scope.md) names the gap. The fact, the second format and the order of the check were new assumptions, and the maintainer accepted them on 2026-12-31.

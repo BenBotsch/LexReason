@@ -199,3 +199,10 @@ def test_file_name_has_to_match(tmp_path: Path) -> None:
     (tmp_path / "other.json").write_text(text, encoding="utf-8")
     with pytest.raises(ValueError, match=r"other\.json: .*file name"):
         load_cases(tmp_path)
+
+
+def test_statement_about_a_fact_that_the_format_lacks() -> None:
+    item = CASES["contradiction-01"]
+    financed = Fact(FactKey.FINANCED, True, FactState.REPORTED, "answer-11")
+    with pytest.raises(ValueError, match="the format of the case lacks this fact"):
+        replace(item, statements=(*item.statements, financed))

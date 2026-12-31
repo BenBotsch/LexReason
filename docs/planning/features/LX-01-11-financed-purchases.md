@@ -2,7 +2,7 @@
 id: LX-01-11
 title: "Financed purchases in the case file"
 epic: LX-01
-status: idea
+status: done
 priority: p1
 owner: unassigned
 depends_on: [LX-01-09]
@@ -36,11 +36,11 @@ The limits of the epic apply as well.
 
 ## Acceptance
 
-- [ ] A financed purchase from before 20 November 2026 leads to `financed_purchase` where a version would otherwise be selected
-- [ ] An unknown or disputed answer leads to `unknown_financing` and to a question for the fact
-- [ ] A purchase that was not financed and a contract from 20 November 2026 are selected as before
-- [ ] A file in `legal-case@1` is read and written without a change
-- [ ] The digest of the pilot, the gold label and both reports are unchanged
+- [x] A financed purchase from before 20 November 2026 leads to `financed_purchase` where a version would otherwise be selected
+- [x] An unknown or disputed answer leads to `unknown_financing` and to a question for the fact
+- [x] A purchase that was not financed and a contract from 20 November 2026 are selected as before
+- [x] A file in `legal-case@1` is read and written without a change
+- [x] The digest of the pilot, the gold label and both reports are unchanged
 
 The [definition of done](../definition-of-done.md) applies as well.
 
@@ -68,3 +68,5 @@ Art. 229 §§ 71 and 72 EGBGB in the confirmed copy. The guide does not mention 
 ## History
 
 - 2026-12-31: Planned at the request of the maintainer. The feature stays an idea until ADR-014 is accepted. No implementation and no measurement yet.
+- 2026-12-31: The maintainer accepted ADR-014. Added the fact, the format `legal-case@2` and the check. A case is written in the format that follows from its facts, and a file whose format and facts differ is rejected. If the day of the contract is unknown or disputed and another date decides, the selection asks for the contract first, unless the purchase is known not to be financed. ADR-014 does not mention this case. `robustness-case@1` rejects a later statement about a fact that its case file lacks.
+- 2026-12-31: The tests named above pass, and the digest of the pilot, the gold label and both reports are unchanged. All versions in the tests are fictional. Nothing was measured, and no lawyer reviewed the check. The definition of done asks for no demo, model card or hardware here, because the feature adds no demo, model or measurement.

@@ -6,7 +6,7 @@ from typing import Any
 
 import pytest
 
-from lexreason import Case, FactKey
+from lexreason import Case, FactKey, FactState
 from lexreason.case import read_json
 
 EXAMPLE = Path(__file__).resolve().parent.parent / "data/synthetic_examples/sale-017.json"
@@ -27,8 +27,38 @@ def verify(data: dict[str, Any], key: str) -> None:
     fact(data, key)["state"] = "verified"
 
 
-def test_example_survives_a_round_trip(data: dict[str, Any]) -> None:
-    assert Case.from_json(data).to_json() == data
+FINANCED = {"key": "financed", "value": True, "state": "reported", "source": "answer-10"}
+
+
+def test_case_format_1_round_trip(data: dict[str, Any]) -> None:
+    case = Case.from_json(data)
+    assert data["schema"] == "legal-case@1"
+    assert case.to_json() == data
+    # The missing fact counts as unknown and is not written.
+    assert case.fact(FactKey.FINANCED).state is FactState.UNKNOWN
+
+
+@pytest.mark.parametrize("value", [True, False, None])
+def test_case_format_2_round_trip(data: dict[str, Any], value: bool | None) -> None:
+    state = "unknown" if value is None else "reported"
+    data["schema"] = "legal-case@2"
+    data["facts"].append({**FINANCED, "value": value, "state": state})
+    case = Case.from_json(data)
+    assert case.to_json() == data
+    assert case.fact(FactKey.FINANCED).value is value
+
+
+def test_the_format_and_the_facts_have_to_fit(data: dict[str, Any]) -> None:
+    with pytest.raises(ValueError, match="do not fit the format legal-case@2"):
+        Case.from_json({**data, "schema": "legal-case@2"})
+    with pytest.raises(ValueError, match="a disputed fact has no entry"):
+        Case.from_json({**data, "disputed": ["financed"]})
+    data["facts"].append(FINANCED)
+    with pytest.raises(ValueError, match="do not fit the format legal-case@1"):
+        Case.from_json(data)
+    data["facts"][-1] = {**FINANCED, "value": "yes"}
+    with pytest.raises(ValueError, match="financed: invalid value"):
+        Case.from_json({**data, "schema": "legal-case@2"})
 
 
 def test_dates_remain_distinct(data: dict[str, Any]) -> None:
@@ -121,7 +151,7 @@ def test_messages_and_documents_can_be_sources(data: dict[str, Any]) -> None:
 @pytest.mark.parametrize(
     "changes",
     [
-        {"schema": "legal-case@2"},
+        {"schema": "legal-case@3"},
         {"case_id": "Sale 17"},
         {"family": ""},
         {"jurisdiction": "Germany"},

@@ -13,7 +13,9 @@ from typing import Any, Self
 
 from bb_contracts import CalendarDay, CaseId, GroupId
 
-SCHEMA = "legal-case@1"
+# The second format adds the fact `financed`. The pilot stays in the first one.
+SCHEMA_1 = "legal-case@1"
+SCHEMA_2 = "legal-case@2"
 
 # Address of a provision, such as `bgb/par-477`, or the name of a record.
 ADDRESS = re.compile(r"(?=.{1,128}$)[a-z0-9]+(?:[/-][a-z0-9]+)*")
@@ -44,7 +46,12 @@ class Goal(StrEnum):
 
 
 class FactKey(StrEnum):
-    """Facts that every case file has to address."""
+    """Facts that every case file has to address.
+
+    `financed` states whether the price is paid wholly or partly with a loan or in
+    instalments, and only `legal-case@2` contains it. It does not say whether the contracts
+    are linked under § 358 (3) BGB.
+    """
 
     BUYER_STATUS = "buyer_status"
     SELLER_STATUS = "seller_status"
@@ -55,6 +62,7 @@ class FactKey(StrEnum):
     DEFECT = "defect"
     DEFECT_APPEARANCE_DATE = "defect_appearance_date"
     DEFECT_CAUSE = "defect_cause"
+    FINANCED = "financed"
 
 
 class FactState(StrEnum):
@@ -81,6 +89,7 @@ DATES = frozenset(
     }
 )
 _STATUS = frozenset({FactKey.BUYER_STATUS, FactKey.SELLER_STATUS})
+_FLAGS = frozenset({FactKey.NEW_GOODS, FactKey.FINANCED})
 
 
 @dataclass(frozen=True, slots=True)
@@ -106,7 +115,7 @@ class Fact:
             return
         if self.key in DATES:
             valid = type(self.value) is date
-        elif self.key is FactKey.NEW_GOODS:
+        elif self.key in _FLAGS:
             valid = isinstance(self.value, bool)
         elif self.key in _STATUS:
             valid = self.value in ("consumer", "business")
@@ -220,7 +229,7 @@ class Case:
         jurisdiction: Legal system, for example `DE`.
         goals: What the buyer wants.
         parties: Exactly one buyer and one seller.
-        facts: One entry for each `FactKey`.
+        facts: One entry for each `FactKey`. Without `financed`, the format is `legal-case@1`.
         communication: Messages between the parties in the given order.
         evidence: Documents that are available.
         missing_documents: Kinds of documents that nobody has provided yet.
@@ -246,8 +255,12 @@ class Case:
             raise ValueError("a case needs at least one goal")
         if sorted(party.role for party in self.parties) != sorted(Role):
             raise ValueError("a case needs exactly one buyer and one seller")
-        if sorted(fact.key for fact in self.facts) != sorted(FactKey):
+        keys = [fact.key for fact in self.facts]
+        expected = [key for key in FactKey if key is not FactKey.FINANCED or key in keys]
+        if sorted(keys) != sorted(expected):
             raise ValueError("a case needs exactly one entry for each fact, unknown ones included")
+        if not set(keys).issuperset(self.disputed):
+            raise ValueError("a disputed fact has no entry")
         records = [message.id for message in self.communication]
         records += [item.id for item in self.evidence]
         for name, items in (
@@ -285,9 +298,18 @@ class Case:
         ):
             raise ValueError("a delivery record alone does not verify the transfer of risk")
 
+    @property
+    def schema(self) -> str:
+        """The format of this case file, which follows from its facts."""
+        financed = any(fact.key is FactKey.FINANCED for fact in self.facts)
+        return SCHEMA_2 if financed else SCHEMA_1
+
     def fact(self, key: FactKey) -> Fact:
-        """Return the fact with this key."""
-        return next(fact for fact in self.facts if fact.key is key)
+        """Return the fact with this key. A fact that the format lacks is unknown."""
+        for fact in self.facts:
+            if fact.key is key:
+                return fact
+        return Fact(key, None, FactState.UNKNOWN, self.schema)
 
     def verified_day(self, key: FactKey) -> CalendarDay | None:
         """Return the day of a verified date fact, or `None` if it is not verified.
@@ -340,9 +362,9 @@ class Case:
             "disputed",
             "review",
         )
-        if schema != SCHEMA:
+        if schema not in (SCHEMA_1, SCHEMA_2):
             raise ValueError(f"unsupported schema: {schema!r}")
-        return cls(
+        case = cls(
             case_id=CaseId(case_id),
             family=GroupId(family),
             jurisdiction=jurisdiction,
@@ -360,11 +382,14 @@ class Case:
             disputed=tuple(FactKey(key) for key in _list(disputed, "disputed")),
             review=ReviewState(review),
         )
+        if case.schema != schema:
+            raise ValueError(f"the facts do not fit the format {schema}")
+        return case
 
     def to_json(self) -> dict[str, object]:
         """Return the JSON form."""
         return {
-            "schema": SCHEMA,
+            "schema": self.schema,
             "case_id": str(self.case_id),
             "family": str(self.family),
             "jurisdiction": self.jurisdiction,

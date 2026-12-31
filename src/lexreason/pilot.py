@@ -22,7 +22,7 @@ from bb_contracts import (
     digest_of,
 )
 
-from lexreason.case import SCHEMA, Case, FactKey, FactState, _day, _fields, _list, read_json
+from lexreason.case import SCHEMA_1, Case, FactKey, FactState, _day, _fields, _list, read_json
 
 
 class Variant(StrEnum):
@@ -180,7 +180,7 @@ class Pilot:
             allowed_uses=frozenset({"development", "evaluation"}),
             sensitivity=Sensitivity.PUBLIC,
             group_key="family",
-            schema_rev=Reference.parse(SCHEMA),
+            schema_rev=Reference.parse(SCHEMA_1),
         )
 
     def check_split(self, split: SplitManifest) -> None:

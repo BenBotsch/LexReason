@@ -74,7 +74,10 @@ class RobustnessCase:
             raise ValueError(f"{self.date_key} is not a date")
         evidence = {item.id for item in self.case.evidence}
         sources = evidence | {message.id for message in self.case.communication}
+        keys = {fact.key for fact in self.case.facts}
         for item in self.statements:
+            if item.key not in keys:
+                raise ValueError(f"{item.key}: the format of the case lacks this fact")
             if item.state is not FactState.REPORTED:
                 raise ValueError(f"{item.key}: a later statement is always reported")
             if item.source not in sources and not _ANSWER.fullmatch(item.source):

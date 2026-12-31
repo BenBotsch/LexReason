@@ -11,7 +11,7 @@ from pathlib import Path
 import pytest
 from bb_contracts import Digest, EvidenceId, Timestamp
 
-from lexreason import Case, FactKey, FactState, ReviewState
+from lexreason import Case, Fact, FactKey, FactState, ReviewState
 from lexreason.gii import CONNECTORS
 from lexreason.pilot import Pilot, Variant
 from lexreason.snapshots import Ledger
@@ -21,6 +21,7 @@ from lexreason.versions import Reason, Selection, Version, select_version
 ROOT = Path(__file__).resolve().parent.parent
 CONTRACT = FactKey.CONTRACT_DATE
 DELIVERY = FactKey.DELIVERY_DATE
+FINANCED = FactKey.FINANCED
 PROVISION = "bgb/par-477"
 NOW = Timestamp(datetime(2027, 1, 1, tzinfo=UTC))
 LEDGERS = tuple(
@@ -58,9 +59,22 @@ FORMER = replace(
 
 
 @pytest.fixture(scope="module")
-def sale() -> Case:
+def committed() -> Case:
+    """The gold case as it is stored, in the format without the fact about the financing."""
     text = (ROOT / "data/synthetic_examples/sale-017.json").read_text(encoding="utf-8")
     return Case.from_json(json.loads(text))
+
+
+@pytest.fixture(scope="module")
+def sale(committed: Case) -> Case:
+    """The same purchase, with the statement that it was not financed."""
+    return financed(committed, False)
+
+
+def financed(case: Case, value: bool | None) -> Case:
+    state = FactState.UNKNOWN if value is None else FactState.REPORTED
+    facts = [fact for fact in case.facts if fact.key is not FINANCED]
+    return replace(case, facts=(*facts, Fact(FINANCED, value, state, "answer-10")))
 
 
 def dated(case: Case, day: date | None, key: FactKey = CONTRACT) -> Case:
@@ -85,17 +99,17 @@ def select(  # noqa: PLR0913
     )
 
 
-def test_missing_historical_source(sale: Case) -> None:
+def test_missing_historical_source(committed: Case) -> None:
     """The gold case with the committed case, rule and ledgers, and with the review."""
     data = json.loads((ROOT / "data/labels/gold-cases.json").read_text(encoding="utf-8"))
     assert data["schema"] == "temporal-label@1"
     (label,) = data["labels"]
-    assert label["case_id"] == str(sale.case_id)
-    assert date(2021, 12, 29) == sale.fact(CONTRACT).value
+    assert label["case_id"] == str(committed.case_id)
+    assert date(2021, 12, 29) == committed.fact(CONTRACT).value
     # Neither an empty corpus nor the current version may lead to another result.
     for versions in ((), (CURRENT,)):
         selection = select(
-            sale,
+            committed,
             *RECORDS,
             versions=versions,
             key=FactKey(label["date_key"]),
@@ -107,7 +121,7 @@ def test_missing_historical_source(sale: Case) -> None:
         assert selection.question is None
     # Before the review, the committed rule was not binding.
     earlier = Timestamp(RULE.known_from.moment - timedelta(microseconds=1))
-    assert select(sale, *RECORDS, time=earlier).reason_code is Reason.UNREVIEWED_RULE
+    assert select(committed, *RECORDS, time=earlier).reason_code is Reason.UNREVIEWED_RULE
 
 
 def test_documented_former_version_is_selected(sale: Case) -> None:
@@ -343,6 +357,63 @@ def test_rule_of_2022_precedes_the_rule_of_2026(sale: Case) -> None:
         assert select(dated(sale, RULE.before), *rules).rule_id == REPAIR.id
     # Without the older rule, the newer one gives no result for a contract from 2021.
     assert select(sale, REPAIR).reason_code is Reason.UNREVIEWED_RULE
+
+
+def test_financed_purchase_abstains(sale: Case) -> None:
+    case = financed(sale, True)
+    selection = select(case, *RECORDS)
+    assert selection == Selection(
+        CONTRACT,
+        FactState.REPORTED,
+        None,
+        Reason.FINANCED_PURCHASE,
+        FORMER.evidence_ids,
+        RULE.id,
+    )
+    assert selection.question is None
+    # The check does not replace an earlier reason, and it concerns two laws only.
+    selection = select(case, *RECORDS, versions=())
+    assert selection.reason_code is Reason.MISSING_HISTORICAL_SOURCE
+    for provision, version in (("bgbeg/art-1", None), ("hgb/par-1", "fictional-current")):
+        versions = (replace(CURRENT, provision=provision, valid_from=date(2018, 1, 1)),)
+        assert select(case, versions=versions, provision=provision).version_id == version
+
+
+def test_unknown_financing_asks(committed: Case, sale: Case) -> None:
+    cases = [committed, financed(sale, None)]
+    cases += [replace(financed(sale, value), disputed=(FINANCED,)) for value in (True, False)]
+    for case in cases:
+        # The question is asked for the delivery as well, and only if the answer matters.
+        for key in (CONTRACT, DELIVERY):
+            selection = select(case, key=key)
+            assert selection.version_id is None
+            assert selection.reason_code is Reason.UNKNOWN_FINANCING
+            assert selection.question is FINANCED
+        assert select(case, versions=()).question is None
+
+
+def test_financing_before_and_on_the_key_date(sale: Case) -> None:
+    reform = date(2026, 11, 20)
+    for value, reason in (
+        (True, Reason.FINANCED_PURCHASE),
+        (None, Reason.UNKNOWN_FINANCING),
+        (False, None),
+    ):
+        case = financed(sale, value)
+        assert select(dated(case, reform - timedelta(days=1)), *RECORDS).reason_code is reason
+        assert select(dated(case, reform), *RECORDS).version_id == "fictional-current"
+
+
+def test_financing_needs_the_day_of_the_contract(sale: Case) -> None:
+    # The delivery decides here, and it cannot stand in for the day of the contract.
+    for value in (True, None):
+        case = financed(sale, value)
+        for changed, reason in (
+            (dated(case, None), Reason.UNKNOWN_DATE),
+            (replace(case, disputed=(CONTRACT,)), Reason.DISPUTED_DATE),
+        ):
+            selection = select(changed, key=DELIVERY)
+            assert (selection.reason_code, selection.question) == (reason, CONTRACT)
 
 
 @pytest.mark.parametrize(
