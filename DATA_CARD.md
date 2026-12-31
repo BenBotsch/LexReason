@@ -11,7 +11,7 @@ The repository contains constructed cases only. They describe no real person and
 | `data/synthetic_examples/temporal_suite/` | Invented law `mgb` with 24 questions in 15 groups and their expected results, for the mechanics of the mini suite only |
 | `data/synthetic_examples/robustness/` | Invented law `xgb` with twelve cases and their expected results, four each for contradictory statements, missing sources and instructions inside documents |
 | `data/norm_changes.json` | Four transitional provisions with key date, source and day of retrieval |
-| `data/transitional_rules.json` | Transitional rules for Art. 229 § 58 EGBGB, reviewed by the maintainer and not by a lawyer, and for Art. 229 § 72 EGBGB, not reviewed yet |
+| `data/transitional_rules.json` | Transitional rules for Art. 229 §§ 58 and 72 EGBGB, reviewed by the maintainer and not by a lawyer |
 | `data/labels/gold-cases.json` | Expected result for `sale-017`, taken from the guide and not reviewed by a lawyer |
 | `data/manifests/lex-temporal-pilot.json` | Manifest with digest, licence and permitted uses |
 | `data/manifests/lex-robustness.json` | Manifest of the difficult cases with digest, licence and permitted uses |

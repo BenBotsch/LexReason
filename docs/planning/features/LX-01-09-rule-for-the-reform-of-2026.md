@@ -2,7 +2,7 @@
 id: LX-01-09
 title: "Transitional rule for the reform of 2026"
 epic: LX-01
-status: review
+status: done
 priority: p0
 owner: unassigned
 depends_on: [LX-01-04]
@@ -66,3 +66,5 @@ The [definition of done](../definition-of-done.md) applies as well.
 - 2026-12-31: Added ranges of sections and the draft of the rule. [ADR-009](../../adr/ADR-009-sections-in-the-scope.md) records the assumptions.
 - 2026-12-31: The maintainer accepted ADR-009. The review of the rule is still open, so the feature stays in review.
 - 2026-12-31: Changed the ID from LX-01-07 to LX-01-09 before the first push, because another planned feature uses LX-01-07.
+- 2026-12-31: The maintainer reviewed the rule against the wording of § 72 in the confirmed copy and declared it reviewed. No lawyer reviewed it. The review is a new record and the draft stays as its predecessor, so the last acceptance criterion describes the state before the review. `test_review_of_the_rule_of_2026` covers both states.
+- 2026-12-31: A contract from 2022 up to and including 30 July 2026 now leads to `missing_historical_source`, because the earlier version is not documented. Financed purchases and the later start of the rule on repairability between businesses are still not noticed. The case file should state whether a purchase was financed before the first earlier version is reviewed. The feature is done.

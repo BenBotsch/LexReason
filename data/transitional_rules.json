@@ -59,9 +59,33 @@
       "checked_from": "2022-01-01",
       "priority": 10,
       "known_from": "2026-12-31T20:45:50Z",
-      "known_to": null,
+      "known_to": "2026-12-31T21:47:39Z",
       "snapshot": "25bb73cc73177baaa6125dfa62580ecc140f3e3e27e6c15359655b9a76eb6afc",
       "review": "draft"
+    },
+    {
+      "id": "right-to-repair-2026",
+      "provision": "bgbeg/art-229/par-72",
+      "laws": [
+        "bgbeg"
+      ],
+      "sections": [
+        {
+          "law": "bgb",
+          "first": "434",
+          "last": "479"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2026-07-31",
+      "as_of": "2026-07-22",
+      "checked_from": "2022-01-01",
+      "priority": 10,
+      "known_from": "2026-12-31T21:47:39Z",
+      "known_to": null,
+      "snapshot": "25bb73cc73177baaa6125dfa62580ecc140f3e3e27e6c15359655b9a76eb6afc",
+      "review": "reviewed"
     }
   ]
 }

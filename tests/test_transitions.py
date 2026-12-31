@@ -34,8 +34,7 @@ SNAPSHOTS = {
 }
 RECORDS = load_rules(ROOT / "data/transitional_rules.json")
 (RULE,) = (item for item in RECORDS if item.id == "sale-of-goods-2022" and item.known_to is None)
-(REPAIR_DRAFT,) = (item for item in RECORDS if item.id == "right-to-repair-2026")
-REPAIR = replace(REPAIR_DRAFT, review=ReviewState.REVIEWED)
+REPAIR_DRAFT, REPAIR = (item for item in RECORDS if item.id == "right-to-repair-2026")
 DRAFT = replace(RULE, review=ReviewState.DRAFT)
 CURRENT = Version(
     id="fictional-current",
@@ -266,9 +265,9 @@ def test_variants_of_the_reform_of_2022() -> None:
         assert results[Variant.BEFORE_CUT].reason_code is Reason.MISSING_HISTORICAL_SOURCE
         assert results[Variant.ON_CUT].reason_code is Reason.MISSING_VERSION
         assert results[Variant.UNKNOWN_DATE].question is CONTRACT
-        # The committed draft for the reform of 2026 also covers a contract on the key date.
-        selection = select(variants[Variant.ON_CUT], *RECORDS)
-        assert selection.reason_code is Reason.UNREVIEWED_RULE
+        # The committed rule for the reform of 2026 also covers a contract on the key date.
+        selection = select(variants[Variant.ON_CUT], *RECORDS, versions=())
+        assert selection.reason_code is Reason.MISSING_HISTORICAL_SOURCE
         assert selection.rule_id == REPAIR.id
 
 
@@ -315,10 +314,25 @@ def test_reform_of_2026(sale: Case) -> None:
     assert select(case, versions=(changed,)).version_id == "fictional-current"
     selection = select(case, REPAIR, versions=(changed,))
     assert selection.reason_code is Reason.MISSING_HISTORICAL_SOURCE
-    # The committed rule is a draft.
-    assert REPAIR_DRAFT.review is ReviewState.DRAFT
-    assert select(case, *RECORDS, versions=both).reason_code is Reason.UNREVIEWED_RULE
+    assert select(case, *RECORDS, versions=both).version_id == "fictional-2022"
     assert select(dated(sale, reform), *RECORDS, versions=both).version_id == "fictional-current"
+
+
+def test_review_of_the_rule_of_2026(sale: Case) -> None:
+    """The review is a new record, and the draft stays the state of knowledge before it."""
+    assert REPAIR.review is ReviewState.REVIEWED
+    assert REPAIR.snapshot == SNAPSHOTS["gii-bgbeg"]
+    assert REPAIR_DRAFT.known_to == REPAIR.known_from
+    assert (
+        replace(
+            REPAIR_DRAFT, known_from=REPAIR.known_from, known_to=None, review=ReviewState.REVIEWED
+        )
+        == REPAIR
+    )
+    case = dated(sale, date(2023, 5, 1))
+    before = Timestamp(REPAIR.known_from.moment - timedelta(microseconds=1))
+    assert select(case, *RECORDS, time=before).reason_code is Reason.UNREVIEWED_RULE
+    assert select(case, *RECORDS, time=REPAIR.known_from).rule_id == REPAIR.id
 
 
 def test_rule_of_2022_precedes_the_rule_of_2026(sale: Case) -> None:
