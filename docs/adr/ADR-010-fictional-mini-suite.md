@@ -1,6 +1,6 @@
 # ADR-010 Mini suite on a fictional law and packages from one commit
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -34,4 +34,4 @@ The suite runs offline in each pull request, and a change of the data, the strat
 
 ## Origin
 
-The guide proposes the dataset name `lexreason-fixtures@1` and says that the fixtures only test the mechanics. The maintainer chose the fictional law, the keyword search and the pinned commit on 2026-12-31. The two partitions and the reading of a correct abstention are new assumptions and need a decision.
+The guide proposes the dataset name `lexreason-fixtures@1` and says that the fixtures only test the mechanics. The maintainer chose the fictional law, the keyword search and the pinned commit on 2026-12-31. The two partitions and the reading of a correct abstention were new assumptions, and the maintainer accepted them on 2026-12-31.
