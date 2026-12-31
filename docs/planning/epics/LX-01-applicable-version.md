@@ -35,6 +35,7 @@ No legal advice, no real case files and no calculation of deadlines while the re
 | [LX-01-03](../features/LX-01-03-applicable-snapshot-or-abstain.md) | Select the applicable source snapshot or abstain | [LX-01-02](../features/LX-01-02-source-snapshot.md), [RK-02-06](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/planning/features/RK-02-06-cli.md) |
 | [LX-01-04](../features/LX-01-04-transitional-rules.md) | Transitional rules and the first gold case | [LX-01-03](../features/LX-01-03-applicable-snapshot-or-abstain.md) |
 | [LX-01-05](../features/LX-01-05-temporal-mini-suite.md) | Offline mini suite and first report | [LX-01-04](../features/LX-01-04-transitional-rules.md) |
+| [LX-01-07](../features/LX-01-07-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | [LX-01-04](../features/LX-01-04-transitional-rules.md) |
 
 ## Source
 

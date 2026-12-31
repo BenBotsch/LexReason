@@ -1,6 +1,6 @@
 """Tests of transitional rules and of the first gold case.
 
-Apart from the committed rule, all rules and versions are fictional.
+Apart from the committed rules, all rules and versions are fictional.
 """
 
 import json
@@ -15,7 +15,7 @@ from lexreason import Case, FactKey, FactState, ReviewState
 from lexreason.gii import CONNECTORS
 from lexreason.pilot import Pilot, Variant
 from lexreason.snapshots import Ledger
-from lexreason.transitions import TransitionalRule, load_rules
+from lexreason.transitions import SectionRange, TransitionalRule, load_rules
 from lexreason.versions import Reason, Selection, Version, select_version
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,7 +33,9 @@ SNAPSHOTS = {
     if (snapshot := ledger.active_at(NOW)) is not None
 }
 RECORDS = load_rules(ROOT / "data/transitional_rules.json")
-(RULE,) = (item for item in RECORDS if item.known_to is None)
+(RULE,) = (item for item in RECORDS if item.id == "sale-of-goods-2022" and item.known_to is None)
+(REPAIR_DRAFT,) = (item for item in RECORDS if item.id == "right-to-repair-2026")
+REPAIR = replace(REPAIR_DRAFT, review=ReviewState.REVIEWED)
 DRAFT = replace(RULE, review=ReviewState.DRAFT)
 CURRENT = Version(
     id="fictional-current",
@@ -264,6 +266,84 @@ def test_variants_of_the_reform_of_2022() -> None:
         assert results[Variant.BEFORE_CUT].reason_code is Reason.MISSING_HISTORICAL_SOURCE
         assert results[Variant.ON_CUT].reason_code is Reason.MISSING_VERSION
         assert results[Variant.UNKNOWN_DATE].question is CONTRACT
+        # The committed draft for the reform of 2026 also covers a contract on the key date.
+        selection = select(variants[Variant.ON_CUT], *RECORDS)
+        assert selection.reason_code is Reason.UNREVIEWED_RULE
+        assert selection.rule_id == REPAIR.id
+
+
+@pytest.mark.parametrize(
+    ("provision", "covered"),
+    [
+        ("bgb/par-433", False),
+        ("bgb/par-433a", False),
+        ("bgb/par-434", True),
+        ("bgb/par-434/abs-3/satz-2", True),
+        ("bgb/par-445a", True),
+        ("bgb/par-475e/abs-1", True),
+        ("bgb/par-479", True),
+        ("bgb/par-479a", False),
+        ("bgb/par-480", False),
+        ("bgb/par-1000", False),
+        ("bgb", False),
+        ("bgb/anlage-434", False),
+        ("hgb/par-434", False),
+        ("bgbeg/art-246a/par-1", True),
+    ],
+)
+def test_range_of_sections(sale: Case, provision: str, covered: bool) -> None:
+    case = dated(sale, date(2023, 5, 1))
+    selection = select(case, REPAIR, provision=provision)
+    assert selection.rule_id == (REPAIR.id if covered else None)
+
+
+def test_reform_of_2026(sale: Case) -> None:
+    reform = date(2026, 7, 31)
+    former = replace(CURRENT, id="fictional-2022", valid_to=reform)
+    current = replace(CURRENT, valid_from=reform)
+    both = (former, current)
+    for day, version, rule_id in (
+        (REPAIR.checked_from, "fictional-2022", REPAIR.id),
+        (reform - timedelta(days=1), "fictional-2022", REPAIR.id),
+        (reform, "fictional-current", None),
+    ):
+        selection = select(dated(sale, day), REPAIR, versions=both)
+        assert (selection.version_id, selection.rule_id) == (version, rule_id)
+    # A change after 22 July 2026 does not concern a contract from the days before the key date.
+    case = dated(sale, reform - timedelta(days=1))
+    changed = replace(CURRENT, valid_from=REPAIR.as_of + timedelta(days=1))
+    assert select(case, versions=(changed,)).version_id == "fictional-current"
+    selection = select(case, REPAIR, versions=(changed,))
+    assert selection.reason_code is Reason.MISSING_HISTORICAL_SOURCE
+    # The committed rule is a draft.
+    assert REPAIR_DRAFT.review is ReviewState.DRAFT
+    assert select(case, *RECORDS, versions=both).reason_code is Reason.UNREVIEWED_RULE
+    assert select(dated(sale, reform), *RECORDS, versions=both).version_id == "fictional-current"
+
+
+def test_rule_of_2022_precedes_the_rule_of_2026(sale: Case) -> None:
+    assert RULE.priority > REPAIR.priority
+    assert REPAIR.checked_from == RULE.before
+    for rules in ((RULE, REPAIR), (REPAIR, RULE)):
+        assert select(sale, *rules).rule_id == RULE.id
+        assert select(dated(sale, RULE.before), *rules).rule_id == REPAIR.id
+    # Without the older rule, the newer one gives no result for a contract from 2021.
+    assert select(sale, REPAIR).reason_code is Reason.UNREVIEWED_RULE
+
+
+@pytest.mark.parametrize(
+    ("law", "first", "last", "message"),
+    [
+        ("bgb", "479", "434", "ends before it starts"),
+        ("bgb", "475b", "475a", "ends before it starts"),
+        ("bgb", "§ 434", "479", "invalid section"),
+        ("bgb", "0434", "479", "invalid section"),
+        ("bgb/par-1", "434", "479", "not a whole law"),
+    ],
+)
+def test_invalid_ranges(law: str, first: str, last: str, message: str) -> None:
+    with pytest.raises(ValueError, match=message):
+        SectionRange(law, first, last)
 
 
 def pilot() -> Pilot:
@@ -275,9 +355,10 @@ def pilot() -> Pilot:
     [
         ({"as_of": RULE.before}, "before the key date"),
         ({"checked_from": RULE.before}, "before the key date"),
-        ({"laws": ()}, "laws is empty"),
+        ({"laws": ()}, "scope is empty"),
         ({"laws": ("bgb", "bgb")}, "duplicate"),
         ({"laws": ("bgb/par-477",)}, "not a whole law"),
+        ({"sections": (SectionRange("bgb", "434", "479"),)}, "duplicate"),
         ({"date_key": FactKey.DEFECT}, "not a date"),
         ({"priority": True}, "not an integer"),
         ({"known_to": RULE.known_from}, "known_to is not after"),
@@ -295,9 +376,12 @@ def test_malformed_files(tmp_path: Path) -> None:
     path = tmp_path / "rules.json"
     rule = data["rules"][0]
     without = {name: value for name, value in rule.items() if name != "review"}
+    number = {"law": "hgb", "first": 434, "last": 479}
     for changed, message in (
-        ({**data, "schema": "transitional-rules@2"}, "unsupported schema"),
+        ({**data, "schema": "transitional-rules@1"}, "unsupported schema"),
         ({**data, "rules": [rule, rule]}, "two records are in use"),
+        ({**data, "rules": [{**rule, "sections": [["bgb", 434, 479]]}]}, "object|fields"),
+        ({**data, "rules": [{**rule, "sections": [number]}]}, "invalid section"),
         ({**data, "rules": [without]}, "missing or unknown fields"),
         ({**data, "rules": [{**rule, "before": "01.01.2022"}]}, "invalid day"),
         ({**data, "rules": [{**rule, "review": "approved"}]}, "not a valid ReviewState"),
