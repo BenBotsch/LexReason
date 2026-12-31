@@ -1,6 +1,6 @@
 # ADR-003 Fictional cases only
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -18,4 +18,4 @@ Free case input is not part of the demo. Any other use needs an expert review of
 
 ## Origin
 
-The decision was derived from the guide. The maintainer has not confirmed it yet.
+The decision was derived from the guide. The maintainer accepted it on 2026-12-31.
