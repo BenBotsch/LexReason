@@ -35,7 +35,7 @@ $$
 P=\frac{|R\cap G|}{|R|},\qquad R_{span}=\frac{|R\cap G|}{|G|},\qquad F_1=\frac{2|R\cap G|}{|R|+|G|}
 $$
 
-Only cases that require evidence and have a non-empty $G$ enter the metric. Without an output, F1 and recall are zero and precision is undefined. As a worked example and not as a measurement, a hit of 300 characters that contains the whole reference of 60 characters has 20% precision, 100% recall and 33.3% F1. Returning a complete law therefore does not count as a precise search.
+Only cases that require evidence and have a non-empty $G$ enter the metric. Without an output, F1 and recall are zero and precision is undefined. As a worked example and not as a measurement, a hit of 300 characters that contains the whole reference of 60 characters has 20% precision, 100% recall and 33.3% F1. Returning a complete law therefore does not count as a precise search. [ADR-017](../adr/ADR-017-evidence-spans.md) defines the positions and the treatment of undefined values, and a [report](../../reports/retrieval-v2.md) shows the mechanics on a fictional law.
 
 ## Diagnosis with reference passages
 

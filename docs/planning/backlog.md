@@ -34,7 +34,7 @@ Measure what each additional retrieval step contributes and what it costs.
 | [LX-02-03](features/LX-02-03-temporal-and-graph.md) | L3 and L4: temporal selection and typed references | planned | p1 | LX-02-02 |
 | [LX-02-04](features/LX-02-04-reranking-and-counterarguments.md) | L5: cross-encoder and search for counterarguments | planned | p1 | LX-02-03 |
 | [LX-02-05](features/LX-02-05-incremental-index.md) | Incremental index rebuild | planned | p1 | LX-02-03 |
-| [LX-02-06](features/LX-02-06-span-evidence-metric.md) | Precision, recall and F1 of evidence spans | planned | p1 | LX-02-01 |
+| [LX-02-06](features/LX-02-06-span-evidence-metric.md) | Precision, recall and F1 of evidence spans | done | p1 | LX-02-01 |
 | [LX-02-07](features/LX-02-07-further-retrieval-methods.md) | Further retrieval methods compared one at a time | idea | p2 | LX-02-04, LX-02-06 |
 | [LX-02-08](features/LX-02-08-external-benchmarks.md) | Evaluation on external benchmarks | idea | p2 | LX-02-04 |
 | [LX-02-09](features/LX-02-09-questions-on-the-current-bgb.md) | Reviewed questions on the current BGB | idea | p1 | LX-02-01 |

@@ -1,0 +1,173 @@
+{
+  "schema": "fictional-sections@2",
+  "notice": "Fictional law of an invented code (vgb). None of these provisions exists.",
+  "code": "vgb",
+  "version": "vgb-v1",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "Anwendungsbereich",
+      "paragraphs": [
+        "Dieses Gesetz gilt für die Beherbergung von Gästen in Baumhäusern. Ein Hochsitz ist kein Baumhaus.",
+        "Für Baumhäuser unter zwei Metern Höhe gelten nur die Vorschriften über das Frühstück. Die Höhe wird vom Waldboden bis zur Türschwelle gemessen."
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "Begriffe",
+      "paragraphs": [
+        "Betreiber ist, wer ein Baumhaus gegen Entgelt überlässt. Gast ist, wer darin übernachtet. Begleittier ist ein Tier, das der Gast bei der Buchung angemeldet hat."
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "Buchung",
+      "paragraphs": [
+        "Die Buchung kommt zustande, sobald der Betreiber sie mit einer Postkarte bestätigt. Die Postkarte nennt den Baum, die Höhe und den Preis. Eine mündliche Zusage genügt nicht.",
+        "Der Gast kann höchstens vierzehn Nächte am Stück buchen. Eine Verlängerung ist möglich, wenn kein anderer Gast wartet."
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "Anzahlung",
+      "paragraphs": [
+        "Der Betreiber kann eine Anzahlung von höchstens einem Fünftel des Preises verlangen. Sie wird frühestens dreißig Tage vor der Anreise fällig. Bleibt sie aus, so darf der Betreiber das Baumhaus nach einer Erinnerung anderweitig vergeben."
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "Stornierung",
+      "paragraphs": [
+        "Der Gast kann die Buchung bis zum zehnten Tag vor der Anreise kostenlos stornieren. Storniert er später, so schuldet er die Hälfte des Preises. Bei einer Sturmwarnung am Tag der Anreise entfällt diese Pflicht.",
+        "Storniert der Betreiber, so erstattet er die Anzahlung innerhalb einer Woche. Er bietet dem Gast außerdem ein Ersatzbaumhaus in derselben Höhe an."
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "Anreise",
+      "paragraphs": [
+        "Der Gast kann das Baumhaus ab fünfzehn Uhr beziehen. Kommt er nach Einbruch der Dunkelheit an, so begleitet ihn der Betreiber mit einer Laterne. Für die Begleitung darf kein Entgelt verlangt werden."
+      ]
+    },
+    {
+      "number": 7,
+      "heading": "Leiter und Seilbrücke",
+      "paragraphs": [
+        "Jede Leiter muss mindestens hundertfünfzig Kilogramm tragen. Der Betreiber prüft die Sprossen jeden Montag. Er trägt das Ergebnis in ein Leiterbuch ein, das der Gast einsehen darf.",
+        "Eine Seilbrücke darf nur von zwei Personen zugleich betreten werden. Bei Glatteis ist sie zu sperren."
+      ]
+    },
+    {
+      "number": 8,
+      "heading": "Gepäck",
+      "paragraphs": [
+        "Der Betreiber stellt einen Korb mit Flaschenzug für das Gepäck bereit. Der Korb trägt bis zu vierzig Kilogramm. Personen und Begleittiere dürfen damit nicht befördert werden.",
+        "Fällt Gepäck aus dem Korb, so ersetzt der Betreiber den Schaden bis zu dreihundert Talern. Das gilt nicht, wenn der Gast den Korb überladen hat."
+      ]
+    },
+    {
+      "number": 9,
+      "heading": "Frühstück",
+      "paragraphs": [
+        "Das Frühstück wird bis neun Uhr am Fuß des Baumes abgestellt. Es enthält mindestens ein warmes Getränk. Der Gast zieht es selbst nach oben.",
+        "Haben Eichhörnchen das Frühstück geplündert, so liefert der Betreiber einmal Ersatz. Hat der Gast den Deckel offen gelassen, so besteht kein Anspruch auf Ersatz."
+      ]
+    },
+    {
+      "number": 10,
+      "heading": "Begleittiere",
+      "paragraphs": [
+        "Ein Begleittier darf in das Baumhaus, wenn es die Leiter allein bewältigt oder getragen werden kann. Pferde sind ausgeschlossen.",
+        "Für jedes Begleittier kann der Betreiber fünf Taler je Nacht verlangen. Schäden an der Rinde ersetzt der Gast."
+      ]
+    },
+    {
+      "number": 11,
+      "heading": "Nachtruhe",
+      "paragraphs": [
+        "Die Nachtruhe beginnt um zweiundzwanzig Uhr und endet um sieben Uhr. Rufe von Eulen gelten nicht als Störung. Schnarcht der Gast im Nachbarbaum, so kann der Betreiber Ohrstöpsel ausgeben."
+      ]
+    },
+    {
+      "number": 12,
+      "heading": "Heizung",
+      "paragraphs": [
+        "Vom ersten Oktober bis zum dreißigsten April stellt der Betreiber einen Ofen bereit. Im Baumhaus müssen damit achtzehn Grad erreicht werden. Wird es nicht warm genug, so mindert sich der Preis für diese Nacht um ein Viertel."
+      ]
+    },
+    {
+      "number": 13,
+      "heading": "Offenes Feuer",
+      "paragraphs": [
+        "Kerzen und Fackeln sind im Baumhaus verboten. Der Betreiber hält zwei Lampen mit Batterien bereit. Verstößt der Gast gegen das Verbot, so kann der Betreiber den Vertrag sofort kündigen."
+      ]
+    },
+    {
+      "number": 14,
+      "heading": "Sturm",
+      "paragraphs": [
+        "Ab Windstärke sieben räumt der Betreiber das Baumhaus. Er bringt den Gast für die Nacht in einer Unterkunft am Boden unter. Die Kosten dieser Unterkunft trägt der Betreiber.",
+        "Schwankt das Baumhaus bei geringerem Wind, so ist das kein Mangel. Auf das Schwanken weist der Betreiber vor der Buchung hin."
+      ]
+    },
+    {
+      "number": 15,
+      "heading": "Mängel",
+      "paragraphs": [
+        "Ein Mangel liegt vor, wenn das Dach undicht ist, die Leiter fehlt oder das Baumhaus nicht der Postkarte entspricht. Laub auf der Terrasse ist kein Mangel.",
+        "Der Gast zeigt den Mangel noch am selben Tag an. Der Betreiber behebt ihn innerhalb von sechs Stunden. Gelingt das nicht, so kann der Gast abreisen und zahlt nur die bereits verbrachten Nächte."
+      ]
+    },
+    {
+      "number": 16,
+      "heading": "Insekten",
+      "paragraphs": [
+        "Bis zu zwanzig Ameisen am Tag hat der Gast hinzunehmen. Ein Wespennest entfernt der Betreiber innerhalb von zwei Stunden. Bis dahin darf der Gast das Baumhaus verlassen, ohne dass er dafür bezahlen muss."
+      ]
+    },
+    {
+      "number": 17,
+      "heading": "Baumschutz",
+      "paragraphs": [
+        "In den Baum dürfen keine Nägel geschlagen werden. Schnitzt der Gast etwas in die Rinde, so pflanzt er einen neuen Baum. Die Art des Baumes bestimmt der Förster.",
+        "Der Betreiber lässt den Baum alle zwei Jahre vom Förster untersuchen. Ist der Baum krank, so ruht der Betrieb bis zur Genesung."
+      ]
+    },
+    {
+      "number": 18,
+      "heading": "Fundsachen",
+      "paragraphs": [
+        "Vergessene Gegenstände bewahrt der Betreiber neunzig Tage lang auf. Er schickt sie dem Gast auf dessen Kosten zu. Verderbliche Lebensmittel darf er sofort entsorgen."
+      ]
+    },
+    {
+      "number": 19,
+      "heading": "Abreise",
+      "paragraphs": [
+        "Der Gast verlässt das Baumhaus am letzten Tag bis elf Uhr. Er lässt den Schlüssel im Astloch zurück. Verspätet er sich um mehr als eine Stunde, so schuldet er zehn Taler."
+      ]
+    },
+    {
+      "number": 20,
+      "heading": "Gästebuch",
+      "paragraphs": [
+        "In jedem Baumhaus liegt ein Gästebuch aus. Der Betreiber darf Einträge weder ändern noch herausreißen. Beleidigungen von Vögeln darf er schwärzen."
+      ]
+    },
+    {
+      "number": 21,
+      "heading": "Haftung für Zapfen",
+      "paragraphs": [
+        "Für Beulen durch herabfallende Zapfen haftet der Betreiber nur, wenn er keine Helme bereitgestellt hat. Der Helm bleibt Eigentum des Betreibers.",
+        "Trägt der Gast den bereitgestellten Helm nicht, so ist die Haftung ausgeschlossen. Schäden an einer Brille werden nie ersetzt."
+      ]
+    },
+    {
+      "number": 22,
+      "heading": "Beschwerdestelle",
+      "paragraphs": [
+        "Beschwerden nimmt der Waldrat entgegen. Er antwortet innerhalb von einundzwanzig Tagen. Seine Antwort ist kostenlos und bindet nur den Betreiber."
+      ]
+    }
+  ]
+}

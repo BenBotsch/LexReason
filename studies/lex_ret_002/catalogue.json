@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "id": "keyword-bm25-spans",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_002.strategy:KeywordBaseline",
+      "digest": "c97c3d69af2c612ad38bf5ca72bdcddd3dda9cc622066ee82d9a8dcdd6d4a42c",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    }
+  ],
+  "datasets": {
+    "lexreason-evidence-spans@1": {
+      "id": "lexreason-evidence-spans",
+      "revision": "1",
+      "sha256": "e360b251b63e5c2411cfe9a99376f8650a5311258f235328d946a1f9a12ee6fb",
+      "source_uri": "https://github.com/BenBotsch/LexReason",
+      "license_ref": "MIT",
+      "allowed_uses": [
+        "evaluation"
+      ],
+      "sensitivity": "public",
+      "group_key": "family",
+      "schema_rev": "retrieval-question@1"
+    }
+  },
+  "splits": {
+    "lex-evidence-spans-v1@1": {
+      "id": "lex-evidence-spans-v1",
+      "dataset_digest": "e360b251b63e5c2411cfe9a99376f8650a5311258f235328d946a1f9a12ee6fb",
+      "method": "all-cases@1",
+      "seed": 0,
+      "partitions": {
+        "mechanics": [
+          "spans-01",
+          "spans-02",
+          "spans-03",
+          "spans-04",
+          "spans-05",
+          "spans-06",
+          "spans-07",
+          "spans-08",
+          "spans-09",
+          "spans-10",
+          "spans-11",
+          "spans-12"
+        ]
+      },
+      "exclusions": [],
+      "digest": "f0b6d728ae867cbea90e837643e5b7a5ae3af679f8b772d9fd98dab5e3652d34"
+    }
+  },
+  "protocols": [],
+  "studies": [],
+  "runs": [],
+  "predictions": [],
+  "evidence": [],
+  "scores": [],
+  "artifacts": [],
+  "reviews": []
+}

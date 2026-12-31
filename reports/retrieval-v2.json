@@ -1,0 +1,139 @@
+{
+  "schema": "evidence-span-report@1",
+  "command": "python -m studies.lex_ret_002.report",
+  "dataset": {
+    "ref": "lexreason-evidence-spans@1",
+    "digest": "e360b251b63e5c2411cfe9a99376f8650a5311258f235328d946a1f9a12ee6fb"
+  },
+  "components": {
+    "keyword-bm25-spans@1": "c97c3d69af2c612ad38bf5ca72bdcddd3dda9cc622066ee82d9a8dcdd6d4a42c"
+  },
+  "budget": {
+    "context_tokens": {
+      "value": 1000,
+      "unit": "1"
+    },
+    "context_units": {
+      "value": 5,
+      "unit": "1"
+    },
+    "ranking_units": {
+      "value": 10,
+      "unit": "1"
+    },
+    "wall_time": {
+      "value": 600,
+      "unit": "s"
+    }
+  },
+  "counts": {
+    "groups": 12,
+    "cases": 24,
+    "answered": 24,
+    "abstained": 0,
+    "failed": 0
+  },
+  "groups_by_kind": {
+    "one_sentence": 5,
+    "several_sentences": 4,
+    "several_units": 3
+  },
+  "interval": {
+    "method": "group-bootstrap",
+    "unit": "family",
+    "weighting": "groups",
+    "level": 0.95,
+    "draws": 2000,
+    "seed": 0
+  },
+  "metrics": {
+    "recall_at_5@1": {
+      "groups_weighted": 0.8333333333333334,
+      "lower": 0.7083333333333334,
+      "upper": 0.9583333333333334,
+      "cases_weighted": 0.8333333333333334,
+      "undefined": 0,
+      "by_kind": {
+        "one_sentence": 0.9,
+        "several_sentences": 0.75,
+        "several_units": 0.8333333333333334
+      }
+    },
+    "ndcg_at_10@1": {
+      "groups_weighted": 0.8371728100992728,
+      "lower": 0.7241612852749334,
+      "upper": 0.9386385158831207,
+      "cases_weighted": 0.8371728100992728,
+      "undefined": 0,
+      "by_kind": {
+        "one_sentence": 0.9301029995663981,
+        "several_sentences": 0.786133103289736,
+        "several_units": 0.7503421034001129
+      }
+    },
+    "span_precision@1": {
+      "groups_weighted": 0.1447475294119832,
+      "lower": 0.0911566963620316,
+      "upper": 0.20375618740654433,
+      "cases_weighted": 0.1447475294119832,
+      "undefined": 0,
+      "by_kind": {
+        "one_sentence": 0.0618411478667938,
+        "several_sentences": 0.13952620445446093,
+        "several_units": 0.28988659859732857
+      }
+    },
+    "span_recall@1": {
+      "groups_weighted": 0.8383930443835288,
+      "lower": 0.7133930443835288,
+      "upper": 0.9579008073817762,
+      "cases_weighted": 0.8383930443835288,
+      "undefined": 0,
+      "by_kind": {
+        "one_sentence": 0.9,
+        "several_sentences": 0.75,
+        "several_units": 0.8535721775341152
+      }
+    },
+    "span_f1@1": {
+      "groups_weighted": 0.23371943629071837,
+      "lower": 0.15860596887521622,
+      "upper": 0.3145538984361725,
+      "cases_weighted": 0.23371943629071837,
+      "undefined": 0,
+      "by_kind": {
+        "one_sentence": 0.11559804055637099,
+        "several_sentences": 0.23496583859862186,
+        "several_units": 0.428926559437426
+      }
+    }
+  },
+  "with_neighbours": {
+    "span_precision@1": {
+      "groups_weighted": 0.10565681781473978,
+      "undefined": 0
+    },
+    "span_recall@1": {
+      "groups_weighted": 0.875,
+      "undefined": 0
+    },
+    "span_f1@1": {
+      "groups_weighted": 0.18179804243654538,
+      "undefined": 0
+    }
+  },
+  "best": {
+    "span_precision@1": {
+      "groups_weighted": 0.6362908160159969,
+      "undefined": 0
+    },
+    "span_recall@1": {
+      "groups_weighted": 1.0,
+      "undefined": 0
+    },
+    "span_f1@1": {
+      "groups_weighted": 0.7495239733378883,
+      "undefined": 0
+    }
+  }
+}

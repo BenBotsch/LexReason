@@ -4,7 +4,7 @@
 
 LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
 
-> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. A first transitional rule, reviewed by the maintainer, covers contracts of sale from October to December 2021. A second one, also reviewed by the maintainer, covers contracts from 2022 up to 30 July 2026. A small offline suite compares a keyword search with and without temporal selection on an invented law. A keyword baseline with a fixed budget runs on another invented law. Both test the mechanics only, and nothing has been measured on real law. There is no application. LexReason is a research project and gives no legal advice.
+> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. A first transitional rule, reviewed by the maintainer, covers contracts of sale from October to December 2021. A second one, also reviewed by the maintainer, covers contracts from 2022 up to 30 July 2026. A small offline suite compares a keyword search with and without temporal selection on an invented law. A keyword baseline with a fixed budget runs on two other invented laws, and the second run measures how much of the returned text is evidence. All of them test the mechanics only, and nothing has been measured on real law. There is no application. LexReason is a research project and gives no legal advice.
 
 ## First demo
 
@@ -54,6 +54,12 @@ The command searches a third invented law with 40 questions and compares the res
 
 ```sh
 uv run python -m studies.lex_ret_001.report --check
+```
+
+The next command measures the same search on a fourth invented law with 24 questions. Its [report](reports/retrieval-v2.md) shows precision, recall and F1 of the returned characters.
+
+```sh
+uv run python -m studies.lex_ret_002.report --check
 ```
 
 ## Keep a copy of a law

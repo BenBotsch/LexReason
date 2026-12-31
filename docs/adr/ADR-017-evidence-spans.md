@@ -1,6 +1,6 @@
 # ADR-017 Evidence spans in the second version of the retrieval protocol
 
-Status: proposed
+Status: accepted
 
 Date: 2027-01-01
 
@@ -47,4 +47,4 @@ The report and the data of version 1 stay as they are. Values from both studies 
 
 ## Origin
 
-The guide supplies the formulas, the union per version, the treatment of a missing output and the example with 300 and 60 characters. The form of a position, the quote as reference, the returned positions, the role of the metrics, the best possible value and the new fictional law are new assumptions, and the maintainer has not accepted them yet.
+The guide supplies the formulas, the union per version, the treatment of a missing output and the example with 300 and 60 characters. The form of a position, the quote as reference, the returned positions, the role of the metrics, the best possible value and the new fictional law were new assumptions, and the maintainer accepted them on 2027-01-01.

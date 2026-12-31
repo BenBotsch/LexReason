@@ -1,0 +1,299 @@
+{
+  "schema": "evidence-label@1",
+  "labels": [
+    {
+      "case_id": "spans-01-1",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-3/abs-2",
+          "quote": "Der Gast kann höchstens vierzehn Nächte am Stück buchen."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-01-2",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-3/abs-2",
+          "quote": "Der Gast kann höchstens vierzehn Nächte am Stück buchen."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-02-1",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-7/abs-1",
+          "quote": "Der Betreiber prüft die Sprossen jeden Montag."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-02-2",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-7/abs-1",
+          "quote": "Der Betreiber prüft die Sprossen jeden Montag."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-03-1",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-11",
+          "quote": "Die Nachtruhe beginnt um zweiundzwanzig Uhr und endet um sieben Uhr."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-03-2",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-11",
+          "quote": "Die Nachtruhe beginnt um zweiundzwanzig Uhr und endet um sieben Uhr."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-04-1",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-18",
+          "quote": "Vergessene Gegenstände bewahrt der Betreiber neunzig Tage lang auf."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-04-2",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-18",
+          "quote": "Vergessene Gegenstände bewahrt der Betreiber neunzig Tage lang auf."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-05-1",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-20",
+          "quote": "Der Betreiber darf Einträge weder ändern noch herausreißen."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-05-2",
+      "kind": "one_sentence",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-20",
+          "quote": "Der Betreiber darf Einträge weder ändern noch herausreißen."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-06-1",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-12",
+          "quote": "Im Baumhaus müssen damit achtzehn Grad erreicht werden. Wird es nicht warm genug, so mindert sich der Preis für diese Nacht um ein Viertel."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-06-2",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-12",
+          "quote": "Im Baumhaus müssen damit achtzehn Grad erreicht werden. Wird es nicht warm genug, so mindert sich der Preis für diese Nacht um ein Viertel."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-07-1",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-14/abs-1",
+          "quote": "Ab Windstärke sieben räumt der Betreiber das Baumhaus. Er bringt den Gast für die Nacht in einer Unterkunft am Boden unter. Die Kosten dieser Unterkunft trägt der Betreiber."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-07-2",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-14/abs-1",
+          "quote": "Ab Windstärke sieben räumt der Betreiber das Baumhaus. Er bringt den Gast für die Nacht in einer Unterkunft am Boden unter. Die Kosten dieser Unterkunft trägt der Betreiber."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-08-1",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-9/abs-2",
+          "quote": "Haben Eichhörnchen das Frühstück geplündert, so liefert der Betreiber einmal Ersatz. Hat der Gast den Deckel offen gelassen, so besteht kein Anspruch auf Ersatz."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-08-2",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-9/abs-2",
+          "quote": "Haben Eichhörnchen das Frühstück geplündert, so liefert der Betreiber einmal Ersatz. Hat der Gast den Deckel offen gelassen, so besteht kein Anspruch auf Ersatz."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-09-1",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-16",
+          "quote": "Ein Wespennest entfernt der Betreiber innerhalb von zwei Stunden. Bis dahin darf der Gast das Baumhaus verlassen, ohne dass er dafür bezahlen muss."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-09-2",
+      "kind": "several_sentences",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-16",
+          "quote": "Ein Wespennest entfernt der Betreiber innerhalb von zwei Stunden. Bis dahin darf der Gast das Baumhaus verlassen, ohne dass er dafür bezahlen muss."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-10-1",
+      "kind": "several_units",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-15/abs-1",
+          "quote": "Ein Mangel liegt vor, wenn das Dach undicht ist, die Leiter fehlt oder das Baumhaus nicht der Postkarte entspricht."
+        },
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-15/abs-2",
+          "quote": "Der Gast zeigt den Mangel noch am selben Tag an. Der Betreiber behebt ihn innerhalb von sechs Stunden. Gelingt das nicht, so kann der Gast abreisen und zahlt nur die bereits verbrachten Nächte."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-10-2",
+      "kind": "several_units",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-15/abs-1",
+          "quote": "Ein Mangel liegt vor, wenn das Dach undicht ist, die Leiter fehlt oder das Baumhaus nicht der Postkarte entspricht."
+        },
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-15/abs-2",
+          "quote": "Der Gast zeigt den Mangel noch am selben Tag an. Der Betreiber behebt ihn innerhalb von sechs Stunden. Gelingt das nicht, so kann der Gast abreisen und zahlt nur die bereits verbrachten Nächte."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-11-1",
+      "kind": "several_units",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-21/abs-1",
+          "quote": "Für Beulen durch herabfallende Zapfen haftet der Betreiber nur, wenn er keine Helme bereitgestellt hat."
+        },
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-21/abs-2",
+          "quote": "Trägt der Gast den bereitgestellten Helm nicht, so ist die Haftung ausgeschlossen."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-11-2",
+      "kind": "several_units",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-21/abs-1",
+          "quote": "Für Beulen durch herabfallende Zapfen haftet der Betreiber nur, wenn er keine Helme bereitgestellt hat."
+        },
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-21/abs-2",
+          "quote": "Trägt der Gast den bereitgestellten Helm nicht, so ist die Haftung ausgeschlossen."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-12-1",
+      "kind": "several_units",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-5/abs-1",
+          "quote": "Der Gast kann die Buchung bis zum zehnten Tag vor der Anreise kostenlos stornieren. Storniert er später, so schuldet er die Hälfte des Preises."
+        },
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-5/abs-2",
+          "quote": "Storniert der Betreiber, so erstattet er die Anzahlung innerhalb einer Woche. Er bietet dem Gast außerdem ein Ersatzbaumhaus in derselben Höhe an."
+        }
+      ]
+    },
+    {
+      "case_id": "spans-12-2",
+      "kind": "several_units",
+      "evidence": [
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-5/abs-1",
+          "quote": "Der Gast kann die Buchung bis zum zehnten Tag vor der Anreise kostenlos stornieren. Storniert er später, so schuldet er die Hälfte des Preises."
+        },
+        {
+          "version": "vgb-v1",
+          "address": "vgb/par-5/abs-2",
+          "quote": "Storniert der Betreiber, so erstattet er die Anzahlung innerhalb einer Woche. Er bietet dem Gast außerdem ein Ersatzbaumhaus in derselben Höhe an."
+        }
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@
 | [Report of the mini suite](../reports/temporal-v1.md) | First run on a fictional law, without a statement about legal quality |
 | [Report of the difficult inputs](../reports/robustness-v1.md) | Contradictions, missing sources and instructions inside documents on a fictional law |
 | [Report of the keyword baseline](../reports/retrieval-v1.md) | Mechanics of the search and its budget on a fictional law |
+| [Report of the evidence spans](../reports/retrieval-v2.md) | How much of the returned text is evidence, on a fictional law |
 | [Backlog](planning/backlog.md) | Epics and features with status |
 | [Extraction of the guide](planning/guide-extraction.md) | Where each part of the LexReason guide went and what differs |
 | [Definition of done](planning/definition-of-done.md) | Common completion criteria |

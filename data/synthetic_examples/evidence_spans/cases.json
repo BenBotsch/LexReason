@@ -1,0 +1,125 @@
+{
+  "schema": "retrieval-question@1",
+  "cases": [
+    {
+      "case_id": "spans-01-1",
+      "family": "spans-01",
+      "question": "Wie viele Nächte am Stück kann der Gast höchstens buchen?"
+    },
+    {
+      "case_id": "spans-01-2",
+      "family": "spans-01",
+      "question": "Kann ich als Gast drei Wochen am Stück buchen?"
+    },
+    {
+      "case_id": "spans-02-1",
+      "family": "spans-02",
+      "question": "Wie oft muss der Betreiber die Sprossen der Leiter prüfen?"
+    },
+    {
+      "case_id": "spans-02-2",
+      "family": "spans-02",
+      "question": "An welchem Tag prüft der Betreiber die Sprossen?"
+    },
+    {
+      "case_id": "spans-03-1",
+      "family": "spans-03",
+      "question": "Wann beginnt die Nachtruhe?"
+    },
+    {
+      "case_id": "spans-03-2",
+      "family": "spans-03",
+      "question": "Bis wann dauert die Nachtruhe am Morgen?"
+    },
+    {
+      "case_id": "spans-04-1",
+      "family": "spans-04",
+      "question": "Wie lange bewahrt der Betreiber vergessene Gegenstände auf?"
+    },
+    {
+      "case_id": "spans-04-2",
+      "family": "spans-04",
+      "question": "Ich habe vor zwei Monaten meine Mütze liegen lassen. Muss man sie noch für mich aufheben?"
+    },
+    {
+      "case_id": "spans-05-1",
+      "family": "spans-05",
+      "question": "Darf der Betreiber Einträge im Gästebuch ändern?"
+    },
+    {
+      "case_id": "spans-05-2",
+      "family": "spans-05",
+      "question": "Mein schlechter Eintrag wurde aus dem Gästebuch gerissen. War das erlaubt?"
+    },
+    {
+      "case_id": "spans-06-1",
+      "family": "spans-06",
+      "question": "Im Baumhaus wurden trotz Ofen nur vierzehn Grad erreicht. Mindert sich der Preis?"
+    },
+    {
+      "case_id": "spans-06-2",
+      "family": "spans-06",
+      "question": "Ich habe die ganze Nacht gefroren. Welche Wärme steht mir zu, und bekomme ich Geld zurück?"
+    },
+    {
+      "case_id": "spans-07-1",
+      "family": "spans-07",
+      "question": "Was geschieht mit dem Gast ab Windstärke sieben, und wer trägt die Kosten der Unterkunft?"
+    },
+    {
+      "case_id": "spans-07-2",
+      "family": "spans-07",
+      "question": "Wegen des Unwetters mussten wir unten schlafen. Wer zahlt das?"
+    },
+    {
+      "case_id": "spans-08-1",
+      "family": "spans-08",
+      "question": "Eichhörnchen haben das Frühstück geplündert. Liefert der Betreiber Ersatz, auch wenn der Deckel offen war?"
+    },
+    {
+      "case_id": "spans-08-2",
+      "family": "spans-08",
+      "question": "Wann besteht nach einem Raub durch Eichhörnchen kein Anspruch auf ein neues Frühstück?"
+    },
+    {
+      "case_id": "spans-09-1",
+      "family": "spans-09",
+      "question": "Am Dach hängt ein Wespennest. Wann entfernt es der Betreiber, und darf der Gast so lange gehen?"
+    },
+    {
+      "case_id": "spans-09-2",
+      "family": "spans-09",
+      "question": "Muss ich bezahlen, während das Wespennest noch da ist, und wie schnell muss es weg?"
+    },
+    {
+      "case_id": "spans-10-1",
+      "family": "spans-10",
+      "question": "Das Dach ist undicht. Ist das ein Mangel, und kann der Gast abreisen, wenn der Betreiber ihn nicht behebt?"
+    },
+    {
+      "case_id": "spans-10-2",
+      "family": "spans-10",
+      "question": "Es regnet herein, und niemand repariert es. Muss ich trotzdem alle Nächte zahlen?"
+    },
+    {
+      "case_id": "spans-11-1",
+      "family": "spans-11",
+      "question": "Ein Zapfen hat dem Gast eine Beule verpasst. Haftet der Betreiber, wenn der Gast den Helm nicht trägt?"
+    },
+    {
+      "case_id": "spans-11-2",
+      "family": "spans-11",
+      "question": "Haftet der Betreiber für Beulen durch Zapfen, wenn es Helme gab?"
+    },
+    {
+      "case_id": "spans-12-1",
+      "family": "spans-12",
+      "question": "Was gilt, wenn der Gast storniert, und was, wenn der Betreiber storniert?"
+    },
+    {
+      "case_id": "spans-12-2",
+      "family": "spans-12",
+      "question": "Welche Folgen hat eine Stornierung fünf Tage vor der Anreise für den Gast und für den Betreiber?"
+    }
+  ]
+}
