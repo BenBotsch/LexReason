@@ -16,3 +16,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-010](ADR-010-fictional-mini-suite.md) | Mini suite on a fictional law and packages from one commit | accepted |
 | [ADR-011](ADR-011-passage-links.md) | Links from explicit references only | accepted |
 | [ADR-012](ADR-012-robustness-cases.md) | Later statements and separate difficult cases | accepted |
+| [ADR-013](ADR-013-first-further-source.md) | Federal Law Gazette as the first further source | proposed |

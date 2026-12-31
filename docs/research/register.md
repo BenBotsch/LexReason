@@ -15,7 +15,7 @@ On 31 December 2026 only the existence and the title of each paper were checked.
 
 ## Other sources
 
-The addresses answered on 31 December 2026. EUR-Lex accepted the request without confirming the content. Terms and concrete revisions are open for every entry.
+The addresses answered on 31 December 2026. EUR-Lex accepted the request without confirming the content. Concrete revisions are open for every entry. The terms of the official sources are described in a [separate note](../../research/sources/official-sources.md), and those of all other entries are open.
 
 | Source | Address |
 |---|---|

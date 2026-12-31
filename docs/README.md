@@ -6,6 +6,7 @@
 | [Experiments](research/experiments.md) | Hypotheses, variants, data and metrics |
 | [Research register](research/register.md) | Papers and sources with their review state |
 | [Report template](research/report-template.md) | Form of a release report |
+| [Official sources](../research/sources/official-sources.md) | Access, terms and historical coverage of each source |
 | [Limits of the temporal selection](../research/temporal/limitations.md) | What the selection of versions does not show |
 | [Report of the mini suite](../reports/temporal-v1.md) | First run on a fictional law, without a statement about legal quality |
 | [Report of the difficult inputs](../reports/robustness-v1.md) | Contradictions, missing sources and instructions inside documents on a fictional law |

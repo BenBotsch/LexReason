@@ -58,3 +58,4 @@ Section 1 of the [LexReason guide](../../source/LexReason.md).
 ## History
 
 - 2026-12-31: Created from the LexReason guide. No implementation and no measurement yet.
+- 2026-12-31: Examined access, terms and coverage of the [official sources](../../../research/sources/official-sources.md) without retrieving legal data. Negative finding: no examined source offers earlier consolidated versions of German federal law to software before 2028. [ADR-013](../../adr/ADR-013-first-further-source.md) proposes the Federal Law Gazette as the first source. The feature stays an idea until the maintainer decides.
