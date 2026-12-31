@@ -17,6 +17,7 @@ Read [docs/README.md](docs/README.md) and the feature you work on before you cha
 - Never invent a norm, a decision or a version. A missing source leads to abstention with a reason code.
 - Do not calculate a deadline while the relevant event is unclear, and never state an individual chance of success.
 - Never confirm a snapshot or roll one back with `scripts/sources.py` without an explicit instruction by the maintainer.
+- Never set a rule in `data/transitional_rules.json` to `reviewed` without an explicit instruction by the maintainer.
 - OpenLegalRetrieval-DE is never used for model selection or prompt optimisation.
 
 ## Facts and results
@@ -31,7 +32,7 @@ A folder is created by the feature that fills it.
 |---|---|
 | Application code | `src/lexreason/` |
 | Frozen protocols | `protocols/<task>/v1/` |
-| Data manifests and constructed cases | `data/` |
+| Data manifests, constructed cases, rules and reference labels | `data/` |
 | Research notes and findings | `research/` |
 | Small examples | `data/synthetic_examples/` |
 | Planning | `docs/planning/` |

@@ -1,0 +1,311 @@
+"""Tests of transitional rules and of the first gold case.
+
+Apart from the committed rule, all rules and versions are fictional.
+"""
+
+import json
+from dataclasses import replace
+from datetime import UTC, date, datetime, timedelta
+from pathlib import Path
+
+import pytest
+from bb_contracts import Digest, EvidenceId, Timestamp
+
+from lexreason import Case, FactKey, FactState, ReviewState
+from lexreason.gii import CONNECTORS
+from lexreason.pilot import Pilot, Variant
+from lexreason.snapshots import Ledger
+from lexreason.transitions import TransitionalRule, load_rules
+from lexreason.versions import Reason, Selection, Version, select_version
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTRACT = FactKey.CONTRACT_DATE
+DELIVERY = FactKey.DELIVERY_DATE
+PROVISION = "bgb/par-477"
+NOW = Timestamp(datetime(2027, 1, 1, tzinfo=UTC))
+LEDGERS = tuple(
+    Ledger.load(ROOT / f"data/manifests/sources/{name}.json", connector.source)
+    for name, connector in CONNECTORS.items()
+)
+SNAPSHOTS = {
+    ledger.source.id: snapshot.id
+    for ledger in LEDGERS
+    if (snapshot := ledger.active_at(NOW)) is not None
+}
+(DRAFT,) = load_rules(ROOT / "data/transitional_rules.json")
+RULE = replace(DRAFT, review=ReviewState.REVIEWED)
+CURRENT = Version(
+    id="fictional-current",
+    provision=PROVISION,
+    jurisdiction="DE",
+    valid_from=date(2022, 1, 1),
+    valid_to=None,
+    known_from=RULE.known_from,
+    known_to=None,
+    snapshot=SNAPSHOTS["gii-bgb"],
+    evidence_ids=frozenset({EvidenceId("fictional-2")}),
+    review=ReviewState.REVIEWED,
+)
+FORMER = replace(
+    CURRENT,
+    id="fictional-former",
+    valid_from=date(2018, 1, 1),
+    valid_to=date(2022, 1, 1),
+    evidence_ids=frozenset({EvidenceId("fictional-1")}),
+)
+
+
+@pytest.fixture(scope="module")
+def sale() -> Case:
+    text = (ROOT / "data/synthetic_examples/sale-017.json").read_text(encoding="utf-8")
+    return Case.from_json(json.loads(text))
+
+
+def dated(case: Case, day: date | None, key: FactKey = CONTRACT) -> Case:
+    state = FactState.UNKNOWN if day is None else FactState.REPORTED
+    facts = tuple(
+        replace(fact, value=day, state=state) if fact.key is key else fact for fact in case.facts
+    )
+    return replace(case, facts=facts)
+
+
+def select(  # noqa: PLR0913
+    case: Case,
+    *rules: TransitionalRule,
+    versions: tuple[Version, ...] = (CURRENT, FORMER),
+    key: FactKey = CONTRACT,
+    provision: str = PROVISION,
+    ledgers: tuple[Ledger, ...] = LEDGERS,
+    time: Timestamp = NOW,
+) -> Selection:
+    return select_version(
+        case, key, provision, versions=versions, rules=rules, ledgers=ledgers, known_at=time
+    )
+
+
+def test_missing_historical_source(sale: Case) -> None:
+    """The gold case with the committed case, rule and ledgers, and with the review."""
+    data = json.loads((ROOT / "data/labels/gold-cases.json").read_text(encoding="utf-8"))
+    assert data["schema"] == "temporal-label@1"
+    (label,) = data["labels"]
+    assert label["case_id"] == str(sale.case_id)
+    assert date(2021, 12, 29) == sale.fact(CONTRACT).value
+    # Neither an empty corpus nor the current version may lead to another result.
+    for versions in ((), (CURRENT,)):
+        selection = select(
+            sale,
+            RULE,
+            versions=versions,
+            key=FactKey(label["date_key"]),
+            provision=label["provision"],
+        )
+        assert selection.reason_code == label["reason_code"]
+        assert selection.version_id == label["version_id"]
+        assert selection.rule_id == label["rule_id"]
+        assert selection.question is None
+
+
+def test_documented_former_version_is_selected(sale: Case) -> None:
+    selection = select(sale, RULE)
+    assert selection == Selection(
+        CONTRACT, FactState.REPORTED, "fictional-former", None, FORMER.evidence_ids, RULE.id
+    )
+    # A record without its text is no documented version.
+    lost = replace(FORMER, snapshot=Digest("0" * 64))
+    selection = select(sale, RULE, versions=(CURRENT, lost))
+    assert selection.reason_code is Reason.MISSING_HISTORICAL_SOURCE
+    assert selection.evidence_ids == FORMER.evidence_ids
+
+
+def test_rule_refers_to_a_fixed_day_and_not_to_the_contract(sale: Case) -> None:
+    split = date(2021, 12, 30)
+    older = replace(FORMER, id="fictional-older", valid_to=split)
+    last = replace(FORMER, valid_from=split)
+    assert select(sale, versions=(older, last)).version_id == "fictional-older"
+    assert select(sale, RULE, versions=(older, last)).version_id == "fictional-former"
+
+
+def test_boundary_and_other_laws(sale: Case) -> None:
+    for day, version, rule_id in (
+        (RULE.before - timedelta(days=1), "fictional-former", RULE.id),
+        (RULE.before, "fictional-current", None),
+    ):
+        selection = select(dated(sale, day), RULE)
+        assert (selection.version_id, selection.rule_id) == (version, rule_id)
+    for other in (replace(RULE, laws=("hgb",)), replace(RULE, jurisdiction="AT")):
+        assert select(sale, other).rule_id is None
+    assert select(sale, RULE, provision="bgbeg/art-1").rule_id == RULE.id
+
+
+def test_the_contract_decides_even_if_the_caller_names_the_delivery(sale: Case) -> None:
+    assert sale.fact(DELIVERY).value == date(2022, 1, 5)
+    assert select(sale, key=DELIVERY).version_id == "fictional-current"
+    selection = select(sale, RULE, key=DELIVERY)
+    assert (selection.version_id, selection.date_key) == ("fictional-former", CONTRACT)
+    later = dated(sale, RULE.before)
+    assert select(later, RULE, key=DELIVERY).date_key is DELIVERY
+
+
+def test_controlling_event_first(sale: Case) -> None:
+    # Only the delivery is known, and the current version would match its day.
+    assert select(dated(sale, None), key=DELIVERY).version_id == "fictional-current"
+    for case, reason in (
+        (dated(sale, None), Reason.UNKNOWN_DATE),
+        (replace(sale, disputed=(CONTRACT,)), Reason.DISPUTED_DATE),
+    ):
+        for rule in (RULE, DRAFT):
+            selection = select(case, rule, key=DELIVERY)
+            assert selection.reason_code is reason
+            assert selection.question is CONTRACT
+            assert selection.rule_id == RULE.id
+
+
+def test_transitional_rule_priority(sale: Case) -> None:
+    earlier = replace(
+        RULE,
+        id="fictional-earlier",
+        before=date(2021, 12, 30),
+        as_of=date(2020, 1, 1),
+        checked_from=date(2015, 1, 1),
+        priority=30,
+    )
+    versions = (
+        CURRENT,
+        replace(FORMER, valid_from=date(2021, 1, 1)),
+        replace(FORMER, id="fictional-older", valid_to=date(2021, 1, 1)),
+    )
+    for rules in ((RULE, earlier), (earlier, RULE)):
+        assert select(sale, *rules, versions=versions).version_id == "fictional-older"
+        # The rule with the higher priority does not cover this contract.
+        case = dated(sale, date(2021, 12, 30))
+        assert select(case, *rules, versions=versions).rule_id == RULE.id
+    lower = replace(earlier, priority=RULE.priority - 1)
+    assert select(sale, lower, RULE, versions=versions).rule_id == RULE.id
+    same = replace(earlier, priority=RULE.priority)
+    selection = select(sale, same, RULE, versions=versions)
+    assert selection.version_id is None
+    assert selection.reason_code is Reason.CONFLICTING_RULES
+    # An open date of a rule with a lower priority does not matter any more.
+    on_delivery = replace(lower, date_key=DELIVERY)
+    assert select(dated(sale, None, DELIVERY), on_delivery, RULE).rule_id == RULE.id
+
+
+def test_unreviewed_rule_inactive(sale: Case) -> None:
+    # The rule gives no result, and the period of validity does not replace it.
+    selection = select(sale, DRAFT)
+    assert selection.version_id is None
+    assert selection.reason_code is Reason.UNREVIEWED_RULE
+    assert selection.rule_id == DRAFT.id
+    assert select(dated(sale, DRAFT.before), DRAFT).version_id == "fictional-current"
+    # It has no effect next to a reviewed rule with a higher priority.
+    draft = replace(DRAFT, id="fictional-draft", priority=RULE.priority - 1)
+    assert select(sale, draft, RULE).version_id == "fictional-former"
+    for priority in (RULE.priority, RULE.priority + 1):
+        stronger = replace(draft, priority=priority)
+        assert select(sale, RULE, stronger).reason_code is Reason.UNREVIEWED_RULE
+
+
+def test_contract_before_the_checked_period(sale: Case) -> None:
+    assert select(dated(sale, RULE.checked_from), RULE).version_id == "fictional-former"
+    day = RULE.checked_from - timedelta(days=1)
+    assert select(dated(sale, day), RULE).reason_code is Reason.UNREVIEWED_RULE
+
+
+def test_rule_needs_its_own_source_and_the_state_of_knowledge(sale: Case) -> None:
+    only_bgb = tuple(ledger for ledger in LEDGERS if ledger.source.id == "gii-bgb")
+    selection = select(sale, RULE, ledgers=only_bgb)
+    assert (selection.reason_code, selection.rule_id) == (Reason.MISSING_SOURCE, RULE.id)
+    replaced = replace(RULE, known_to=NOW)
+    assert select(sale, replaced).rule_id is None
+    before = Timestamp(NOW.moment - timedelta(microseconds=1))
+    assert select(sale, replaced, time=before).rule_id == RULE.id
+
+
+def test_review_is_a_new_record(sale: Case, tmp_path: Path) -> None:
+    data = json.loads((ROOT / "data/transitional_rules.json").read_text(encoding="utf-8"))
+    rule = data["rules"][0]
+    review = "2027-01-01T00:00:00Z"
+    reviewed = {**rule, "known_from": review, "review": "reviewed"}
+    path = tmp_path / "rules.json"
+    path.write_text(
+        json.dumps({**data, "rules": [{**rule, "known_to": review}, reviewed]}), encoding="utf-8"
+    )
+    rules = load_rules(path)
+    assert select(sale, *rules).version_id == "fictional-former"
+    before = Timestamp(NOW.moment - timedelta(microseconds=1))
+    assert select(sale, *rules, time=before).reason_code is Reason.UNREVIEWED_RULE
+
+
+def test_unreviewed_and_overlapping_former_versions(sale: Case) -> None:
+    draft = replace(FORMER, review=ReviewState.DRAFT)
+    assert select(sale, RULE, versions=(draft,)).reason_code is Reason.UNREVIEWED_VERSION
+    selection = select(sale, RULE, versions=(FORMER, replace(FORMER, id="fictional-3")))
+    assert (selection.reason_code, selection.rule_id) == (Reason.OVERLAPPING_VERSIONS, RULE.id)
+
+
+def test_committed_rule_matches_the_norm_change_and_the_active_source() -> None:
+    changes = {base.norm_change.id: base.norm_change for base in pilot().base_cases}
+    assert DRAFT.before == changes[DRAFT.id].applies_from
+    assert DRAFT.as_of == DRAFT.before - timedelta(days=1)
+    assert DRAFT.snapshot == SNAPSHOTS["gii-bgbeg"]
+
+
+def test_variants_of_the_reform_of_2022() -> None:
+    for base in pilot().base_cases:
+        if base.norm_change.id != RULE.id:
+            continue
+        variants = base.variants()
+        results = {name: select(case, RULE, versions=()) for name, case in variants.items()}
+        assert results[Variant.BEFORE_CUT].reason_code is Reason.MISSING_HISTORICAL_SOURCE
+        assert results[Variant.ON_CUT].reason_code is Reason.MISSING_VERSION
+        assert results[Variant.UNKNOWN_DATE].question is CONTRACT
+
+
+def pilot() -> Pilot:
+    return Pilot.load(ROOT / "data")
+
+
+@pytest.mark.parametrize(
+    ("change", "message"),
+    [
+        ({"as_of": RULE.before}, "before the key date"),
+        ({"checked_from": RULE.before}, "before the key date"),
+        ({"laws": ()}, "laws is empty"),
+        ({"laws": ("bgb", "bgb")}, "duplicate"),
+        ({"laws": ("bgb/par-477",)}, "not a whole law"),
+        ({"date_key": FactKey.DEFECT}, "not a date"),
+        ({"priority": True}, "not an integer"),
+        ({"known_to": RULE.known_from}, "known_to is not after"),
+        ({"jurisdiction": "Germany"}, "jurisdiction"),
+        ({"provision": "Art. 229 § 58"}, "provision"),
+    ],
+)
+def test_invalid_rules(change: dict[str, object], message: str) -> None:
+    with pytest.raises(ValueError, match=message):
+        replace(RULE, **change)
+
+
+def test_malformed_files(tmp_path: Path) -> None:
+    data = json.loads((ROOT / "data/transitional_rules.json").read_text(encoding="utf-8"))
+    path = tmp_path / "rules.json"
+    rule = data["rules"][0]
+    without = {name: value for name, value in rule.items() if name != "review"}
+    for changed, message in (
+        ({**data, "schema": "transitional-rules@2"}, "unsupported schema"),
+        ({**data, "rules": [rule, rule]}, "two records are in use"),
+        ({**data, "rules": [without]}, "missing or unknown fields"),
+        ({**data, "rules": [{**rule, "before": "01.01.2022"}]}, "invalid day"),
+        ({**data, "rules": [{**rule, "review": "approved"}]}, "not a valid ReviewState"),
+    ):
+        path.write_text(json.dumps(changed), encoding="utf-8")
+        with pytest.raises(ValueError, match=message):
+            load_rules(path)
+
+
+def test_protocol_names_the_metrics_and_the_label_schema() -> None:
+    folder = ROOT / "protocols/temporal/v1"
+    protocol = json.loads((folder / "protocol.yaml").read_text(encoding="utf-8"))
+    labels = json.loads((ROOT / "data/labels/gold-cases.json").read_text(encoding="utf-8"))
+    assert protocol["label_schema"] == labels["schema"]
+    names = [metric["name"] for metric in protocol["metric_specs"]]
+    assert names == ["applicable_version_accuracy", "correct_abstention_rate"]

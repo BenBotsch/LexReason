@@ -99,7 +99,7 @@ def select(
 ) -> Selection:
     known_at = time or at(10)
     return select_version(
-        case, key, PROVISION, versions=versions, ledgers=ledgers, known_at=known_at
+        case, key, PROVISION, versions=versions, rules=(), ledgers=ledgers, known_at=known_at
     )
 
 
@@ -266,4 +266,6 @@ def test_invalid_arguments(draft: Case) -> None:
         with pytest.raises(ValueError, match="either a version or a reason"):
             Selection(CONTRACT, FactState.REPORTED, version, reason)
     with pytest.raises(ValueError, match="provision"):
-        select_version(draft, CONTRACT, "§ 1", versions=BOTH, ledgers=LEDGERS, known_at=at(10))
+        select_version(
+            draft, CONTRACT, "§ 1", versions=BOTH, rules=(), ledgers=LEDGERS, known_at=at(10)
+        )

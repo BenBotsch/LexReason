@@ -2,7 +2,7 @@
 id: LX-01-04
 title: "Transitional rules and the first gold case"
 epic: LX-01
-status: ready
+status: review
 priority: p0
 owner: unassigned
 depends_on: [LX-01-03]
@@ -30,9 +30,9 @@ The limits of the epic apply.
 
 ## Acceptance
 
-- [ ] The current page of § 477 BGB never replaces the earlier version for a contract from 2021
-- [ ] The result is `missing_historical_source` when the corpus lacks the documented earlier version
-- [ ] A rule becomes binding only after review
+- [x] The current page of § 477 BGB never replaces the earlier version for a contract from 2021
+- [x] The result is `missing_historical_source` when the corpus lacks the documented earlier version
+- [x] A rule becomes binding only after review
 
 The [definition of done](../definition-of-done.md) applies as well.
 
@@ -57,3 +57,8 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: `lexreason.transitions` reads transitional rules, and `select_version` examines them before the validity. The rule names scope, controlling event, condition, target version and location. The contract date is asked for even if only the delivery is known, which `controlling_event_first` tests. The order of this question among further questions of the interview belongs to [LX-03-01](LX-03-01-legal-question-policy.md). [ADR-008](../../adr/ADR-008-transitional-rules.md) records the new assumptions and waits for the maintainer.
+- 2026-12-31: The rule for Art. 229 § 58 EGBGB is a draft, so the gold case currently leads to `unreviewed_rule`. The test with a reviewed copy of the rule leads to `missing_historical_source`, with an empty corpus and with the current version only. The reason codes of ADR-007 were kept.
+- 2026-12-31: The confirmed copy of the EGBGB contains Art. 229 § 72, which concerns contracts of sale before 31 July 2026. This rule is outside the scope of the feature and is described as a gap in ADR-008.
+- 2026-12-31: `protocol.yaml` is written in JSON syntax, which is valid YAML and needs no further dependency. The class `Protocol` in the current state of ResearchKit read it without an error. This check is not part of the test suite, because version 0.1.0 of the contracts lacks the class. The metric for correct abstention is new and unmeasured, as is the accuracy.
+- 2026-12-31: Ruff, mypy, 174 tests, the planning check and the check of the pilot passed with the built package on clean copies under Windows with Python 3.12 and 3.13 and under Linux with Python 3.12. The tests noticed all 31 inserted defects, and the control run without a defect passed.

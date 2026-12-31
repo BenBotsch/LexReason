@@ -1,0 +1,36 @@
+{
+  "id": "lex.temporal",
+  "version": 1,
+  "task": "Name the version of a provision that applies to a constructed case, or abstain with a reason.",
+  "input_schema": "temporal-question@1",
+  "label_schema": "temporal-label@1",
+  "metric_specs": [
+    {
+      "name": "applicable_version_accuracy",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "Planned cases whose label names a version, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    {
+      "name": "correct_abstention_rate",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "Planned cases whose label names a reason, including failed and answered ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    }
+  ],
+  "budget": {
+    "wall_time": {
+      "value": 600,
+      "unit": "s"
+    }
+  },
+  "stop_rules": [
+    "Stop when a case reads data outside the split."
+  ]
+}

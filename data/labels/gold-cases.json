@@ -1,0 +1,13 @@
+{
+  "schema": "temporal-label@1",
+  "labels": [
+    {
+      "case_id": "sale-017",
+      "provision": "bgb/par-477",
+      "date_key": "contract_date",
+      "rule_id": "sale-of-goods-2022",
+      "version_id": null,
+      "reason_code": "missing_historical_source"
+    }
+  ]
+}

@@ -4,18 +4,17 @@ The selection names exactly one version or the reason why it names none. It neve
 to the current text, to another date or to the most similar interval.
 """
 
-import re
 from collections.abc import Iterable
 from dataclasses import dataclass
 from datetime import date
 from enum import StrEnum
+from itertools import groupby
 
 from bb_contracts import CalendarDay, Digest, EvidenceId, Timestamp
 
-from lexreason.case import DATES, Case, FactKey, FactState, ReviewState, _match
+from lexreason.case import ADDRESS, DATES, Case, FactKey, FactState, ReviewState, _match
 from lexreason.snapshots import Ledger
-
-_NAME = re.compile(r"(?=.{1,128}$)[a-z0-9]+(?:[/-][a-z0-9]+)*")
+from lexreason.transitions import TransitionalRule, in_use
 
 
 class Reason(StrEnum):
@@ -27,6 +26,9 @@ class Reason(StrEnum):
     UNREVIEWED_VERSION = "unreviewed_version"
     OVERLAPPING_VERSIONS = "overlapping_versions"
     MISSING_SOURCE = "missing_source"
+    MISSING_HISTORICAL_SOURCE = "missing_historical_source"
+    UNREVIEWED_RULE = "unreviewed_rule"
+    CONFLICTING_RULES = "conflicting_rules"
 
 
 _QUESTIONS = frozenset({Reason.UNKNOWN_DATE, Reason.DISPUTED_DATE})
@@ -64,8 +66,8 @@ class Version:
     review: ReviewState
 
     def __post_init__(self) -> None:
-        _match(_NAME, self.id, "id")
-        _match(_NAME, self.provision, "provision")
+        _match(ADDRESS, self.id, "id")
+        _match(ADDRESS, self.provision, "provision")
         CalendarDay(self.valid_from, self.jurisdiction)
         if self.valid_to is not None:
             CalendarDay(self.valid_to, self.jurisdiction)
@@ -86,9 +88,7 @@ class Version:
 
     def known_at(self, time: Timestamp) -> bool:
         """Return whether the record was in use at this time."""
-        return self.known_from.moment <= time.moment and (
-            self.known_to is None or time.moment < self.known_to.moment
-        )
+        return in_use(self.known_from, self.known_to, time)
 
 
 @dataclass(frozen=True, slots=True)
@@ -101,6 +101,7 @@ class Selection:
         version_id: Selected version, or `None`.
         reason_code: Reason for the abstention, or `None`.
         evidence_ids: Evidence for the intervals that led to the result.
+        rule_id: Transitional rule that led to the result, or `None`.
     """
 
     date_key: FactKey
@@ -108,6 +109,7 @@ class Selection:
     version_id: str | None = None
     reason_code: Reason | None = None
     evidence_ids: frozenset[EvidenceId] = frozenset()
+    rule_id: str | None = None
 
     def __post_init__(self) -> None:
         if (self.version_id is None) == (self.reason_code is None):
@@ -119,23 +121,30 @@ class Selection:
         return self.date_key if self.reason_code in _QUESTIONS else None
 
 
-def select_version(  # noqa: PLR0911, PLR0913
+def select_version(  # noqa: PLR0913
     case: Case,
     date_key: FactKey,
     provision: str,
     *,
     versions: Iterable[Version],
+    rules: Iterable[TransitionalRule],
     ledgers: Iterable[Ledger],
     known_at: Timestamp,
 ) -> Selection:
-    """Select the version of a provision that applied on the day of a fact.
+    """Select the version of a provision that applies to a case.
+
+    Transitional rules are examined first, in the order of their priority. The day of the
+    fact is compared with the periods of validity only if no rule applies.
 
     Args:
         case: Case file.
-        date_key: Fact whose day decides. The caller has to name it, because the contract
-            and the delivery can lead to different versions.
+        date_key: Fact whose day decides without a rule. The caller has to name it, because
+            the contract and the delivery can lead to different versions. A rule names its
+            own fact.
         provision: Exact address of the provision.
         versions: All recorded versions. Those of other provisions are ignored.
+        rules: All recorded transitional rules. An unreviewed one leads to abstention
+            wherever it would decide.
         ledgers: Ledgers of the sources. Only a snapshot that was active at `known_at`
             can supply a text.
         known_at: State of knowledge. Later records and activations are ignored.
@@ -145,34 +154,95 @@ def select_version(  # noqa: PLR0911, PLR0913
     """
     if date_key not in DATES:
         raise ValueError(f"{date_key} is not a date")
-    _match(_NAME, provision, "provision")
-    fact = case.fact(date_key)
+    _match(ADDRESS, provision, "provision")
+    known = [item for item in versions if item.provision == provision and item.known_at(known_at)]
+    snapshots = [ledger.active_at(known_at) for ledger in ledgers]
+    active = {snapshot.id for snapshot in snapshots if snapshot is not None}
+    concerned = [rule for rule in rules if rule.concerns(case, provision, known_at)]
+    concerned.sort(key=lambda rule: rule.priority, reverse=True)
+    for _, group in groupby(concerned, key=lambda rule: rule.priority):
+        deciding = []
+        for rule in group:
+            day = _day_of(case, rule.date_key)
+            if isinstance(day, Reason):
+                return _abstain(case, rule.date_key, day, rule=rule)
+            if day < rule.before:
+                deciding.append((rule, day))
+        if deciding:
+            return _by_rule(case, deciding, known, active)
+    day = _day_of(case, date_key)
+    if isinstance(day, Reason):
+        return _abstain(case, date_key, day)
+    return _by_validity(case, date_key, day, known, active)
 
-    def abstain(reason: Reason, found: Iterable[Version] = ()) -> Selection:
-        return Selection(date_key, fact.state, None, reason, _evidence(found))
 
-    if not isinstance(fact.value, date):
-        return abstain(Reason.UNKNOWN_DATE)
-    if date_key in case.disputed:
-        return abstain(Reason.DISPUTED_DATE)
-    day = CalendarDay(fact.value, case.jurisdiction)
-    found = [
-        version
-        for version in versions
-        if version.provision == provision and version.known_at(known_at) and version.applies_on(day)
-    ]
-    reviewed = [version for version in found if version.review is ReviewState.REVIEWED]
+def _day_of(case: Case, key: FactKey) -> date | Reason:
+    value = case.fact(key).value
+    if not isinstance(value, date):
+        return Reason.UNKNOWN_DATE
+    return Reason.DISPUTED_DATE if key in case.disputed else value
+
+
+def _by_rule(
+    case: Case,
+    deciding: list[tuple[TransitionalRule, date]],
+    known: list[Version],
+    active: set[Digest],
+) -> Selection:
+    """Apply the only rule of the highest priority that covers the case."""
+    rule = deciding[0][0]
+    if any(
+        item.review is not ReviewState.REVIEWED or day < item.checked_from for item, day in deciding
+    ):
+        return _abstain(case, rule.date_key, Reason.UNREVIEWED_RULE, rule=rule)
+    if len(deciding) > 1:
+        return _abstain(case, rule.date_key, Reason.CONFLICTING_RULES, rule=rule)
+    if rule.snapshot not in active:
+        return _abstain(case, rule.date_key, Reason.MISSING_SOURCE, rule=rule)
+    return _by_validity(case, rule.date_key, rule.as_of, known, active, rule)
+
+
+def _by_validity(  # noqa: PLR0913, PLR0917
+    case: Case,
+    key: FactKey,
+    day: date,
+    known: list[Version],
+    active: set[Digest],
+    rule: TransitionalRule | None = None,
+) -> Selection:
+    """Select the only reviewed version that applied on this day."""
+    found = [item for item in known if item.applies_on(CalendarDay(day, case.jurisdiction))]
+    reviewed = [item for item in found if item.review is ReviewState.REVIEWED]
     if not found:
-        return abstain(Reason.MISSING_VERSION)
+        reason = Reason.MISSING_VERSION if rule is None else Reason.MISSING_HISTORICAL_SOURCE
+        return _abstain(case, key, reason, rule=rule)
     if not reviewed:
-        return abstain(Reason.UNREVIEWED_VERSION, found)
+        return _abstain(case, key, Reason.UNREVIEWED_VERSION, found, rule)
     if len(reviewed) > 1:
-        return abstain(Reason.OVERLAPPING_VERSIONS, reviewed)
-    active = [ledger.active_at(known_at) for ledger in ledgers]
-    if all(snapshot is None or snapshot.id != reviewed[0].snapshot for snapshot in active):
-        return abstain(Reason.MISSING_SOURCE, reviewed)
-    return Selection(date_key, fact.state, reviewed[0].id, None, _evidence(reviewed))
+        return _abstain(case, key, Reason.OVERLAPPING_VERSIONS, reviewed, rule)
+    if reviewed[0].snapshot not in active:
+        reason = Reason.MISSING_SOURCE if rule is None else Reason.MISSING_HISTORICAL_SOURCE
+        return _abstain(case, key, reason, reviewed, rule)
+    return Selection(
+        date_key=key,
+        date_state=case.fact(key).state,
+        version_id=reviewed[0].id,
+        evidence_ids=reviewed[0].evidence_ids,
+        rule_id=None if rule is None else rule.id,
+    )
 
 
-def _evidence(versions: Iterable[Version]) -> frozenset[EvidenceId]:
-    return frozenset(id_ for version in versions for id_ in version.evidence_ids)
+def _abstain(
+    case: Case,
+    key: FactKey,
+    reason: Reason,
+    found: Iterable[Version] = (),
+    rule: TransitionalRule | None = None,
+) -> Selection:
+    return Selection(
+        date_key=key,
+        date_state=case.fact(key).state,
+        reason_code=reason,
+        evidence_ids=frozenset(id_ for version in found for id_ in version.evidence_ids),
+        rule_id=None if rule is None else rule.id,
+    )

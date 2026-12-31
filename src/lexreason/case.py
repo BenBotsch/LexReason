@@ -15,6 +15,9 @@ from bb_contracts import CalendarDay, CaseId, GroupId
 
 SCHEMA = "legal-case@1"
 
+# Address of a provision, such as `bgb/par-477`, or the name of a record.
+ADDRESS = re.compile(r"(?=.{1,128}$)[a-z0-9]+(?:[/-][a-z0-9]+)*")
+
 _DAY = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
 _NAME = re.compile(r"(?=.{1,64}$)[a-z0-9]+(?:[_-][a-z0-9]+)*")
 _ANSWER = re.compile(r"answer-[1-9][0-9]{0,3}")
