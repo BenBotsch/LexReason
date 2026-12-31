@@ -1,6 +1,6 @@
 # ADR-012 Later statements and separate difficult cases
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -23,4 +23,4 @@ The pilot, its split and its digest are unchanged. The rule for later statements
 
 ## Origin
 
-The guide demands separate tests for the three kinds and says that a new contradiction does not silently replace the old statement. The record, the precedence of the first statement and the treatment of equal statements are new assumptions.
+The guide demands separate tests for the three kinds and says that a new contradiction does not silently replace the old statement. The record, the precedence of the first statement and the treatment of equal statements were new assumptions, and the maintainer accepted them on 2026-12-31.

@@ -2,7 +2,7 @@
 id: LX-01-06
 title: "Separate cases for contradictions, missing sources and foreign instructions"
 epic: LX-01
-status: review
+status: done
 priority: p1
 owner: unassigned
 depends_on: [LX-01-04]
@@ -64,3 +64,4 @@ Section 1 of the [LexReason guide](../../source/LexReason.md).
 - 2026-12-31: Negative finding. Only one of the four documents with instructions leads the careless variant to a wrong version, because a keyword search does not follow instructions. The documents become a real test only with a component that reads their text, which follows in LX-03-03.
 - 2026-12-31: The files of the pilot, its split and its digest are unchanged, and a test compares the digest with a fixed value.
 - 2026-12-31: Points of the definition of done that do not apply are cancellation and the model card, because there is no long run and no model. Time and memory were not measured. Linux was not checked.
+- 2026-12-31: The maintainer accepted ADR-012. The feature is done.
