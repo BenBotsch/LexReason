@@ -8,6 +8,7 @@
 | [Report template](research/report-template.md) | Form of a release report |
 | [Limits of the temporal selection](../research/temporal/limitations.md) | What the selection of versions does not show |
 | [Backlog](planning/backlog.md) | Epics and features with status |
+| [Extraction of the guide](planning/guide-extraction.md) | Where each part of the LexReason guide went and what differs |
 | [Definition of done](planning/definition-of-done.md) | Common completion criteria |
 | [Feature template](planning/feature-template.md) | Form of a feature file |
 | [Decisions](adr/README.md) | Architecture decision records |

@@ -31,6 +31,7 @@ The limits of the epic apply.
 ## Acceptance
 
 - [ ] A missing contract date is asked for before a version is chosen
+- [ ] With a delivery date only, the contract date is asked for before any further evidence of the purchase
 - [ ] An unknown answer remains visible in the report
 
 The [definition of done](../definition-of-done.md) applies as well.
@@ -51,8 +52,9 @@ The [definition of done](../definition-of-done.md) applies as well.
 
 ## Source
 
-[Chapter 3](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/source/03-data-contracts.md), [chapter 5](../../source/05-lexreason.md) of the guide.
+[Chapter 3](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/source/03-data-contracts.md), [chapter 5](../../source/05-lexreason.md) of the guide and section 2 of the [LexReason guide](../../source/LexReason.md).
 
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: Added the order between the contract date and further evidence from the LexReason guide. LX-01-04 already asks for the contract date and leaves the order of the questions to this feature.

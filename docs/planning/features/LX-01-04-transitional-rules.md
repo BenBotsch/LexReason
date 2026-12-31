@@ -21,6 +21,7 @@ Apply transitional law as an explicit rule with priority.
 ## Scope
 
 - Rule for Art. 229 § 58 EGBGB, which refers contracts of sale concluded before 1 January 2022 to the earlier version
+- Rule with the fields scope, controlling event, condition, target version and cited span
 - Gold case on § 477 BGB
 - Reason code `missing_historical_source`
 
@@ -33,6 +34,7 @@ The limits of the epic apply.
 - [x] The current page of § 477 BGB never replaces the earlier version for a contract from 2021
 - [x] The result is `missing_historical_source` when the corpus lacks the documented earlier version
 - [x] A rule becomes binding only after review
+- [x] A current search hit is used only after the rule has determined the controlling event
 
 The [definition of done](../definition-of-done.md) applies as well.
 
@@ -41,6 +43,7 @@ The [definition of done](../definition-of-done.md) applies as well.
 - `transitional_rule_priority`
 - `missing_historical_source`
 - `unreviewed_rule_inactive`
+- `controlling_event_first`
 
 ## Expected artifacts
 
@@ -52,11 +55,12 @@ The [definition of done](../definition-of-done.md) applies as well.
 
 ## Source
 
-[Chapter 5](../../source/05-lexreason.md) of the guide.
+[Chapter 5](../../source/05-lexreason.md) of the guide and section 2 of the [LexReason guide](../../source/LexReason.md).
 
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: Added the fields of a rule and the priority of the controlling event from the LexReason guide. The reason codes of its reference test differ from ADR-007, see the [extraction](../guide-extraction.md#differences-from-the-guide).
 - 2026-12-31: `lexreason.transitions` reads transitional rules, and `select_version` examines them before the validity. The rule names scope, controlling event, condition, target version and location. The contract date is asked for even if only the delivery is known, which `controlling_event_first` tests. The order of this question among further questions of the interview belongs to [LX-03-01](LX-03-01-legal-question-policy.md). [ADR-008](../../adr/ADR-008-transitional-rules.md) records the new assumptions and waits for the maintainer.
 - 2026-12-31: The rule for Art. 229 § 58 EGBGB is a draft, so the gold case currently leads to `unreviewed_rule`. The test with a reviewed copy of the rule leads to `missing_historical_source`, with an empty corpus and with the current version only. The reason codes of ADR-007 were kept.
 - 2026-12-31: The confirmed copy of the EGBGB contains Art. 229 § 72, which concerns contracts of sale before 31 July 2026. This rule is outside the scope of the feature and is described as a gap in ADR-008.

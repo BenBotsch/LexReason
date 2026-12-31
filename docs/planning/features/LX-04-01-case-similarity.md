@@ -5,7 +5,7 @@ epic: LX-04
 status: planned
 priority: p2
 owner: unassigned
-depends_on: [LX-03-04]
+depends_on: [LX-03-04, LX-01-07]
 created_at: 2026-12-31
 updated_at: 2026-12-31
 ---
@@ -46,6 +46,7 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## Depends on
 
 - [LX-03-04](LX-03-04-demo-two-laptop-sales.md) Demo with two almost identical laptop sales
+- [LX-01-07](LX-01-07-further-source-connectors.md) Connectors for decisions and further official sources
 
 ## Source
 
@@ -54,3 +55,4 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: Added the dependency on LX-01-07, because comparable cases need a source of decisions.

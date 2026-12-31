@@ -23,6 +23,7 @@ Compare hybrid search with and without temporal selection as the first consumer 
 - Study `lex-time-001` with the primary metric `applicable_version_accuracy@1`
 - CPU suite that runs offline in each pull request
 - Report with number of groups, interval, coverage and limits
+- Seeds 17, 29 and 43 for variants with a random part, and one run for deterministic variants
 
 ## Not in scope
 
@@ -57,3 +58,6 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: The LexReason guide contains a study plan with another identifier, three seeds and other names. Nothing was changed here, see the [extraction](../guide-extraction.md#differences-from-the-guide).
+- 2026-12-31: The maintainer decided that the three seeds of the guide apply only to variants with a random part, and that the split of [ADR-004](../../adr/ADR-004-temporal-pilot.md) stays.
+- 2026-12-31: The maintainer decided to keep the study identifier `lex-time-001` and the folders `protocols/temporal/v1/` and `data/synthetic_examples/`.

@@ -1,0 +1,60 @@
+---
+id: LX-01-07
+title: "Connectors for decisions and further official sources"
+epic: LX-01
+status: idea
+priority: p2
+owner: unassigned
+depends_on: [LX-01-02]
+created_at: 2026-12-31
+updated_at: 2026-12-31
+---
+
+# LX-01-07 Connectors for decisions and further official sources
+
+Epic [LX-01](../epics/LX-01-applicable-version.md) Norm snapshots and key dates
+
+## Goal
+
+Make court decisions and further official texts available under the same rules as the statutes.
+
+## Scope
+
+- Separate connectors for Recht des Bundes, Rechtsprechung im Internet, the legal information portal of DigitalService, EUR-Lex and Cellar
+- Permitted access, data licence and historical coverage per source
+- Decision which source comes first, because the terms of all of them are still open
+
+## Not in scope
+
+The limits of the epic apply.
+
+## Acceptance
+
+- [ ] No source is retrieved before its terms are documented
+- [ ] Each connector uses the ledger, the quarantine and the confirmation of [ADR-006](../../adr/ADR-006-source-snapshots.md)
+- [ ] The date of publication of a decision is stored, so that a historical backtest can exclude it
+
+The [definition of done](../definition-of-done.md) applies as well.
+
+## Tests
+
+- `connector_schema_change_quarantined`
+- `decision_publication_date`
+
+## Expected artifacts
+
+- `src/lexreason/`
+- `data/manifests/sources/`
+- `DATA_CARD.md`
+
+## Depends on
+
+- [LX-01-02](LX-01-02-source-snapshot.md) Unchanged source snapshots with quarantine
+
+## Source
+
+Section 1 of the [LexReason guide](../../source/LexReason.md).
+
+## History
+
+- 2026-12-31: Created from the LexReason guide. No implementation and no measurement yet.

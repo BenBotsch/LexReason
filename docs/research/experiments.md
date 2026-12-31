@@ -27,6 +27,36 @@ The pilot has 20 constructed base cases with three date variants each. These 60 
 
 Secondary metrics are Recall@5, nDCG@10, completeness of the elements, supported statements, false citations, number of questions and correct abstention on unsolvable cases. A public release fails on any invented source in the binding suite.
 
+## Evidence spans
+
+[LegalBench-RAG](https://arxiv.org/abs/2408.10343) motivates an additional measurement of short passages. The exact location is assessed even if the title of the document is correct. All marked character intervals are united per document version. For the returned positions $R$ and the reference $G$, the following holds.
+
+$$
+P=\frac{|R\cap G|}{|R|},\qquad R_{span}=\frac{|R\cap G|}{|G|},\qquad F_1=\frac{2|R\cap G|}{|R|+|G|}
+$$
+
+Only cases that require evidence and have a non-empty $G$ enter the metric. Without an output, F1 and recall are zero and precision is undefined. As a worked example and not as a measurement, a hit of 300 characters that contains the whole reference of 60 characters has 20% precision, 100% recall and 33.3% F1. Returning a complete law therefore does not count as a precise search.
+
+## Diagnosis with reference passages
+
+The same generator receives reference passages, retrieved passages and deliberately irrelevant passages. If it already fails with the reference passages, the check of the elements has to improve first. If the gap between reference and search is large, the retriever has to improve first. This experiment is an isolated diagnosis and runs only after the configuration is frozen.
+
+## Proposed study plan
+
+The LexReason guide contains a template for the first study. Its symbolic names have to be resolved to real versions, rights and digests before a run. The fixtures only test the mechanics, so meaningful measurements need frozen development and test manifests. The [extraction](../planning/guide-extraction.md#differences-from-the-guide) lists where the template differs from the current planning.
+
+| Field | Value |
+|---|---|
+| Study | `lx-pilot-001`, schema version 1.0 |
+| Protocol | `lex.temporal@1` |
+| Dataset and split | `lexreason-fixtures@1`, `case_family@1`, grouped by `case_family` |
+| Variants | `hybrid` revision 1 and `temporal` revision 1 |
+| Primary metric | `applicable_version_accuracy@1`, higher is better |
+| Seeds | 17, 29 and 43 |
+| Fixed settings | `top_k` 5, language `de`, at most six questions, network disabled |
+
+The intervals come from a bootstrap over families. The stress tests are a change of the law and an incomplete date.
+
 ## External benchmarks
 
 [GerDaLIR](https://aclanthology.org/2021.nllp-1.13/) covers German retrieval, [BenGER](https://arxiv.org/abs/2605.28183) subsumption and [Asking For An Old Friend](https://arxiv.org/abs/2605.23497) temporal errors. [OpenLegalRetrieval-DE](https://huggingface.co/datasets/VAGOsolutions/openlegalretrieval-de/blob/main/README.md) with 23,620 queries is used strictly by its evaluation terms and never for model selection or prompt optimisation. [MultiEURLEX](https://arxiv.org/abs/2109.00904) for classification, [CUAD](https://www.atticusprojectai.org/cuad) and [ContractNLI](https://stanfordnlp.github.io/contract-nli/) for contracts and [Legal RAG Bench](https://arxiv.org/abs/2603.01710) as a template for end-to-end measurement are separate tasks. Results from other legal systems prove nothing about quality in German law.

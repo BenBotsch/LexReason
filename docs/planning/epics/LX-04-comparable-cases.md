@@ -30,10 +30,12 @@ No individual chance of success without a representative population.
 
 | Feature | Title | Depends on |
 |---|---|---|
-| [LX-04-01](../features/LX-04-01-case-similarity.md) | Comparable cases with their three main differences | [LX-03-04](../features/LX-03-04-demo-two-laptop-sales.md) |
+| [LX-04-01](../features/LX-04-01-case-similarity.md) | Comparable cases with their three main differences | [LX-03-04](../features/LX-03-04-demo-two-laptop-sales.md), [LX-01-07](../features/LX-01-07-further-source-connectors.md) |
 | [LX-04-02](../features/LX-04-02-outcome-definition.md) | Outcome definition and cohort gate | [LX-04-01](../features/LX-04-01-case-similarity.md) |
 | [LX-04-03](../features/LX-04-03-calibrated-outcome-models.md) | Calibrated outcome models | [LX-04-02](../features/LX-04-02-outcome-definition.md) |
 
 ## Source
 
 The epic comes from [chapter 12](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/source/12-backlog.md) of the guide.
+
+The [LexReason guide](../../source/LexReason.md) confirms the goal and the acceptance and adds no feature.

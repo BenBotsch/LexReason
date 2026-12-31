@@ -23,6 +23,7 @@ Assign norm location, facts, supporting and opposing evidence to each element.
 - States fulfilled, not fulfilled, open and disputed
 - Rules in Python or Datalog for unambiguous requirements
 - Exceptions with traceable priority
+- Propositions with text, issue, predicate, state and evidence for and against
 
 ## Not in scope
 
@@ -32,6 +33,8 @@ The limits of the epic apply.
 
 - [ ] An element without evidence is open
 - [ ] Each exception names its priority
+- [ ] An unknown fact leaves the element open
+- [ ] A disputed point keeps the evidence of both sides
 
 The [definition of done](../definition-of-done.md) applies as well.
 
@@ -39,6 +42,8 @@ The [definition of done](../definition-of-done.md) applies as well.
 
 - `no_evidence_means_open`
 - `exception_priority`
+- `unknown_stays_open`
+- `dispute_preserved`
 
 ## Expected artifacts
 
@@ -50,8 +55,9 @@ The [definition of done](../definition-of-done.md) applies as well.
 
 ## Source
 
-[Chapter 5](../../source/05-lexreason.md) of the guide.
+[Chapter 5](../../source/05-lexreason.md) of the guide and sections 2 and 3 of the [LexReason guide](../../source/LexReason.md).
 
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: Added the propositions, the open state of unknown facts and the preserved dispute from the LexReason guide.
