@@ -1,6 +1,6 @@
 # ADR-009 Sections in the scope of a transitional rule
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -29,4 +29,4 @@ A question about §§ 434 to 479 BGB or about the EGBGB leads to `unreviewed_rul
 
 ## Origin
 
-The provision is not part of the guide. It was found in the confirmed copy of the EGBGB, and the maintainer asked for a draft of the rule on 2026-12-31. The form of the range, the priority and the checked period are new assumptions and need the approval of the maintainer.
+The provision is not part of the guide. It was found in the confirmed copy of the EGBGB, and the maintainer asked for a draft of the rule on 2026-12-31. The form of the range, the priority and the checked period were new assumptions, and the maintainer accepted them on 2026-12-31. The review of the rule itself is still open.

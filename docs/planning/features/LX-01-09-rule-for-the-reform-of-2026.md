@@ -1,5 +1,5 @@
 ---
-id: LX-01-07
+id: LX-01-09
 title: "Transitional rule for the reform of 2026"
 epic: LX-01
 status: review
@@ -10,7 +10,7 @@ created_at: 2026-12-31
 updated_at: 2026-12-31
 ---
 
-# LX-01-07 Transitional rule for the reform of 2026
+# LX-01-09 Transitional rule for the reform of 2026
 
 Epic [LX-01](../epics/LX-01-applicable-version.md) Norm snapshots and key dates
 
@@ -63,4 +63,6 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## History
 
 - 2026-12-31: Created at the request of the maintainer after the provision was found during LX-01-04.
-- 2026-12-31: Added ranges of sections and the draft of the rule. [ADR-009](../../adr/ADR-009-sections-in-the-scope.md) records the assumptions and waits for the maintainer. The review of the rule is open as well.
+- 2026-12-31: Added ranges of sections and the draft of the rule. [ADR-009](../../adr/ADR-009-sections-in-the-scope.md) records the assumptions.
+- 2026-12-31: The maintainer accepted ADR-009. The review of the rule is still open, so the feature stays in review.
+- 2026-12-31: Changed the ID from LX-01-07 to LX-01-09 before the first push, because another planned feature uses LX-01-07.

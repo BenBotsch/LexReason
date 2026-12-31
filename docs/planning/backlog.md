@@ -15,7 +15,7 @@ Select the version of a norm that applies to the case date, or abstain with a re
 | [LX-01-03](features/LX-01-03-applicable-snapshot-or-abstain.md) | Select the applicable source snapshot or abstain | done | p0 | LX-01-02, RK-02-06 |
 | [LX-01-04](features/LX-01-04-transitional-rules.md) | Transitional rules and the first gold case | done | p0 | LX-01-03 |
 | [LX-01-05](features/LX-01-05-temporal-mini-suite.md) | Offline mini suite and first report | ready | p0 | LX-01-04 |
-| [LX-01-07](features/LX-01-07-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | review | p0 | LX-01-04 |
+| [LX-01-09](features/LX-01-09-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | review | p0 | LX-01-04 |
 
 ## [LX-02](epics/LX-02-retrieval-ladder.md) Retrieval ladder from L0 to L5
 
