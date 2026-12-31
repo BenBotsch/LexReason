@@ -8,8 +8,15 @@
 4. Run the checks.
 
 ```sh
-python scripts/validate_planning.py
-python -m unittest discover -s tests
+uv sync --frozen
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy
+uv run pytest
+uv run python scripts/validate_planning.py
+uv run python scripts/build_pilot.py --check
 ```
 
-The checks need Python 3.12 and no further packages. CI runs them on Ubuntu. Windows joins with the first package.
+The checks need [uv](https://docs.astral.sh/uv/), which installs Python 3.12 if it is missing. CI runs them on Ubuntu and Windows with the built package and also audits the locked dependencies.
+
+After a change of the constructed cases, `uv run python scripts/build_pilot.py` renews the manifest and the split. A new digest marks a new revision of the data, so results of the old revision are no longer comparable.

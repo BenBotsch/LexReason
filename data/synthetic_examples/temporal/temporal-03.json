@@ -1,0 +1,111 @@
+{
+  "norm_change": "sale-of-goods-2022",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-03",
+    "family": "temporal-03",
+    "jurisdiction": "DE",
+    "goals": [
+      "price_reduction"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Betreiberin eines Cafés, kauft für den Betrieb"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Großhändler für Gastronomiegeräte"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2022-01-12",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": "2022-01-12",
+        "state": "reported",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Die Kaffeemaschine erreicht den angegebenen Druck nicht.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2022-01-13",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2022-01-13",
+        "text": "Die Maschine baut zu wenig Druck auf. Ich behalte sie nur zu einem niedrigeren Preis."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "handover_record",
+        "description": "Übergabeprotokoll mit Unterschrift beider Seiten",
+        "supports": [
+          "delivery_date"
+        ]
+      },
+      {
+        "id": "document-2",
+        "kind": "measurement",
+        "description": "Eigene Messung des Drucks",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation"
+    ],
+    "disputed": [],
+    "review": "draft"
+  }
+}

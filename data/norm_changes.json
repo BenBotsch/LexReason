@@ -1,0 +1,30 @@
+[
+  {
+    "id": "law-of-obligations-2002",
+    "provision": "Art. 229 § 5 EGBGB",
+    "applies_from": "2002-01-01",
+    "source_uri": "https://www.gesetze-im-internet.de/bgbeg/art_229__5.html",
+    "retrieved_on": "2026-12-31"
+  },
+  {
+    "id": "consumer-rights-2014",
+    "provision": "Art. 229 § 32 Abs. 1 EGBGB",
+    "applies_from": "2014-06-13",
+    "source_uri": "https://www.gesetze-im-internet.de/bgbeg/art_229__32.html",
+    "retrieved_on": "2026-12-31"
+  },
+  {
+    "id": "building-contract-2018",
+    "provision": "Art. 229 § 39 EGBGB",
+    "applies_from": "2018-01-01",
+    "source_uri": "https://www.gesetze-im-internet.de/bgbeg/art_229__39.html",
+    "retrieved_on": "2026-12-31"
+  },
+  {
+    "id": "sale-of-goods-2022",
+    "provision": "Art. 229 § 58 EGBGB",
+    "applies_from": "2022-01-01",
+    "source_uri": "https://www.gesetze-im-internet.de/bgbeg/art_229__58.html",
+    "retrieved_on": "2026-12-31"
+  }
+]

@@ -1,7 +1,7 @@
 ---
 id: LX-01
 title: "Norm snapshots and key dates"
-status: planned
+status: in_progress
 priority: p0
 depends_on: [RK-02]
 created_at: 2026-12-31

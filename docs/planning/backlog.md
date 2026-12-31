@@ -1,6 +1,6 @@
 # Backlog
 
-This file lists all features of LexReason. The feature files contain scope, acceptance criteria and tests. No feature is ready. The first one, [LX-01-01](features/LX-01-01-case-schema-and-fixtures.md), waits for [RK-01-06](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/planning/features/RK-01-06-schema-export-and-compatibility.md) in ResearchKit.
+This file lists all features of LexReason. The feature files contain scope, acceptance criteria and tests. The first one, [LX-01-01](features/LX-01-01-case-schema-and-fixtures.md), is implemented and waits for the decision on [ADR-004](../adr/ADR-004-temporal-pilot.md) and [ADR-005](../adr/ADR-005-pinned-contracts.md). [LX-01-02](features/LX-01-02-source-snapshot.md) follows.
 
 `ready` means that all dependencies are done. `idea` means that the feature needs a separate decision before it is planned. The order within an epic follows the dependencies. Dependencies between features are binding, those between epics give orientation. The [roadmap](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/planning/roadmap.md) shows the order across all repositories.
 
@@ -10,7 +10,7 @@ Select the version of a norm that applies to the case date, or abstain with a re
 
 | Feature | Title | Status | Priority | Depends on |
 |---|---|---|---|---|
-| [LX-01-01](features/LX-01-01-case-schema-and-fixtures.md) | Case schema and constructed cases | planned | p0 | RK-01-06 |
+| [LX-01-01](features/LX-01-01-case-schema-and-fixtures.md) | Case schema and constructed cases | review | p0 | RK-01-06 |
 | [LX-01-02](features/LX-01-02-source-snapshot.md) | Unchanged source snapshots with quarantine | planned | p0 | LX-01-01 |
 | [LX-01-03](features/LX-01-03-applicable-snapshot-or-abstain.md) | Select the applicable source snapshot or abstain | planned | p0 | LX-01-02, RK-02-06 |
 | [LX-01-04](features/LX-01-04-transitional-rules.md) | Transitional rules and the first gold case | planned | p0 | LX-01-03 |

@@ -1,0 +1,112 @@
+{
+  "norm_change": "building-contract-2018",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-07",
+    "family": "temporal-07",
+    "jurisdiction": "DE",
+    "goals": [
+      "expenses"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Handwerksbetrieb, baut das Parkett bei einem Kunden ein"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Großhändler für Holzböden"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2018-01-15",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": "2018-01-15",
+        "state": "reported",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Das eingebaute Parkett wölbt sich an den Stößen.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2018-02-26",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2018-02-27",
+        "text": "Das Parkett wölbt sich. Wir müssen es ausbauen und verlangen die Kosten dafür."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2018-03-02",
+        "text": "Der Raum war vermutlich zu feucht."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "delivery_note",
+        "description": "Lieferschein mit Unterschrift",
+        "supports": [
+          "delivery_date"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "humidity_record"
+    ],
+    "disputed": [
+      "defect_cause"
+    ],
+    "review": "draft"
+  }
+}

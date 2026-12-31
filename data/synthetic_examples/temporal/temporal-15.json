@@ -1,0 +1,111 @@
+{
+  "norm_change": "consumer-rights-2014",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-15",
+    "family": "temporal-15",
+    "jurisdiction": "DE",
+    "goals": [
+      "replacement"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Onlinehändler für Kameras"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": false,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Der Autofokus der gebrauchten Kamera stellt nicht scharf.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2014-07-03",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2014-07-04",
+        "text": "Der Autofokus funktioniert nicht. Ich möchte eine andere Kamera."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2014-07-08",
+        "text": "Die Kamera wurde als gebraucht verkauft."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "photo",
+        "description": "Mehrere unscharfe Probeaufnahmen",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "delivery_note",
+      "product_description"
+    ],
+    "disputed": [],
+    "review": "draft"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "lex-temporal-pilot",
+  "revision": "1",
+  "sha256": "f79f167fdcee93a481bce5ac9ddff510a400ad2048baa0cf5a015cd31863a214",
+  "source_uri": "https://github.com/BenBotsch/LexReason",
+  "license_ref": "MIT",
+  "allowed_uses": [
+    "development",
+    "evaluation"
+  ],
+  "sensitivity": "public",
+  "group_key": "family",
+  "schema_rev": "legal-case@1"
+}

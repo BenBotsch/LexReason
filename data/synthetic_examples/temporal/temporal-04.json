@@ -1,0 +1,113 @@
+{
+  "norm_change": "sale-of-goods-2022",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-04",
+    "family": "temporal-04",
+    "jurisdiction": "DE",
+    "goals": [
+      "rescission"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Privatperson, verkauft das eigene Rad über ein Kleinanzeigenportal"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": false,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2022-01-08",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Der Rahmen des gebrauchten Fahrrads hat einen Riss am Tretlager.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2022-02-02",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2022-02-03",
+        "text": "Der Rahmen ist gerissen. Ich möchte das Rad zurückgeben und mein Geld wiederhaben."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2022-02-04",
+        "text": "Bei der Übergabe war der Rahmen in Ordnung. Ich nehme das Rad nicht zurück."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "photo",
+        "description": "Foto des Risses",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "written_contract",
+      "advertisement"
+    ],
+    "disputed": [
+      "defect_cause",
+      "defect"
+    ],
+    "review": "draft"
+  }
+}

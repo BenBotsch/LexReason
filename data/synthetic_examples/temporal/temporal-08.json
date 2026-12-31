@@ -1,0 +1,104 @@
+{
+  "norm_change": "building-contract-2018",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-08",
+    "family": "temporal-08",
+    "jurisdiction": "DE",
+    "goals": [
+      "replacement"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson, lässt das Fenster durch eine Bekannte einbauen"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Onlinehändler für Fenster"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2018-01-24",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Zwischen den Scheiben des Dachfensters bildet sich Feuchtigkeit.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2018-11-05",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2018-11-06",
+        "text": "Das Fenster ist innen beschlagen. Ich möchte ein neues Fenster."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "photo",
+        "description": "Foto der beschlagenen Scheibe",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "delivery_note"
+    ],
+    "disputed": [],
+    "review": "draft"
+  }
+}

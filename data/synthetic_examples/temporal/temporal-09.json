@@ -1,0 +1,103 @@
+{
+  "norm_change": "building-contract-2018",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-09",
+    "family": "temporal-09",
+    "jurisdiction": "DE",
+    "goals": [
+      "repair"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Privatperson, verkauft nach einer Renovierung übrige Ware"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": false,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2018-01-06",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Die gebrauchte Einbauspüle ist am Ablauf undicht.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2018-01-19",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": "Beschädigte Dichtfläche am Ablauf",
+        "state": "reported",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2018-01-20",
+        "text": "Die Spüle ist undicht. Bitte lassen Sie das in Ordnung bringen."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2018-01-22",
+        "text": "Ich habe gesagt, dass die Spüle gebraucht ist."
+      }
+    ],
+    "evidence": [],
+    "missing_documents": [
+      "written_contract",
+      "advertisement"
+    ],
+    "disputed": [
+      "defect"
+    ],
+    "review": "draft"
+  }
+}

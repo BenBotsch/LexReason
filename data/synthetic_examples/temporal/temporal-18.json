@@ -1,0 +1,104 @@
+{
+  "norm_change": "law-of-obligations-2002",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-18",
+    "family": "temporal-18",
+    "jurisdiction": "DE",
+    "goals": [
+      "price_reduction"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Druckerei, kauft Papier für einen Auftrag"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Großhändler für Papier"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2002-01-14",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": "2002-01-14",
+        "state": "reported",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Das gelieferte Papier ist dünner als bestellt.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2002-01-15",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": "Lieferung einer anderen Papiersorte",
+        "state": "reported",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2002-01-15",
+        "text": "Das Papier hat nicht die bestellte Stärke. Wir zahlen nur einen Teil des Preises."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "delivery_note",
+        "description": "Lieferschein mit der Angabe der Papiersorte",
+        "supports": [
+          "delivery_date",
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation"
+    ],
+    "disputed": [],
+    "review": "draft"
+  }
+}

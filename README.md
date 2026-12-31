@@ -4,7 +4,7 @@
 
 LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
 
-> **Status.** This repository contains the plan and one constructed example case. There is no application yet, and nothing has been measured. LexReason is a research project and gives no legal advice.
+> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. There is no application yet, and nothing has been measured. LexReason is a research project and gives no legal advice.
 
 ## First demo
 
@@ -21,6 +21,15 @@ flowchart TD
     E --> F["Check elements and counterarguments"]
     F --> G["Validate evidence per statement"]
     G --> R["Review report or open points"]
+```
+
+## Check the pilot
+
+The command needs [uv](https://docs.astral.sh/uv/) and no graphics card or key. It reads all cases and compares the manifest and the split with them.
+
+```sh
+uv sync --frozen
+uv run python scripts/build_pilot.py --check
 ```
 
 ## Limits

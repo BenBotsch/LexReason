@@ -1,0 +1,34 @@
+{
+  "id": "lex-temporal-v1",
+  "dataset_digest": "f79f167fdcee93a481bce5ac9ddff510a400ad2048baa0cf5a015cd31863a214",
+  "method": "norm-change-holdout@1",
+  "seed": 0,
+  "partitions": {
+    "development": [
+      "temporal-01",
+      "temporal-02",
+      "temporal-03",
+      "temporal-04",
+      "temporal-05",
+      "temporal-06",
+      "temporal-07",
+      "temporal-08",
+      "temporal-09",
+      "temporal-10"
+    ],
+    "test": [
+      "temporal-11",
+      "temporal-12",
+      "temporal-13",
+      "temporal-14",
+      "temporal-15",
+      "temporal-16",
+      "temporal-17",
+      "temporal-18",
+      "temporal-19",
+      "temporal-20"
+    ]
+  },
+  "exclusions": [],
+  "digest": "bcc062c7c0f1479aa1c10508218b7fb199fcb51f5857b1d2c678d4d0af97d2a5"
+}

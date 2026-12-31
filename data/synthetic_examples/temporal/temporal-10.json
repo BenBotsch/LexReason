@@ -1,0 +1,113 @@
+{
+  "norm_change": "building-contract-2018",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-10",
+    "family": "temporal-10",
+    "jurisdiction": "DE",
+    "goals": [
+      "expenses",
+      "damages"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Versandhändler für Badausstattung"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Die eingebaute Duscharmatur tropft in die Wand.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2018-03-12",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2018-03-13",
+        "text": "Die Armatur tropft in die Wand. Wer bezahlt den Ausbau und den Schaden?"
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2018-03-15",
+        "text": "War die Armatur bei der Lieferung noch in der versiegelten Verpackung?"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "plumber_report",
+        "description": "Bericht eines Installateurs über die undichte Stelle",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "delivery_note"
+    ],
+    "disputed": [
+      "new_goods"
+    ],
+    "review": "draft"
+  }
+}

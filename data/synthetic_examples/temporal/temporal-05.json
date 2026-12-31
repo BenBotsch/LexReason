@@ -1,0 +1,111 @@
+{
+  "norm_change": "sale-of-goods-2022",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-05",
+    "family": "temporal-05",
+    "jurisdiction": "DE",
+    "goals": [
+      "repair",
+      "damages"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Selbstständige Person, nutzt das Tablet beruflich und privat"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Onlinehändler für Unterhaltungselektronik"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Das Display des Tablets reagiert am Rand nicht auf Berührung.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2022-02-17",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2022-02-18",
+        "text": "Das Display reagiert am Rand nicht. Bitte reparieren Sie es und ersetzen Sie mir das Leihgerät."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": null,
+        "text": "Bitte senden Sie uns zuerst einen Nachweis über die Zustellung."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "invoice_rental",
+        "description": "Rechnung über ein geliehenes Ersatzgerät",
+        "supports": []
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "delivery_note"
+    ],
+    "disputed": [
+      "buyer_status"
+    ],
+    "review": "draft"
+  }
+}

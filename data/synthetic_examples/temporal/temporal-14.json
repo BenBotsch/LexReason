@@ -1,0 +1,104 @@
+{
+  "norm_change": "consumer-rights-2014",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-14",
+    "family": "temporal-14",
+    "jurisdiction": "DE",
+    "goals": [
+      "revocation"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson, hat an der Haustür unterschrieben"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Vertreter eines Unternehmens für Wasserfilter"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2014-06-26",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Der Wasserfilter passt nicht an den vorhandenen Anschluss.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2014-06-26",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": "Falsche Größe des Anschlussstücks",
+        "state": "reported",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2014-06-30",
+        "text": "Ich fühle mich überrumpelt und will den Filter nicht behalten."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "photo",
+        "description": "Foto des Anschlusses",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "written_contract",
+      "revocation_notice"
+    ],
+    "disputed": [],
+    "review": "draft"
+  }
+}

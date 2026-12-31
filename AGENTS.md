@@ -28,7 +28,7 @@ A folder is created by the feature that fills it.
 
 | Content | Place |
 |---|---|
-| Application code | `src/`, created by LX-01 |
+| Application code | `src/lexreason/` |
 | Frozen protocols | `protocols/<task>/v1/` |
 | Data manifests and constructed cases | `data/` |
 | Research notes and findings | `research/` |
@@ -44,8 +44,12 @@ Code, documentation and commit messages are in English. Prose uses complete sent
 ## Checks before each commit
 
 ```sh
-python scripts/validate_planning.py
-python -m unittest discover -s tests
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy
+uv run pytest
+uv run python scripts/validate_planning.py
+uv run python scripts/build_pilot.py --check
 ```
 
 Also run `git status` and `git diff --check` and read the complete diff.

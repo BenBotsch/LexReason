@@ -1,0 +1,112 @@
+{
+  "norm_change": "sale-of-goods-2022",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-02",
+    "family": "temporal-02",
+    "jurisdiction": "DE",
+    "goals": [
+      "replacement"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Elektronikhändler mit Onlineshop"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2022-01-07",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Die Smartwatch erhält keine Aktualisierungen mehr und verbindet sich nicht mit dem Telefon.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2022-06-20",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": "Der Hersteller hat die Unterstützung des Modells beendet.",
+        "state": "reported",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2022-06-22",
+        "text": "Die Uhr war als aktuelles Modell beworben. Ich möchte ein Gerät, das funktioniert."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2022-06-27",
+        "text": "Für die Software ist allein der Hersteller zuständig."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "screenshot",
+        "description": "Bildschirmfoto der Fehlermeldung",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "product_description"
+    ],
+    "disputed": [
+      "defect"
+    ],
+    "review": "draft"
+  }
+}

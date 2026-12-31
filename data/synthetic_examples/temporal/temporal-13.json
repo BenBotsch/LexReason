@@ -1,0 +1,113 @@
+{
+  "norm_change": "consumer-rights-2014",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "temporal-13",
+    "family": "temporal-13",
+    "jurisdiction": "DE",
+    "goals": [
+      "repair"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Onlinehändler für Fahrräder"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2014-06-24",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Die Gangschaltung des Trekkingrads springt unter Last.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2014-08-11",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2014-08-12",
+        "text": "Die Schaltung springt beim Anfahren. Bitte reparieren Sie das Rad."
+      },
+      {
+        "id": "message-2",
+        "sender": "seller-1",
+        "day": "2014-08-14",
+        "text": "Die Schaltung muss regelmäßig eingestellt werden. Das ist kein Mangel."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "video",
+        "description": "Kurzes Video der springenden Schaltung",
+        "supports": [
+          "defect"
+        ]
+      }
+    ],
+    "missing_documents": [
+      "order_confirmation",
+      "delivery_note"
+    ],
+    "disputed": [
+      "defect",
+      "defect_cause"
+    ],
+    "review": "draft"
+  }
+}
