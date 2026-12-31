@@ -1,12 +1,12 @@
 # ADR-007 Selection of versions and its reasons for abstention
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
 ## Context
 
-[ADR-001](ADR-001-half-open-validity.md) proposes half-open intervals and abstention. It leaves open which date counts, who vouches for an interval, how a version relates to a [snapshot](ADR-006-source-snapshots.md) and what happens when several problems occur together.
+[ADR-001](ADR-001-half-open-validity.md) requires half-open intervals and abstention. It leaves open which date counts, who vouches for an interval, how a version relates to a [snapshot](ADR-006-source-snapshots.md) and what happens when several problems occur together.
 
 ## Decision
 
@@ -37,4 +37,4 @@ Transitional rules are not part of the selection. A provision whose applicable v
 
 ## Origin
 
-The inputs, the outputs and the abstention come from [chapter 5](../source/05-lexreason.md) and [chapter 12](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/source/12-backlog.md) of the guide. The use of reported dates, the review of intervals, the binding to active snapshots and the order of the reasons are new and wait for the maintainer.
+The inputs, the outputs and the abstention come from [chapter 5](../source/05-lexreason.md) and [chapter 12](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/source/12-backlog.md) of the guide. The use of reported dates, the review of intervals, the binding to active snapshots and the order of the reasons are new. The maintainer accepted them on 2026-12-31.

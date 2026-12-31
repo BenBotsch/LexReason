@@ -2,7 +2,7 @@
 id: LX-01-03
 title: "Select the applicable source snapshot or abstain"
 epic: LX-01
-status: review
+status: done
 priority: p0
 owner: unassigned
 depends_on: [LX-01-02, RK-02-06]
@@ -66,3 +66,4 @@ The [definition of done](../definition-of-done.md) applies as well.
 - 2026-12-31: `lexreason.versions` selects one version or names one of six reasons. The input `source_snapshot` is a set of ledgers, so a snapshot that was not active cannot be passed by mistake. [ADR-007](../../adr/ADR-007-version-selection.md) records the new assumptions and waits for the maintainer, as does [ADR-001](../../adr/ADR-001-half-open-validity.md).
 - 2026-12-31: Ruff, mypy, 148 tests, the planning check and the check of the pilot passed with the built package on clean copies under Windows with Python 3.12 and 3.13 and under Linux with Python 3.12. The tests noticed all 29 inserted defects, and the control run without a defect passed.
 - 2026-12-31: Only `limitations.md` of the expected artifacts exists, in [research/temporal](../../../research/temporal/limitations.md). `predictions.jsonl` and `comparison.json` are open, because version 0.1.0 of `bb-research-bench` contains neither the runner nor the comparison, and because no real provision has a reviewed period of validity. The reference labels announced in [ADR-004](../../adr/ADR-004-temporal-pilot.md) are open for the second reason as well. The accuracy is unmeasured.
+- 2026-12-31: The maintainer accepted ADR-001 and ADR-007 and closed the feature. `predictions.jsonl` and `comparison.json` remain open and need the runner, reviewed periods of validity and reference labels.

@@ -2,7 +2,7 @@
 id: LX-01-04
 title: "Transitional rules and the first gold case"
 epic: LX-01
-status: planned
+status: ready
 priority: p0
 owner: unassigned
 depends_on: [LX-01-03]

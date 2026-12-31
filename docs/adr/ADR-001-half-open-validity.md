@@ -1,6 +1,6 @@
 # ADR-001 Half-open validity intervals and abstention
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -18,4 +18,4 @@ The boundary day selects the new version. The system abstains in cases in which 
 
 ## Origin
 
-The decision was derived from the guide. The maintainer has not confirmed it yet.
+The decision was derived from the guide. The maintainer accepted it on 2026-12-31.

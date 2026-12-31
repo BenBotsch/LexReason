@@ -4,10 +4,10 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 
 | Record | Title | Status |
 |---|---|---|
-| [ADR-001](ADR-001-half-open-validity.md) | Half-open validity intervals and abstention | proposed |
+| [ADR-001](ADR-001-half-open-validity.md) | Half-open validity intervals and abstention | accepted |
 | [ADR-002](ADR-002-deterministic-citation-check.md) | Deterministic check of citations | proposed |
 | [ADR-003](ADR-003-fictional-cases-only.md) | Fictional cases only | proposed |
 | [ADR-004](ADR-004-temporal-pilot.md) | Constructed pilot over four norm changes | accepted |
 | [ADR-005](ADR-005-pinned-contracts.md) | Contracts of ResearchKit from a pinned commit | accepted |
 | [ADR-006](ADR-006-source-snapshots.md) | Confirmed snapshots of external sources | accepted |
-| [ADR-007](ADR-007-version-selection.md) | Selection of versions and its reasons for abstention | proposed |
+| [ADR-007](ADR-007-version-selection.md) | Selection of versions and its reasons for abstention | accepted |
