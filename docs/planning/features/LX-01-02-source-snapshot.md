@@ -2,7 +2,7 @@
 id: LX-01-02
 title: "Unchanged source snapshots with quarantine"
 epic: LX-01
-status: review
+status: done
 priority: p0
 owner: unassigned
 depends_on: [LX-01-01]
@@ -64,3 +64,4 @@ The [definition of done](../definition-of-done.md) applies as well.
 - 2026-12-31: Checked clean copies with the built package on Windows with Python 3.12 and 3.13 and on Linux with Python 3.12. Ruff, mypy, all tests, the planning check and the check of the pilot passed on all three. The tests noticed 25 of 26 defects that were inserted one at a time. The missed one concerned editorial notes in the full text of a provision. The test was extended and now notices it.
 - 2026-12-31: The scope is covered for one site only. The other sources in the data card have no connector and stay blocked. Sentence numbers are derived and were not compared with an official count. The links between definitions, exceptions and footnotes, which the architecture mentions, are not part of this feature. The connector offers no historical versions, so the earlier version of § 477 BGB is still missing.
 - 2026-12-31: Points of the definition of done that do not apply are the comparison with a baseline, the published result, cancellation and the model card, because there is no system or run yet. The memory limit is covered by the maximum size of a file only. The changed CI has not run on GitHub yet.
+- 2026-12-31: The maintainer accepted ADR-006 and had both snapshots confirmed, BGB with revision 20261222215511 and EGBGB with revision 20261119215516. The feature is done.

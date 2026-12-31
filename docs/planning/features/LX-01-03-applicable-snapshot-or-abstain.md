@@ -2,7 +2,7 @@
 id: LX-01-03
 title: "Select the applicable source snapshot or abstain"
 epic: LX-01
-status: planned
+status: ready
 priority: p0
 owner: unassigned
 depends_on: [LX-01-02, RK-02-06]

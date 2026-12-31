@@ -25,5 +25,10 @@
       "problem": null
     }
   ],
-  "activations": []
+  "activations": [
+    {
+      "snapshot": "25bb73cc73177baaa6125dfa62580ecc140f3e3e27e6c15359655b9a76eb6afc",
+      "at": "2026-12-31T20:26:53.096537Z"
+    }
+  ]
 }

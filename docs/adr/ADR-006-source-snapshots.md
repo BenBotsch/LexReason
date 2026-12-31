@@ -1,6 +1,6 @@
 # ADR-006 Confirmed snapshots of external sources
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -28,4 +28,4 @@ The source states the last change of a law and no period of validity. The time m
 
 ## Origin
 
-[Chapter 5](../source/05-lexreason.md) of the guide requires the snapshots, the quarantine and the rollback. The rules for the confirmation, the storage and the sentences are new and wait for the maintainer.
+[Chapter 5](../source/05-lexreason.md) of the guide requires the snapshots, the quarantine and the rollback. The rules for the confirmation, the storage and the sentences are new. The maintainer accepted them on 2026-12-31.
