@@ -41,6 +41,7 @@ No legal advice, no real case files and no calculation of deadlines while the re
 | [LX-01-09](../features/LX-01-09-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | [LX-01-04](../features/LX-01-04-transitional-rules.md) |
 | [LX-01-10](../features/LX-01-10-federal-law-gazette.md) | Connector for the Federal Law Gazette | [LX-01-02](../features/LX-01-02-source-snapshot.md) |
 | [LX-01-11](../features/LX-01-11-financed-purchases.md) | Financed purchases in the case file | [LX-01-09](../features/LX-01-09-rule-for-the-reform-of-2026.md) |
+| [LX-01-12](../features/LX-01-12-repairability-between-businesses.md) | Later start of repairability between businesses | [LX-01-11](../features/LX-01-11-financed-purchases.md) |
 
 ## Source
 
