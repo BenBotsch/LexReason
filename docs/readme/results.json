@@ -1,0 +1,56 @@
+{
+  "provision": "bgb/par-477",
+  "known_at": "2027-01-01T00:00:00Z",
+  "rows": {
+    "repository": {
+      "unknown_date": "unknown_date",
+      "periods": [
+        {
+          "from": "2021-08-01",
+          "to": "2021-09-30",
+          "outcome": "unreviewed_rule"
+        },
+        {
+          "from": "2021-10-01",
+          "to": "2022-02-28",
+          "outcome": "missing_historical_source"
+        }
+      ]
+    },
+    "fictional_versions": {
+      "unknown_date": "unknown_date",
+      "periods": [
+        {
+          "from": "2021-08-01",
+          "to": "2021-09-30",
+          "outcome": "unreviewed_rule"
+        },
+        {
+          "from": "2021-10-01",
+          "to": "2022-02-28",
+          "outcome": "unknown_financing"
+        }
+      ]
+    },
+    "fictional_versions_not_financed": {
+      "unknown_date": "unknown_date",
+      "periods": [
+        {
+          "from": "2021-08-01",
+          "to": "2021-09-30",
+          "outcome": "unreviewed_rule"
+        },
+        {
+          "from": "2021-10-01",
+          "to": "2021-12-31",
+          "outcome": "fictional-former"
+        },
+        {
+          "from": "2022-01-01",
+          "to": "2022-02-28",
+          "outcome": "fictional-current"
+        }
+      ]
+    }
+  }
+}
