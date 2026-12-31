@@ -20,3 +20,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-014](ADR-014-financed-purchases.md) | Financed purchases in the case file | accepted |
 | [ADR-015](ADR-015-repairability-between-businesses.md) | Later start of repairability between businesses | accepted |
 | [ADR-016](ADR-016-keyword-baseline.md) | Keyword baseline with a fixed budget | accepted |
+| [ADR-017](ADR-017-evidence-spans.md) | Evidence spans in the second version of the retrieval protocol | proposed |
