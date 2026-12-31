@@ -1,0 +1,78 @@
+{
+  "schema": "retrieval-report@1",
+  "command": "python -m studies.lex_ret_001.report",
+  "dataset": {
+    "ref": "lexreason-retrieval@1",
+    "digest": "9da3b328de45525975c47eab3dc2cd78233328b9230bea33cdd52eb10e0fe81d"
+  },
+  "components": {
+    "keyword-bm25@1": "24443d2fc78a39714a7a687e82862c4ca5aea4938b7032a7fa49eb34060ba375"
+  },
+  "budget": {
+    "context_tokens": {
+      "value": 1000,
+      "unit": "1"
+    },
+    "context_units": {
+      "value": 5,
+      "unit": "1"
+    },
+    "ranking_units": {
+      "value": 10,
+      "unit": "1"
+    },
+    "wall_time": {
+      "value": 600,
+      "unit": "s"
+    }
+  },
+  "counts": {
+    "groups": 20,
+    "cases": 40,
+    "answered": 40,
+    "abstained": 0,
+    "failed": 0
+  },
+  "groups_by_kind": {
+    "same_words": 8,
+    "other_words": 6,
+    "several_units": 6
+  },
+  "interval": {
+    "method": "group-bootstrap",
+    "unit": "family",
+    "weighting": "groups",
+    "level": 0.95,
+    "draws": 2000,
+    "seed": 0
+  },
+  "metrics": {
+    "recall_at_5@1": {
+      "groups_weighted": 0.75,
+      "lower": 0.575,
+      "upper": 0.9,
+      "cases_weighted": 0.75,
+      "by_kind": {
+        "same_words": 1.0,
+        "other_words": 0.3333333333333333,
+        "several_units": 0.8333333333333334
+      }
+    },
+    "ndcg_at_10@1": {
+      "groups_weighted": 0.7235888433538596,
+      "lower": 0.5540841844841,
+      "upper": 0.8827804443047871,
+      "cases_weighted": 0.7235888433538596,
+      "by_kind": {
+        "same_words": 0.9769331095982161,
+        "other_words": 0.20833333333333334,
+        "several_units": 0.9010519983819107
+      }
+    }
+  },
+  "token_limit": {
+    "relevant_in_first_ranks": 43,
+    "relevant_removed": 0,
+    "excluded": 0
+  }
+}

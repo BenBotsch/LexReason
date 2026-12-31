@@ -7,7 +7,7 @@ priority: p1
 owner: unassigned
 depends_on: [LX-02-01]
 created_at: 2026-12-31
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 ---
 
 # LX-02-06 Precision, recall and F1 of evidence spans
@@ -46,7 +46,7 @@ The [definition of done](../definition-of-done.md) applies as well.
 
 ## Expected artifacts
 
-- `protocols/retrieval/v1/metrics.yaml`
+- `protocols/retrieval/v2/metrics.yaml`
 
 ## Depends on
 
@@ -59,3 +59,4 @@ Section 2 of the [LexReason guide](../../source/LexReason.md).
 ## History
 
 - 2026-12-31: Created from the LexReason guide. No implementation and no measurement yet.
+- 2027-01-01: The expected artifact moved to version 2 of the retrieval protocol, because [ADR-016](../../adr/ADR-016-keyword-baseline.md) froze version 1. No implementation and no measurement yet.

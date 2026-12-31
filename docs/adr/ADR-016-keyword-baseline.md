@@ -1,6 +1,6 @@
 # ADR-016 Keyword baseline with a fixed budget
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -52,4 +52,4 @@ A frozen protocol is not changed. The metrics of LX-02-06 therefore need a new v
 
 ## Origin
 
-The guide supplies BM25, the checklist, both metrics, the equal budget and the rule that context follows the ranking. The unit, the parameters, the values of the budget, the form of the checklist, the fictional law and the changed dependency are new assumptions, and the maintainer has not accepted them yet.
+The guide supplies BM25, the checklist, both metrics, the equal budget and the rule that context follows the ranking. The unit, the parameters, the values of the budget, the form of the checklist, the fictional law and the changed dependency were new assumptions, and the maintainer accepted them on 2027-01-01.

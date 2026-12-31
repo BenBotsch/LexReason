@@ -1,0 +1,301 @@
+{
+  "schema": "retrieval-label@1",
+  "labels": [
+    {
+      "case_id": "retrieval-01-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-3/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-01-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-3/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-02-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-4/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-02-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-4/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-03-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-8/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-03-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-8/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-04-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-16/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-04-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-16/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-05-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-18/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-05-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-18/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-06-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-25/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-06-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-25/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-07-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-29/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-07-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-29/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-08-1",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-32/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-08-2",
+      "kind": "same_words",
+      "relevant": [
+        "qgb/par-32/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-09-1",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-7/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-09-2",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-7/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-10-1",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-12/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-10-2",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-12/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-11-1",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-19/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-11-2",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-19/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-12-1",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-24/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-12-2",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-24/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-13-1",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-28/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-13-2",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-28/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-14-1",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-34/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-14-2",
+      "kind": "other_words",
+      "relevant": [
+        "qgb/par-34/abs-1"
+      ]
+    },
+    {
+      "case_id": "retrieval-15-1",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-17/abs-2",
+        "qgb/par-17/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-15-2",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-17/abs-2",
+        "qgb/par-17/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-16-1",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-20/abs-2",
+        "qgb/par-2/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-16-2",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-20/abs-2",
+        "qgb/par-2/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-17-1",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-22/abs-3",
+        "qgb/par-23/abs-2",
+        "qgb/par-2/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-17-2",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-22/abs-3",
+        "qgb/par-23/abs-2",
+        "qgb/par-2/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-18-1",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-22/abs-1",
+        "qgb/par-21/abs-1",
+        "qgb/par-30/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-18-2",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-22/abs-1",
+        "qgb/par-21/abs-1",
+        "qgb/par-30/abs-2"
+      ]
+    },
+    {
+      "case_id": "retrieval-19-1",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-14/abs-2",
+        "qgb/par-14/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-19-2",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-14/abs-2",
+        "qgb/par-14/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-20-1",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-24/abs-1",
+        "qgb/par-24/abs-3"
+      ]
+    },
+    {
+      "case_id": "retrieval-20-2",
+      "kind": "several_units",
+      "relevant": [
+        "qgb/par-24/abs-1",
+        "qgb/par-24/abs-3"
+      ]
+    }
+  ]
+}

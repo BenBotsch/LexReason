@@ -15,7 +15,7 @@ Temporal selection with transitional rules lowers the share of wrong norm versio
 | L4 | L3 with typed references, at most two edges | Are exceptions found that are spread over several norms? |
 | L5 | L4 with cross-encoder and a separately tested search for counterarguments | How do completeness and cost change? |
 
-With reciprocal rank fusion, document $d$ gets the value $\sum_{r:d\in r}1/(k+rank_r(d))$. The starting value $k=60$ is fixed in advance. All strategies get the same final budget of passages and tokens. SPLADE, ColBERT, MMR, query decomposition, HyDE, iterative search, RAPTOR, Self-RAG, Corrective RAG, LightRAG and [HippoRAG](https://arxiv.org/abs/2405.14831) are later candidates and are compared one at a time. A generated hypothetical passage is never evidence.
+With reciprocal rank fusion, document $d$ gets the value $\sum_{r:d\in r}1/(k+rank_r(d))$. The starting value $k=60$ is fixed in advance. All strategies get the same final budget of passages and tokens, which [ADR-016](../adr/ADR-016-keyword-baseline.md) fixes for L0 and all later steps. The [first report](../../reports/retrieval-v1.md) of L0 shows its mechanics on a fictional law. SPLADE, ColBERT, MMR, query decomposition, HyDE, iterative search, RAPTOR, Self-RAG, Corrective RAG, LightRAG and [HippoRAG](https://arxiv.org/abs/2405.14831) are later candidates and are compared one at a time. A generated hypothetical passage is never evidence.
 
 ## First gold case
 

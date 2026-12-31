@@ -1,0 +1,35 @@
+{
+  "schema": "checklist@1",
+  "notice": "Fictional review points about the invented code (qgb). They say nothing about real law, and their review state exists for the tests only.",
+  "points": [
+    {
+      "id": "late-delivery",
+      "text": "Wurde die Kuriosität rechtzeitig übergeben?",
+      "facts": [
+        "contract_date",
+        "delivery_date"
+      ],
+      "address": "qgb/par-17/abs-2",
+      "review": "reviewed"
+    },
+    {
+      "id": "defective",
+      "text": "Funktioniert die Kuriosität nicht wie beschrieben?",
+      "facts": [
+        "defect"
+      ],
+      "address": "qgb/par-21/abs-1",
+      "review": "reviewed"
+    },
+    {
+      "id": "report-of-the-defect",
+      "text": "Wurde der Fehler innerhalb der Frist gemeldet?",
+      "facts": [
+        "defect_appearance_date",
+        "defect_cause"
+      ],
+      "address": "qgb/par-22/abs-3",
+      "review": "reviewed"
+    }
+  ]
+}

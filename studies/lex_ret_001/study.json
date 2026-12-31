@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "study_id": "lex-ret-001",
+  "protocol": "lex.retrieval@1",
+  "dataset": "lexreason-retrieval@1",
+  "split": "lex-retrieval-v1@1",
+  "variants": [
+    {
+      "id": "bm25",
+      "retriever": "keyword-bm25@1"
+    }
+  ],
+  "fixed": {},
+  "seeds": [
+    17
+  ],
+  "primary": "recall_at_5@1",
+  "resampling_unit": "family",
+  "failure_policy": "keep_in_denominator",
+  "network": "disabled"
+}

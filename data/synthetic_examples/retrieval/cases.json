@@ -1,0 +1,205 @@
+{
+  "schema": "retrieval-question@1",
+  "cases": [
+    {
+      "case_id": "retrieval-01-1",
+      "family": "retrieval-01",
+      "question": "Die Drehorgel klingt seit der Übergabe falsch. Muss der Verkäufer sie erneut stimmen?"
+    },
+    {
+      "case_id": "retrieval-01-2",
+      "family": "retrieval-01",
+      "question": "Wie viele Wochen hat der Verkäufer Zeit, eine Drehorgel nach der Übergabe erneut zu stimmen?"
+    },
+    {
+      "case_id": "retrieval-02-1",
+      "family": "retrieval-02",
+      "question": "Mein Kaleidoskop zeigt nur zehn Muster. Reicht das?"
+    },
+    {
+      "case_id": "retrieval-02-2",
+      "family": "retrieval-02",
+      "question": "Wie viele verschiedene Muster muss ein Kaleidoskop zeigen?"
+    },
+    {
+      "case_id": "retrieval-03-1",
+      "family": "retrieval-03",
+      "question": "Mit wie vielen Fäden muss eine Marionette geliefert werden?"
+    },
+    {
+      "case_id": "retrieval-03-2",
+      "family": "retrieval-03",
+      "question": "Die Marionette kam mit sieben Fäden. Fehlen welche?"
+    },
+    {
+      "case_id": "retrieval-04-1",
+      "family": "retrieval-04",
+      "question": "Muss eine Schatzkarte als erfunden gekennzeichnet sein?"
+    },
+    {
+      "case_id": "retrieval-04-2",
+      "family": "retrieval-04",
+      "question": "Auf der Schatzkarte steht nicht, dass sie erfunden ist. Ist das erlaubt?"
+    },
+    {
+      "case_id": "retrieval-05-1",
+      "family": "retrieval-05",
+      "question": "Muss ich als Käufer die Holzwolle zurückgeben?"
+    },
+    {
+      "case_id": "retrieval-05-2",
+      "family": "retrieval-05",
+      "question": "Bis wann gibt der Käufer die Holzwolle zurück?"
+    },
+    {
+      "case_id": "retrieval-06-1",
+      "family": "retrieval-06",
+      "question": "Welches Gebot zählt bei einer Versteigerung?"
+    },
+    {
+      "case_id": "retrieval-06-2",
+      "family": "retrieval-06",
+      "question": "Mein Gebot kam nach dem dritten Hammerschlag. Zählt es bei der Versteigerung?"
+    },
+    {
+      "case_id": "retrieval-07-1",
+      "family": "retrieval-07",
+      "question": "Wie viele Jahre muss der Verkäufer Ersatzteile vorrätig halten?"
+    },
+    {
+      "case_id": "retrieval-07-2",
+      "family": "retrieval-07",
+      "question": "Der Verkäufer hat nach vier Jahren keine Ersatzteile mehr. Darf er das?"
+    },
+    {
+      "case_id": "retrieval-08-1",
+      "family": "retrieval-08",
+      "question": "Gehört ein Koffer zum Lieferumfang der Bauchrednerpuppe?"
+    },
+    {
+      "case_id": "retrieval-08-2",
+      "family": "retrieval-08",
+      "question": "Der Koffer der Bauchrednerpuppe hat keine Luftlöcher. Fehlt etwas?"
+    },
+    {
+      "case_id": "retrieval-09-1",
+      "family": "retrieval-09",
+      "question": "In meiner Winterlandschaft unter Glas ist das Wasser nach einem Jahr milchig. Was nun?"
+    },
+    {
+      "case_id": "retrieval-09-2",
+      "family": "retrieval-09",
+      "question": "Das Glas mit den Flocken ist innen ganz trüb geworden. Bekomme ich ein anderes?"
+    },
+    {
+      "case_id": "retrieval-10-1",
+      "family": "retrieval-10",
+      "question": "Aus dem orientalischen Öllicht kommt keine Flamme. Muss der Händler dafür einstehen?"
+    },
+    {
+      "case_id": "retrieval-10-2",
+      "family": "retrieval-10",
+      "question": "Der Docht von Aladins Gefäß bleibt dunkel. Wer ist verantwortlich?"
+    },
+    {
+      "case_id": "retrieval-11-1",
+      "family": "retrieval-11",
+      "question": "Darf ich den Betrag in zehn kleinen Teilen abstottern?"
+    },
+    {
+      "case_id": "retrieval-11-2",
+      "family": "retrieval-11",
+      "question": "Kann ich das Geld über ein Jahr hinweg monatlich überweisen?"
+    },
+    {
+      "case_id": "retrieval-12-1",
+      "family": "retrieval-12",
+      "question": "Mir gefällt das Stück doch nicht. Kann ich es einfach wieder loswerden?"
+    },
+    {
+      "case_id": "retrieval-12-2",
+      "family": "retrieval-12",
+      "question": "Ich habe es mir anders überlegt. Wie lange kann ich den Handel rückgängig machen?"
+    },
+    {
+      "case_id": "retrieval-13-1",
+      "family": "retrieval-13",
+      "question": "Ich war verreist und habe meine Ware noch im Laden. Wie lange wird sie aufgehoben?"
+    },
+    {
+      "case_id": "retrieval-13-2",
+      "family": "retrieval-13",
+      "question": "Der Händler droht, mein bezahltes Stück wegzugeben, weil ich noch nicht vorbeigekommen bin. Ab wann darf er das?"
+    },
+    {
+      "case_id": "retrieval-14-1",
+      "family": "retrieval-14",
+      "question": "Kann ich gleich vor Gericht ziehen?"
+    },
+    {
+      "case_id": "retrieval-14-2",
+      "family": "retrieval-14",
+      "question": "An wen muss man sich wenden, bevor man den Richter bemüht?"
+    },
+    {
+      "case_id": "retrieval-15-1",
+      "family": "retrieval-15",
+      "question": "Es ist kein Tag für die Übergabe vereinbart, und der Verkäufer kommt zu spät. Welche Frist gilt, und mindert sich der Preis?"
+    },
+    {
+      "case_id": "retrieval-15-2",
+      "family": "retrieval-15",
+      "question": "Seit Vertragsschluss sind fünf Wochen ohne Übergabe vergangen. Welche Folgen hat das für den Preis?"
+    },
+    {
+      "case_id": "retrieval-16-1",
+      "family": "retrieval-16",
+      "question": "Die Urkunde sagt, meine Kuriosität sei hundert Jahre alt, aber das ist falsch. Ist sie eine Antiquität, und kann ich vom Vertrag zurücktreten?"
+    },
+    {
+      "case_id": "retrieval-16-2",
+      "family": "retrieval-16",
+      "question": "Ab welchem Alter liegt eine Antiquität vor, und was gilt bei einer falschen Urkunde?"
+    },
+    {
+      "case_id": "retrieval-17-1",
+      "family": "retrieval-17",
+      "question": "Ich besitze zwanzig Kuriositäten derselben Art. Innerhalb welcher Tage muss ich als Sammler einen Fehler melden?"
+    },
+    {
+      "case_id": "retrieval-17-2",
+      "family": "retrieval-17",
+      "question": "Wie lange habe ich für die Meldung von einem Fehler, und gilt für Sammler etwas anderes?"
+    },
+    {
+      "case_id": "retrieval-18-1",
+      "family": "retrieval-18",
+      "question": "Die Spieluhr funktioniert nicht wie beschrieben, weil das Werk nicht geölt ist. Kann der Käufer Reparatur verlangen?"
+    },
+    {
+      "case_id": "retrieval-18-2",
+      "family": "retrieval-18",
+      "question": "Das Werk meiner Spieluhr ist trocken und steht still. Ist sie fehlerhaft, und wer übernimmt die Reparatur?"
+    },
+    {
+      "case_id": "retrieval-19-1",
+      "family": "retrieval-19",
+      "question": "Im Geheimfach lagen Münzen und Briefe. Was darf der Käufer behalten?"
+    },
+    {
+      "case_id": "retrieval-19-2",
+      "family": "retrieval-19",
+      "question": "Darf ich alles behalten, was ich im Geheimfach finde, auch alte Briefe?"
+    },
+    {
+      "case_id": "retrieval-20-1",
+      "family": "retrieval-20",
+      "question": "Kann der Käufer eine Maßanfertigung ohne Angabe von Gründen zurückgeben?"
+    },
+    {
+      "case_id": "retrieval-20-2",
+      "family": "retrieval-20",
+      "question": "Gilt die Rückgabe innerhalb von acht Tagen auch für eine Maßanfertigung?"
+    }
+  ]
+}

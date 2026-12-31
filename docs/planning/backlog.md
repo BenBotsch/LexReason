@@ -29,7 +29,7 @@ Measure what each additional retrieval step contributes and what it costs.
 
 | Feature | Title | Status | Priority | Depends on |
 |---|---|---|---|---|
-| [LX-02-01](features/LX-02-01-bm25-baseline.md) | L0: BM25 with a rule-based checklist | planned | p1 | LX-01-02 |
+| [LX-02-01](features/LX-02-01-bm25-baseline.md) | L0: BM25 with a rule-based checklist | done | p1 | LX-01-02 |
 | [LX-02-02](features/LX-02-02-dense-and-rrf.md) | L1 and L2: dense search and rank fusion | planned | p1 | LX-02-01 |
 | [LX-02-03](features/LX-02-03-temporal-and-graph.md) | L3 and L4: temporal selection and typed references | planned | p1 | LX-02-02 |
 | [LX-02-04](features/LX-02-04-reranking-and-counterarguments.md) | L5: cross-encoder and search for counterarguments | planned | p1 | LX-02-03 |

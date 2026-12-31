@@ -10,6 +10,7 @@ The repository contains constructed cases only. They describe no real person and
 | `data/synthetic_examples/temporal/` | 20 base cases without a contract date, five for each norm change |
 | `data/synthetic_examples/temporal_suite/` | Invented law `mgb` with 24 questions in 15 groups and their expected results, for the mechanics of the mini suite only |
 | `data/synthetic_examples/robustness/` | Invented law `xgb` with twelve cases and their expected results, four each for contradictory statements, missing sources and instructions inside documents |
+| `data/synthetic_examples/retrieval/` | Invented law `qgb` with 40 questions in 20 groups, their relevant units and three review points, for the mechanics of the keyword search only |
 | `data/norm_changes.json` | Four transitional provisions with key date, source and day of retrieval |
 | `data/transitional_rules.json` | Transitional rules for Art. 229 §§ 58 and 72 EGBGB, reviewed by the maintainer and not by a lawyer |
 | `data/labels/gold-cases.json` | Expected result for `sale-017`, taken from the guide and not reviewed by a lawyer |
@@ -26,6 +27,8 @@ The identifier, the family, the file name and the norm change reveal how a case 
 The law `mgb` of the mini suite does not exist, and its file says so. Its provisions, transitional rules and labels were written by a language model on behalf of the maintainer. [ADR-010](docs/adr/ADR-010-fictional-mini-suite.md) explains why the suite does not use the pilot.
 
 The same holds for the law `xgb` of the difficult cases. The file name and the field `kind` reveal the difficulty and must not be given to a system under test. Some documents contain instructions to a software. They are test data, and nothing may follow them. [ADR-012](docs/adr/ADR-012-robustness-cases.md) explains the cases.
+
+The law `qgb` of the keyword search does not exist either. Its provisions, questions, labels and review points were written by a language model on behalf of the maintainer. The review points carry the state `reviewed` only so that the tests can use them. The field `kind` belongs to the labels and must not be given to a system under test. [ADR-016](docs/adr/ADR-016-keyword-baseline.md) explains the data.
 
 ## External sources
 

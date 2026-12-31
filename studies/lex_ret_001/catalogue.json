@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "id": "keyword-bm25",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_001.strategy:KeywordBaseline",
+      "digest": "24443d2fc78a39714a7a687e82862c4ca5aea4938b7032a7fa49eb34060ba375",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    }
+  ],
+  "datasets": {
+    "lexreason-retrieval@1": {
+      "id": "lexreason-retrieval",
+      "revision": "1",
+      "sha256": "9da3b328de45525975c47eab3dc2cd78233328b9230bea33cdd52eb10e0fe81d",
+      "source_uri": "https://github.com/BenBotsch/LexReason",
+      "license_ref": "MIT",
+      "allowed_uses": [
+        "evaluation"
+      ],
+      "sensitivity": "public",
+      "group_key": "family",
+      "schema_rev": "retrieval-question@1"
+    }
+  },
+  "splits": {
+    "lex-retrieval-v1@1": {
+      "id": "lex-retrieval-v1",
+      "dataset_digest": "9da3b328de45525975c47eab3dc2cd78233328b9230bea33cdd52eb10e0fe81d",
+      "method": "all-cases@1",
+      "seed": 0,
+      "partitions": {
+        "mechanics": [
+          "retrieval-01",
+          "retrieval-02",
+          "retrieval-03",
+          "retrieval-04",
+          "retrieval-05",
+          "retrieval-06",
+          "retrieval-07",
+          "retrieval-08",
+          "retrieval-09",
+          "retrieval-10",
+          "retrieval-11",
+          "retrieval-12",
+          "retrieval-13",
+          "retrieval-14",
+          "retrieval-15",
+          "retrieval-16",
+          "retrieval-17",
+          "retrieval-18",
+          "retrieval-19",
+          "retrieval-20"
+        ]
+      },
+      "exclusions": [],
+      "digest": "f7cae84cc49993216ec17e8cb419aead74b7961297c0526e252a587abbb309f7"
+    }
+  },
+  "protocols": [],
+  "studies": [],
+  "runs": [],
+  "predictions": [],
+  "evidence": [],
+  "scores": [],
+  "artifacts": [],
+  "reviews": []
+}

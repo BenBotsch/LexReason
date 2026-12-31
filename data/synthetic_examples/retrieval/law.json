@@ -1,0 +1,281 @@
+{
+  "schema": "fictional-sections@1",
+  "notice": "Fictional law of an invented code (qgb). None of these provisions exists.",
+  "sections": [
+    {
+      "number": 1,
+      "heading": "Anwendungsbereich",
+      "paragraphs": [
+        "Dieses Gesetz gilt für den Kauf von Kuriositäten.",
+        "Für lebende Tiere und für Speisen gilt es nicht."
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "Begriffe",
+      "paragraphs": [
+        "Kuriosität ist ein Gegenstand, der eher zum Staunen als zum Gebrauch bestimmt ist.",
+        "Antiquität ist eine Kuriosität, die älter als hundert Jahre ist.",
+        "Sammler ist, wer mehr als zwölf Kuriositäten derselben Art besitzt."
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "Drehorgel",
+      "paragraphs": [
+        "Der Verkäufer stimmt die Drehorgel vor der Übergabe.",
+        "Klingt die Drehorgel nach der Übergabe falsch, so stimmt der Verkäufer sie innerhalb von zwei Wochen erneut."
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "Kaleidoskop",
+      "paragraphs": [
+        "Ein Kaleidoskop muss mindestens zwanzig verschiedene Muster zeigen.",
+        "Lose Splitter im Rohr entfernt der Verkäufer auf seine Kosten."
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "Flaschenschiff",
+      "paragraphs": [
+        "Der Käufer darf die Flasche vor der Zahlung gegen das Licht halten.",
+        "Bricht ein Mast während des Versands, so liefert der Verkäufer ein neues Flaschenschiff."
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "Sonnenuhr",
+      "paragraphs": [
+        "Der Verkäufer richtet die Sonnenuhr am Aufstellort nach Norden aus."
+      ]
+    },
+    {
+      "number": 7,
+      "heading": "Schneekugel",
+      "paragraphs": [
+        "Die Flüssigkeit einer Schneekugel muss fünf Jahre klar bleiben.",
+        "Trübt sich die Flüssigkeit früher, so kann der Käufer die Kugel umtauschen."
+      ]
+    },
+    {
+      "number": 8,
+      "heading": "Marionette",
+      "paragraphs": [
+        "Jede Marionette wird mit neun Fäden geliefert.",
+        "Verknotete Fäden entwirrt der Verkäufer einmal kostenlos."
+      ]
+    },
+    {
+      "number": 9,
+      "heading": "Zauberkasten",
+      "paragraphs": [
+        "Dem Zauberkasten liegt eine Anleitung für jeden Trick bei.",
+        "Der Verkäufer verrät die Lösung eines Tricks keinem Dritten."
+      ]
+    },
+    {
+      "number": 10,
+      "heading": "Papiertheater",
+      "paragraphs": [
+        "Ein Papiertheater muss vollständig ausgeschnitten geliefert werden, wenn der Käufer dies verlangt."
+      ]
+    },
+    {
+      "number": 11,
+      "heading": "Lochkamera",
+      "paragraphs": [
+        "Eine Lochkamera darf außer dem Loch keine undichte Stelle haben.",
+        "Der Verkäufer legt eine Probeaufnahme bei."
+      ]
+    },
+    {
+      "number": 12,
+      "heading": "Wunderlampe",
+      "paragraphs": [
+        "Für die Erfüllung von Wünschen haftet der Verkäufer einer Wunderlampe nicht.",
+        "Er haftet jedoch dafür, dass die Lampe brennt."
+      ]
+    },
+    {
+      "number": 13,
+      "heading": "Glücksrad",
+      "paragraphs": [
+        "Alle Felder eines Glücksrads müssen gleich groß sein.",
+        "Der Käufer kann verlangen, dass der Verkäufer das Rad in seiner Gegenwart hundertmal dreht."
+      ]
+    },
+    {
+      "number": 14,
+      "heading": "Geheimfach",
+      "paragraphs": [
+        "Hat ein Möbelstück ein Geheimfach, so zeigt der Verkäufer dem Käufer dessen Öffnung.",
+        "Was der Käufer im Geheimfach findet, darf er behalten.",
+        "Briefe im Geheimfach gibt er dem früheren Eigentümer zurück."
+      ]
+    },
+    {
+      "number": 15,
+      "heading": "Zinnfiguren",
+      "paragraphs": [
+        "Zinnfiguren werden nach Gewicht verkauft.",
+        "Verbogene Bajonette zählen nicht als Fehler."
+      ]
+    },
+    {
+      "number": 16,
+      "heading": "Landkarten",
+      "paragraphs": [
+        "Eine Schatzkarte muss als erfunden gekennzeichnet sein.",
+        "Fehlt die Kennzeichnung, so erstattet der Verkäufer die Kosten einer Schatzsuche bis zu fünfzig Talern."
+      ]
+    },
+    {
+      "number": 17,
+      "heading": "Übergabe",
+      "paragraphs": [
+        "Der Verkäufer übergibt die Kuriosität am vereinbarten Tag.",
+        "Ist kein Tag vereinbart, so beträgt die Frist für die Übergabe drei Wochen ab Vertragsschluss.",
+        "Kommt der Verkäufer zu spät, so mindert sich der Preis um einen Taler je Tag."
+      ]
+    },
+    {
+      "number": 18,
+      "heading": "Verpackung",
+      "paragraphs": [
+        "Zerbrechliche Kuriositäten verpackt der Verkäufer in Holzwolle.",
+        "Der Käufer gibt die Holzwolle innerhalb eines Monats zurück."
+      ]
+    },
+    {
+      "number": 19,
+      "heading": "Zahlung",
+      "paragraphs": [
+        "Der Käufer zahlt den Preis bei der Übergabe.",
+        "Eine Ratenzahlung ist nur bis zu sechs Raten zulässig.",
+        "Zahlt der Käufer eine Rate nicht, so kann der Verkäufer eine Mahngebühr von zwei Talern verlangen."
+      ]
+    },
+    {
+      "number": 20,
+      "heading": "Echtheit",
+      "paragraphs": [
+        "Der Verkäufer einer Antiquität übergibt eine Urkunde über deren Alter.",
+        "Erweist sich die Urkunde als falsch, so kann der Käufer vom Vertrag zurücktreten."
+      ]
+    },
+    {
+      "number": 21,
+      "heading": "Fehler",
+      "paragraphs": [
+        "Eine Kuriosität ist fehlerhaft, wenn sie nicht staunen lässt oder nicht wie beschrieben funktioniert.",
+        "Übliche Gebrauchsspuren sind kein Fehler."
+      ]
+    },
+    {
+      "number": 22,
+      "heading": "Rechte bei Fehlern",
+      "paragraphs": [
+        "Ist die Kuriosität fehlerhaft, so kann der Käufer Reparatur verlangen.",
+        "Gelingt die Reparatur nicht beim zweiten Versuch, so kann der Käufer vom Vertrag zurücktreten.",
+        "Der Käufer meldet den Fehler innerhalb von vierzig Tagen."
+      ]
+    },
+    {
+      "number": 23,
+      "heading": "Ausschluss",
+      "paragraphs": [
+        "Die Rechte bei Fehlern bestehen nicht, wenn der Käufer den Fehler bei Vertragsschluss kannte.",
+        "Für Sammler verkürzt sich die Meldung auf zehn Tage."
+      ]
+    },
+    {
+      "number": 24,
+      "heading": "Rückgabe",
+      "paragraphs": [
+        "Der Käufer kann eine Kuriosität ohne Angabe von Gründen innerhalb von acht Tagen zurückgeben.",
+        "Die Kosten der Rücksendung trägt der Käufer.",
+        "Eine Maßanfertigung ist von der Rückgabe ausgenommen."
+      ]
+    },
+    {
+      "number": 25,
+      "heading": "Versteigerung",
+      "paragraphs": [
+        "Bei einer Versteigerung zählt das letzte Gebot vor dem dritten Hammerschlag.",
+        "Wer aus Versehen die Hand hebt, kann sein Gebot sofort widerrufen."
+      ]
+    },
+    {
+      "number": 26,
+      "heading": "Tausch",
+      "paragraphs": [
+        "Beim Tausch gilt jede Partei als Verkäufer des Gegenstands, den sie hergibt."
+      ]
+    },
+    {
+      "number": 27,
+      "heading": "Ausleihe",
+      "paragraphs": [
+        "Der Verkäufer kann eine Kuriosität für höchstens sieben Tage zur Probe ausleihen.",
+        "Beschädigt der Entleiher die Kuriosität, so ersetzt er den Schaden bis zur Höhe des Preises."
+      ]
+    },
+    {
+      "number": 28,
+      "heading": "Verwahrung",
+      "paragraphs": [
+        "Holt der Käufer die Kuriosität nicht ab, so verwahrt der Verkäufer sie sechzig Tage.",
+        "Danach darf der Verkäufer sie versteigern und behält eine Lagergebühr."
+      ]
+    },
+    {
+      "number": 29,
+      "heading": "Ersatzteile",
+      "paragraphs": [
+        "Der Verkäufer hält Ersatzteile zehn Jahre lang vorrätig.",
+        "Für Antiquitäten genügt eine Zeichnung des Ersatzteils."
+      ]
+    },
+    {
+      "number": 30,
+      "heading": "Spieluhr",
+      "paragraphs": [
+        "Die Melodie einer Spieluhr muss auf dem Boden angegeben sein.",
+        "Der Verkäufer ölt das Werk der Spieluhr vor der Übergabe."
+      ]
+    },
+    {
+      "number": 31,
+      "heading": "Fernrohr und Lupe",
+      "paragraphs": [
+        "Kratzer auf einer Linse muss der Verkäufer vor Vertragsschluss nennen.",
+        "Ein Lederetui gehört nur zum Fernrohr."
+      ]
+    },
+    {
+      "number": 32,
+      "heading": "Bauchrednerpuppe",
+      "paragraphs": [
+        "Der Kiefer einer Bauchrednerpuppe muss sich geräuschlos bewegen lassen.",
+        "Ein Koffer mit Luftlöchern gehört zum Lieferumfang."
+      ]
+    },
+    {
+      "number": 33,
+      "heading": "Schlüssel",
+      "paragraphs": [
+        "Zu jeder Kuriosität mit Schloss gehören zwei Schlüssel.",
+        "Verliert der Käufer beide Schlüssel, so fertigt der Verkäufer gegen Bezahlung einen neuen an."
+      ]
+    },
+    {
+      "number": 34,
+      "heading": "Streitbeilegung",
+      "paragraphs": [
+        "Vor einer Klage rufen die Parteien den Kuriositätenrat an.",
+        "Der Rat entscheidet innerhalb von dreißig Tagen."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lex.retrieval",
+  "version": 1,
+  "task": "Rank the units of a law that answer a question, or abstain with a reason.",
+  "input_schema": "retrieval-question@1",
+  "label_schema": "retrieval-label@1",
+  "metric_specs": [
+    {
+      "name": "ndcg_at_10",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    {
+      "name": "recall_at_5",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    }
+  ],
+  "budget": {
+    "context_tokens": {
+      "value": 1000,
+      "unit": "1"
+    },
+    "context_units": {
+      "value": 5,
+      "unit": "1"
+    },
+    "ranking_units": {
+      "value": 10,
+      "unit": "1"
+    },
+    "wall_time": {
+      "value": 600,
+      "unit": "s"
+    }
+  },
+  "stop_rules": [
+    "Stop when a case reads data outside the split."
+  ]
+}
