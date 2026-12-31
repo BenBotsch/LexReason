@@ -21,6 +21,8 @@ The addresses answered on 31 December 2026. EUR-Lex accepted the request without
 | Art. 229 § 58 EGBGB | <https://www.gesetze-im-internet.de/bgbeg/art_229__58.html> |
 | § 477 BGB | <https://www.gesetze-im-internet.de/bgb/__477.html> |
 | Gesetze im Internet | <https://www.gesetze-im-internet.de/> |
+| Gesetze im Internet, terms | <https://www.gesetze-im-internet.de/hinweise.html> |
+| Gesetze im Internet, schema 1.01 | <https://www.gesetze-im-internet.de/dtd/1.01/gii-norm.dtd> |
 | Recht des Bundes | <https://www.recht.bund.de/> |
 | Rechtsprechung im Internet | <https://www.rechtsprechung-im-internet.de/> |
 | Legal information portal of DigitalService | <https://digitalservice.bund.de/projekte/neues-rechtsinformationsportal> |

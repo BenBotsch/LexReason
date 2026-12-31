@@ -1,6 +1,6 @@
 # Data card
 
-The repository contains constructed cases only. They describe no real person and no real contract, and they contain no names. No external dataset has been downloaded.
+The repository contains constructed cases only. They describe no real person and no real contract, and they contain no names. External sources are kept outside the repository, and only their digests are committed.
 
 ## Constructed cases
 
@@ -22,7 +22,8 @@ The identifier, the family, the file name and the norm change reveal how a case 
 
 | Source | Planned use | Open before use |
 |---|---|---|
-| Gesetze im Internet, Recht des Bundes | Norm versions | Permitted access, historical coverage |
+| Gesetze im Internet | Current text of BGB and EGBGB | Confirmation of the snapshots, redistribution of the bytes |
+| Recht des Bundes | Norm versions | Permitted access, historical coverage |
 | Rechtsprechung im Internet | Decisions | Permitted access, licence, anonymisation |
 | EUR-Lex and Cellar | European law | Permitted access, reuse terms |
 | GerDaLIR, BenGER | Benchmarks | Licence, revision, hash |
@@ -30,3 +31,16 @@ The identifier, the family, the file name and the norm change reveal how a case 
 | MultiEURLEX, CUAD, ContractNLI | Separate tasks | Licence, revision, hash |
 
 A source stays blocked until its manifest records origin, licence, permitted use and digest.
+
+### Gesetze im Internet
+
+| Point | Finding of 2026-12-31 |
+|---|---|
+| Publisher | Bundesministerium der Justiz und für Verbraucherschutz |
+| Access | The [terms](https://www.gesetze-im-internet.de/hinweise.html) offer the XML files for automated processing. One command retrieves one archive and its schema. |
+| Licence | The site names no licence. The ledger therefore states `LicenseRef-gesetze-im-internet` and permits `local-processing` only. |
+| Coverage | Current consolidated version only. Earlier versions are not offered, so this source cannot answer a question about a contract from 2021. |
+| Authority | The texts are not the official version. That version is in the Federal Law Gazette. |
+| State of the text | The file names the last change. This is no verified period of validity. |
+
+The ledgers in `data/manifests/sources/` record the digest, address, time of retrieval and parser version of each copy. The bytes stay in the ignored folder `.sources`. Whether they may be published in this repository has not been reviewed.

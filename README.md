@@ -4,7 +4,7 @@
 
 LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
 
-> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. There is no application yet, and nothing has been measured. LexReason is a research project and gives no legal advice.
+> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and none of them has been confirmed yet. There is no application yet, and nothing has been measured. LexReason is a research project and gives no legal advice.
 
 ## First demo
 
@@ -31,6 +31,18 @@ The command needs [uv](https://docs.astral.sh/uv/) and no graphics card or key. 
 uv sync --frozen
 uv run python scripts/build_pilot.py --check
 ```
+
+## Keep a copy of a law
+
+The first command retrieves the current file of the German Civil Code from [Gesetze im Internet](https://www.gesetze-im-internet.de/) and never activates it. The second one lists all copies with their identifiers. A person reads a copy with `show` and activates it with `confirm`.
+
+```sh
+uv run python scripts/sources.py fetch gii-bgb
+uv run python scripts/sources.py status gii-bgb
+uv run python scripts/sources.py show gii-bgb <snapshot> bgb/par-477/abs-1/satz-1
+```
+
+[ADR-006](docs/adr/ADR-006-source-snapshots.md) explains the states and the addresses.
 
 ## Limits
 

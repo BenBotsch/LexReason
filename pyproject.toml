@@ -47,4 +47,5 @@ files = ["src", "scripts"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tests"]  # For the shared module gii_example.
 addopts = ["--import-mode=importlib"]

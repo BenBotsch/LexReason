@@ -1,0 +1,29 @@
+{
+  "schema": "source-ledger@1",
+  "source": {
+    "id": "gii-bgbeg",
+    "publisher": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "document_uri": "https://www.gesetze-im-internet.de/bgbeg/xml.zip",
+    "schema_uri": "https://www.gesetze-im-internet.de/dtd/1.01/gii-norm.dtd",
+    "terms_uri": "https://www.gesetze-im-internet.de/hinweise.html",
+    "license_ref": "LicenseRef-gesetze-im-internet",
+    "allowed_uses": [
+      "local-processing"
+    ],
+    "coverage": "current consolidated version only, no historical versions"
+  },
+  "snapshots": [
+    {
+      "id": "25bb73cc73177baaa6125dfa62580ecc140f3e3e27e6c15359655b9a76eb6afc",
+      "document": "3dfff3c277041cd68a0840e8c18d8e01d30eabf126eb1f96310e1dca1a0595db",
+      "schema": "95db2514fbd5e79280511d05ed45c1449616aa1123a26c594f006f6150a5acd8",
+      "parser": "gii-norm@1",
+      "document_uri": "https://www.gesetze-im-internet.de/bgbeg/xml.zip",
+      "schema_uri": "https://www.gesetze-im-internet.de/dtd/1.01/gii-norm.dtd",
+      "retrieved_at": "2026-12-31T19:51:52.721975Z",
+      "revision": "20261119215516",
+      "problem": null
+    }
+  ],
+  "activations": []
+}
