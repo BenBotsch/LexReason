@@ -1,6 +1,6 @@
 # ADR-005 Contracts of ResearchKit from a pinned commit
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -18,4 +18,4 @@ A fresh clone works without a registry account and always gets the same contract
 
 ## Origin
 
-The decision is new. The maintainer has not confirmed it yet.
+The decision is new. The maintainer accepted it on 2026-12-31.

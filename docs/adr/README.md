@@ -7,5 +7,5 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-001](ADR-001-half-open-validity.md) | Half-open validity intervals and abstention | proposed |
 | [ADR-002](ADR-002-deterministic-citation-check.md) | Deterministic check of citations | proposed |
 | [ADR-003](ADR-003-fictional-cases-only.md) | Fictional cases only | proposed |
-| [ADR-004](ADR-004-temporal-pilot.md) | Constructed pilot over four norm changes | proposed |
-| [ADR-005](ADR-005-pinned-contracts.md) | Contracts of ResearchKit from a pinned commit | proposed |
+| [ADR-004](ADR-004-temporal-pilot.md) | Constructed pilot over four norm changes | accepted |
+| [ADR-005](ADR-005-pinned-contracts.md) | Contracts of ResearchKit from a pinned commit | accepted |

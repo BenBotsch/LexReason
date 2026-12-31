@@ -1,6 +1,6 @@
 # ADR-004 Constructed pilot over four norm changes
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -35,4 +35,4 @@ No lawyer has reviewed the cases or the assignment of the disputes to the provis
 
 ## Origin
 
-The number of cases and the variants come from chapter 5 of the guide. The choice of the three further norm changes and the split are new. The maintainer has not confirmed them yet.
+The number of cases and the variants come from chapter 5 of the guide. The choice of the three further norm changes and the split are new. The maintainer accepted the decision on 2026-12-31.

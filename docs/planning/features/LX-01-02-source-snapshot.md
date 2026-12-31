@@ -2,7 +2,7 @@
 id: LX-01-02
 title: "Unchanged source snapshots with quarantine"
 epic: LX-01
-status: planned
+status: ready
 priority: p0
 owner: unassigned
 depends_on: [LX-01-01]
