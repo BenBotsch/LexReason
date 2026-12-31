@@ -1,0 +1,197 @@
+{
+  "schema": "temporal-label@1",
+  "labels": [
+    {
+      "case_id": "suite-01-1",
+      "provision": "mgb/par-1",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-1-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-01-2",
+      "provision": "mgb/par-1",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-1-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-02-1",
+      "provision": "mgb/par-2",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-2-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-02-2",
+      "provision": "mgb/par-2",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-2-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-03-1",
+      "provision": "mgb/par-3",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-3-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-03-2",
+      "provision": "mgb/par-3",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-3-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-04-1",
+      "provision": "mgb/par-4",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-4-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-04-2",
+      "provision": "mgb/par-4",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-4-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-05-1",
+      "provision": "mgb/par-5",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-5-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-05-2",
+      "provision": "mgb/par-5",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-5-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-05-3",
+      "provision": "mgb/par-5",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-5-v3",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-06-1",
+      "provision": "mgb/par-6",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-6-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-06-2",
+      "provision": "mgb/par-6",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-6-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-07-1",
+      "provision": "mgb/par-7",
+      "date_key": "contract_date",
+      "rule_id": "mgb-rocking-chairs-2020",
+      "version_id": "mgb-7-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-07-2",
+      "provision": "mgb/par-7",
+      "date_key": "delivery_date",
+      "rule_id": null,
+      "version_id": "mgb-7-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-08-1",
+      "provision": "mgb/par-8",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-8-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-08-2",
+      "provision": "mgb/par-8",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "mgb-8-v2",
+      "reason_code": null
+    },
+    {
+      "case_id": "suite-11-1",
+      "provision": "mgb/par-11",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "unknown_date"
+    },
+    {
+      "case_id": "suite-12-1",
+      "provision": "mgb/par-12",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "disputed_date"
+    },
+    {
+      "case_id": "suite-13-1",
+      "provision": "mgb/par-13",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "missing_version"
+    },
+    {
+      "case_id": "suite-14-1",
+      "provision": "mgb/par-14",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "unreviewed_version"
+    },
+    {
+      "case_id": "suite-15-1",
+      "provision": "mgb/par-15",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "overlapping_versions"
+    },
+    {
+      "case_id": "suite-16-1",
+      "provision": "mgb/par-16",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "missing_source"
+    },
+    {
+      "case_id": "suite-17-1",
+      "provision": "mgb/par-17",
+      "date_key": "contract_date",
+      "rule_id": "mgb-weather-vanes-2021",
+      "version_id": null,
+      "reason_code": "missing_historical_source"
+    }
+  ]
+}

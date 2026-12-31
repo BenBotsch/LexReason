@@ -13,3 +13,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-007](ADR-007-version-selection.md) | Selection of versions and its reasons for abstention | accepted |
 | [ADR-008](ADR-008-transitional-rules.md) | Transitional rules before validity | accepted |
 | [ADR-009](ADR-009-sections-in-the-scope.md) | Sections in the scope of a transitional rule | accepted |
+| [ADR-010](ADR-010-fictional-mini-suite.md) | Mini suite on a fictional law and packages from one commit | proposed |

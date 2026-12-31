@@ -15,7 +15,7 @@ The guide proposes four domain modules. Their names are planning decisions, and 
 | `subsumption` | `RuleEngine.evaluate` | An unknown fact stays open | planned in LX-03-02 |
 | `citations` | `ClaimVerifier.check` | A wrong version is rejected despite a correct address | planned in LX-03-03 |
 
-The proposed layout separates `domain`, `application`, `ports`, `adapters` and `bootstrap` below `src/lexreason/` and places the command line, the API and the web view in `apps/`. A folder is created by the feature that fills it. Contracts, bench and testkit are the first shared packages, and evidence, interview, retrieval and uncertainty are optional for this repository. Shared packages, design patterns, data contracts and operations are described in [ResearchKit](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/README.md).
+The proposed layout separates `domain`, `application`, `ports`, `adapters` and `bootstrap` below `src/lexreason/` and places the command line, the API and the web view in `apps/`. A folder is created by the feature that fills it. `studies/` contains the studies and connects the domain with the bench, and the package `lexreason` never imports it. Contracts, bench and testkit are the first shared packages, and evidence, interview, retrieval and uncertainty are optional for this repository. Shared packages, design patterns, data contracts and operations are described in [ResearchKit](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/README.md).
 
 ## Domain objects
 

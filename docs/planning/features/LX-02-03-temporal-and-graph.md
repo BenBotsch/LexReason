@@ -20,6 +20,7 @@ Measure the reduction of wrong versions and the value of exceptions spread over 
 
 ## Scope
 
+- Comparison of hybrid search with and without temporal selection on reviewed versions of real provisions
 - Node types norm, version, element, exception, decision, claim and evidence
 - Edges AMENDS, REQUIRES, EXCEPTS, CITES, SUPPORTS and CONTRADICTS with location and review status
 - At most two edges per expansion
@@ -56,3 +57,4 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## History
 
 - 2026-12-31: Created from the guide. No implementation and no measurement yet.
+- 2026-12-31: The maintainer moved the comparison of hybrid search from [LX-01-05](LX-01-05-temporal-mini-suite.md) to this feature. It needs reviewed versions of real provisions, which do not exist yet. [ADR-010](../../adr/ADR-010-fictional-mini-suite.md) lists findings about the bench that affect it.

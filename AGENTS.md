@@ -31,7 +31,9 @@ A folder is created by the feature that fills it.
 | Content | Place |
 |---|---|
 | Application code | `src/lexreason/` |
+| Studies with their strategies | `studies/<study>/` |
 | Frozen protocols | `protocols/<task>/v1/` |
+| Reports with their result files | `reports/` |
 | Data manifests, constructed cases, rules and reference labels | `data/` |
 | Research notes and findings | `research/` |
 | Small examples | `data/synthetic_examples/` |

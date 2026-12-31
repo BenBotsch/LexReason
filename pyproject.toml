@@ -6,7 +6,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.14"
-dependencies = ["bb-research-contracts==0.1.0"]
+dependencies = ["bb-research-contracts==0.2.0.dev0"]
 
 [project.urls]
 Repository = "https://github.com/BenBotsch/LexReason"
@@ -19,11 +19,19 @@ build-backend = "hatchling.build"
 packages = ["src/lexreason"]
 
 [dependency-groups]
-dev = ["mypy", "pytest", "ruff"]
+dev = [
+    "bb-research-bench==0.2.0.dev0",
+    "bb-research-testkit==0.1.0.dev0",
+    "mypy",
+    "pytest",
+    "ruff",
+]
 
-# Commit of the tag v0.1.0. The entry is removed once the package is on PyPI (ADR-005).
+# One commit for all packages. The entries are removed once the packages are on PyPI (ADR-010).
 [tool.uv.sources]
-bb-research-contracts = { git = "https://github.com/BenBotsch/ResearchKit", rev = "fefd33e4a411965eb648210c4e1bd97314015461", subdirectory = "packages/contracts" }
+bb-research-bench = { git = "https://github.com/BenBotsch/ResearchKit", rev = "03fd9ef3f23b1a433a46b0edb95c9024e8cbba84", subdirectory = "packages/bench" }
+bb-research-contracts = { git = "https://github.com/BenBotsch/ResearchKit", rev = "03fd9ef3f23b1a433a46b0edb95c9024e8cbba84", subdirectory = "packages/contracts" }
+bb-research-testkit = { git = "https://github.com/BenBotsch/ResearchKit", rev = "03fd9ef3f23b1a433a46b0edb95c9024e8cbba84", subdirectory = "packages/testkit" }
 
 [tool.ruff]
 line-length = 100
@@ -43,9 +51,9 @@ convention = "google"
 
 [tool.mypy]
 strict = true
-files = ["src", "scripts"]
+files = ["src", "scripts", "studies"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["tests"]  # For the shared module gii_example.
+pythonpath = [".", "tests"]  # For the studies and the shared module gii_example.
 addopts = ["--import-mode=importlib"]

@@ -37,6 +37,6 @@ jobs:
       - run: uv run --frozen pytest
       - run: uv run --frozen python scripts/validate_planning.py
       - run: uv run --frozen python scripts/build_pilot.py --check
-      # The contracts come from a Git commit and have no entry in the vulnerability database.
-      - run: uv export --frozen --all-groups --no-emit-project --no-emit-package bb-research-contracts -o requirements.txt
+      # The packages of ResearchKit come from a Git commit and have no entry in the vulnerability database.
+      - run: uv export --frozen --all-groups --no-emit-project --no-emit-package bb-research-bench --no-emit-package bb-research-contracts --no-emit-package bb-research-testkit -o requirements.txt
       - run: uvx pip-audit -r requirements.txt --disable-pip

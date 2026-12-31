@@ -7,6 +7,7 @@
 | [Research register](research/register.md) | Papers and sources with their review state |
 | [Report template](research/report-template.md) | Form of a release report |
 | [Limits of the temporal selection](../research/temporal/limitations.md) | What the selection of versions does not show |
+| [Report of the mini suite](../reports/temporal-v1.md) | First run on a fictional law, without a statement about legal quality |
 | [Backlog](planning/backlog.md) | Epics and features with status |
 | [Extraction of the guide](planning/guide-extraction.md) | Where each part of the LexReason guide went and what differs |
 | [Definition of done](planning/definition-of-done.md) | Common completion criteria |

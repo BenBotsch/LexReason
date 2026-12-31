@@ -4,7 +4,7 @@
 
 LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
 
-> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. A first transitional rule, reviewed by the maintainer, covers contracts of sale from October to December 2021. A second one for contracts up to July 2026 is a draft and not binding. There is no application, and nothing has been measured. LexReason is a research project and gives no legal advice.
+> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. A first transitional rule, reviewed by the maintainer, covers contracts of sale from October to December 2021. A second one for contracts up to July 2026 is a draft and not binding. A small offline suite compares a keyword search with and without temporal selection on an invented law. It tests the mechanics only, and nothing has been measured on real law. There is no application. LexReason is a research project and gives no legal advice.
 
 ## First demo
 
@@ -32,6 +32,14 @@ uv sync --frozen
 uv run python scripts/build_pilot.py --check
 ```
 
+## Run the mini suite
+
+The command runs both variants offline and compares the result with the committed [report](reports/temporal-v1.md). Without `--check` it writes the report again.
+
+```sh
+uv run python -m studies.lex_time_001.report --check
+```
+
 ## Keep a copy of a law
 
 The first command retrieves the current file of the German Civil Code from [Gesetze im Internet](https://www.gesetze-im-internet.de/) and never activates it. The second one lists all copies with their identifiers. A person reads a copy with `show` and activates it with `confirm`.
@@ -55,7 +63,7 @@ The public product uses predefined fictional files only. It accepts no real mand
 - [Architecture](docs/architecture/overview.md)
 - [Experiments](docs/research/experiments.md) and [research register](docs/research/register.md)
 - [Data card](DATA_CARD.md)
-- [Backlog](docs/planning/backlog.md) with 4 epics and 18 features
+- [Backlog](docs/planning/backlog.md) with 4 epics and 27 features
 - [Decisions](docs/adr/README.md)
 - [All documents](docs/README.md)
 

@@ -8,17 +8,20 @@ The repository contains constructed cases only. They describe no real person and
 |---|---|
 | `data/synthetic_examples/sale-017.json` | Single example of the case file from the guide. It is not part of the pilot. |
 | `data/synthetic_examples/temporal/` | 20 base cases without a contract date, five for each norm change |
+| `data/synthetic_examples/temporal_suite/` | Invented law `mgb` with 24 questions in 15 groups and their expected results, for the mechanics of the mini suite only |
 | `data/norm_changes.json` | Four transitional provisions with key date, source and day of retrieval |
 | `data/transitional_rules.json` | Transitional rules for Art. 229 § 58 EGBGB, reviewed by the maintainer and not by a lawyer, and for Art. 229 § 72 EGBGB, not reviewed yet |
 | `data/labels/gold-cases.json` | Expected result for `sale-017`, taken from the guide and not reviewed by a lawyer |
 | `data/manifests/lex-temporal-pilot.json` | Manifest with digest, licence and permitted uses |
 | `protocols/temporal/v1/splits.json` | Split into development and test |
 
-Each base case has three variants, with a contract on the day before the key date, on the key date and on an unknown date. The 60 examples are therefore 20 groups and never 60 independent cases. A norm change is never spread over two partitions, and each partition contains two of them.
+Each base case of the pilot has three variants, with a contract on the day before the key date, on the key date and on an unknown date. The 60 examples are therefore 20 groups and never 60 independent cases. A norm change is never spread over two partitions, and each partition contains two of them.
 
 The texts are in German, because they are used to search German law. The cases were written by a language model on behalf of the maintainer and have not been reviewed by a lawyer. The case files state no expected result. They show whether a system handles dates correctly, and they do not prove legal quality. A label belongs to the scorer and must not be given to a system under test.
 
 The identifier, the family, the file name and the norm change reveal how a case was built and must not be given to a system under test. [ADR-004](docs/adr/ADR-004-temporal-pilot.md) explains the selection.
+
+The law `mgb` of the mini suite does not exist, and its file says so. Its provisions, transitional rules and labels were written by a language model on behalf of the maintainer. [ADR-010](docs/adr/ADR-010-fictional-mini-suite.md) explains why the suite does not use the pilot.
 
 ## External sources
 

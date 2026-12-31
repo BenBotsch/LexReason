@@ -1,0 +1,295 @@
+{
+  "schema": "temporal-question@1",
+  "cases": [
+    {
+      "case_id": "suite-01-1",
+      "family": "suite-01",
+      "question": "Die Standuhr blieb am ersten Abend stehen. Wie lange muss das Uhrwerk vor der Übergabe laufen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2010-03-31",
+        "delivery_date": "2010-04-20"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-01-2",
+      "family": "suite-01",
+      "question": "Die Standuhr blieb am ersten Abend stehen. Wie lange muss das Uhrwerk vor der Übergabe laufen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2010-04-01",
+        "delivery_date": "2010-04-20"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-02-1",
+      "family": "suite-02",
+      "question": "Mein Lenkdrachen kam ohne Ersatzschnur. Was gehört dazu?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2012-08-31",
+        "delivery_date": "2012-09-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-02-2",
+      "family": "suite-02",
+      "question": "Mein Lenkdrachen kam ohne Ersatzschnur. Was gehört dazu?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2012-09-01",
+        "delivery_date": "2012-09-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-03-1",
+      "family": "suite-03",
+      "question": "Bei der Teekanne fehlt der Deckel. Bis wann muss er kommen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2008-06-30",
+        "delivery_date": "2008-07-08"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-03-2",
+      "family": "suite-03",
+      "question": "Bei der Teekanne fehlt der Deckel. Bis wann muss er kommen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2008-07-01",
+        "delivery_date": "2008-07-08"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-04-1",
+      "family": "suite-04",
+      "question": "Die Nadel des neuen Kompasses klemmt. Hätte der Verkäufer sie prüfen müssen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2015-02-28",
+        "delivery_date": "2015-03-09"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-04-2",
+      "family": "suite-04",
+      "question": "Die Nadel des neuen Kompasses klemmt. Hätte der Verkäufer sie prüfen müssen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2015-03-01",
+        "delivery_date": "2015-03-09"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-05-1",
+      "family": "suite-05",
+      "question": "Die Laterne wurde ohne Docht geliefert. Wie viele stehen mir zu?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2004-12-31",
+        "delivery_date": "2005-01-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-05-2",
+      "family": "suite-05",
+      "question": "Die Laterne wurde ohne Docht geliefert. Wie viele stehen mir zu?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2005-01-01",
+        "delivery_date": "2005-01-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-05-3",
+      "family": "suite-05",
+      "question": "Die Laterne wurde ohne Docht geliefert. Wie viele stehen mir zu?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2016-01-01",
+        "delivery_date": "2016-01-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-06-1",
+      "family": "suite-06",
+      "question": "Auf dem Globus sind die Grenzen veraltet. Welches Jahr muss er zeigen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-04-30",
+        "delivery_date": "2019-05-14"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-06-2",
+      "family": "suite-06",
+      "question": "Auf dem Globus sind die Grenzen veraltet. Welches Jahr muss er zeigen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-05-01",
+        "delivery_date": "2019-05-14"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-07-1",
+      "family": "suite-07",
+      "question": "Eine der Kufen am Schaukelstuhl ist gebrochen. Welche Last muss sie tragen?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2019-12-31",
+        "delivery_date": "2020-02-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-07-2",
+      "family": "suite-07",
+      "question": "Eine der Kufen am Schaukelstuhl ist gebrochen. Welche Last muss sie tragen?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2020-01-01",
+        "delivery_date": "2020-02-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-08-1",
+      "family": "suite-08",
+      "question": "Das Kästchen mit der Kurbel bricht mitten im Lied ab. Muss der Verkäufer es vor der Übergabe laufen lassen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2014-10-31",
+        "delivery_date": "2014-11-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-08-2",
+      "family": "suite-08",
+      "question": "Das Kästchen mit der Kurbel bricht mitten im Lied ab. Muss der Verkäufer es vor der Übergabe laufen lassen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2014-11-01",
+        "delivery_date": "2014-11-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-11-1",
+      "family": "suite-11",
+      "question": "Der Regenschirm wurde im Regen undicht. Was muss der Stoff aushalten?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": null,
+        "delivery_date": "2011-06-15"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-12-1",
+      "family": "suite-12",
+      "question": "Die Linse am Fernrohr hat Kratzer und Staub. Ist das erlaubt?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2013-01-31",
+        "delivery_date": "2013-02-10"
+      },
+      "disputed": [
+        "contract_date"
+      ]
+    },
+    {
+      "case_id": "suite-13-1",
+      "family": "suite-13",
+      "question": "Der Schlitten brach unter zwei Kindern. Wie viele muss er tragen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2011-01-15",
+        "delivery_date": "2011-01-20"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-14-1",
+      "family": "suite-14",
+      "question": "Durch das Dach vom Vogelhaus tropft Wasser. Muss es wasserdicht sein?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2016-05-02",
+        "delivery_date": "2016-05-06"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-15-1",
+      "family": "suite-15",
+      "question": "Die Seile der Hängematte sind zu kurz. Wie lang müssen sie sein?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2018-03-01",
+        "delivery_date": "2018-03-05"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-16-1",
+      "family": "suite-16",
+      "question": "Die Sanduhr läuft zu schnell. Wie viele Minuten sind richtig?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2009-09-30",
+        "delivery_date": "2009-10-05"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "suite-17-1",
+      "family": "suite-17",
+      "question": "Die Wetterfahne bewegt sich nicht bei Wind. Muss sie sich drehen?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2020-12-31",
+        "delivery_date": "2021-01-20"
+      },
+      "disputed": []
+    }
+  ]
+}

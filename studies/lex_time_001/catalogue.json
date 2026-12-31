@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "id": "keyword-newest",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_time_001.strategy:KeywordNewest",
+      "digest": "8315a896967fb09e375349692f710eaaca269ee8c6d92f9fbe3a6d030af760eb",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "keyword-temporal",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_time_001.strategy:KeywordTemporal",
+      "digest": "8315a896967fb09e375349692f710eaaca269ee8c6d92f9fbe3a6d030af760eb",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    }
+  ],
+  "datasets": {
+    "lexreason-fixtures@1": {
+      "id": "lexreason-fixtures",
+      "revision": "1",
+      "sha256": "7c211dd166269c4d37ba822e9b622af9082208d6ee01c9a544f5058d16438564",
+      "source_uri": "https://github.com/BenBotsch/LexReason",
+      "license_ref": "MIT",
+      "allowed_uses": [
+        "evaluation"
+      ],
+      "sensitivity": "public",
+      "group_key": "family",
+      "schema_rev": "temporal-question@1"
+    }
+  },
+  "splits": {
+    "lex-fixtures-v1@1": {
+      "id": "lex-fixtures-v1",
+      "dataset_digest": "7c211dd166269c4d37ba822e9b622af9082208d6ee01c9a544f5058d16438564",
+      "method": "by-solvability@1",
+      "seed": 0,
+      "partitions": {
+        "solvable": [
+          "suite-01",
+          "suite-02",
+          "suite-03",
+          "suite-04",
+          "suite-05",
+          "suite-06",
+          "suite-07",
+          "suite-08"
+        ],
+        "unsolvable": [
+          "suite-11",
+          "suite-12",
+          "suite-13",
+          "suite-14",
+          "suite-15",
+          "suite-16",
+          "suite-17"
+        ]
+      },
+      "exclusions": [],
+      "digest": "e8f5cc6b9f36897d22c9bfce73c34a108332ac4761092d661a5a0acff6d7429c"
+    }
+  },
+  "protocols": [],
+  "studies": [],
+  "runs": [],
+  "predictions": [],
+  "evidence": [],
+  "scores": [],
+  "artifacts": [],
+  "reviews": []
+}

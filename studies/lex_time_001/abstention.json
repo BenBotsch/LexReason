@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "study_id": "lex-time-001-abstention",
+  "protocol": "lex.temporal@1",
+  "dataset": "lexreason-fixtures@1",
+  "split": "lex-fixtures-v1@1",
+  "variants": [
+    {
+      "id": "keyword",
+      "retriever": "keyword-newest@1"
+    },
+    {
+      "id": "temporal",
+      "retriever": "keyword-temporal@1"
+    }
+  ],
+  "fixed": {},
+  "seeds": [
+    17
+  ],
+  "primary": "correct_abstention_rate@1",
+  "resampling_unit": "family",
+  "failure_policy": "keep_in_denominator",
+  "network": "disabled"
+}

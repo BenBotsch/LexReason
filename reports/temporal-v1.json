@@ -1,0 +1,82 @@
+{
+  "schema": "temporal-report@1",
+  "command": "python -m studies.lex_time_001.report",
+  "dataset": {
+    "ref": "lexreason-fixtures@1",
+    "digest": "7c211dd166269c4d37ba822e9b622af9082208d6ee01c9a544f5058d16438564"
+  },
+  "components": {
+    "keyword-newest@1": "8315a896967fb09e375349692f710eaaca269ee8c6d92f9fbe3a6d030af760eb",
+    "keyword-temporal@1": "8315a896967fb09e375349692f710eaaca269ee8c6d92f9fbe3a6d030af760eb"
+  },
+  "comparison": {
+    "schema_version": "1.0",
+    "metric": {
+      "name": "applicable_version_accuracy",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "Planned cases whose label names a version, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    "protocol_ref": {
+      "ref": "lex.temporal@1",
+      "digest": "cdccc19f35d0e1b54b7e2d438ffcc9d620857b2a2de1c81912eacd7206390a87"
+    },
+    "split_ref": {
+      "ref": "lex-fixtures-v1@1",
+      "digest": "e8f5cc6b9f36897d22c9bfce73c34a108332ac4761092d661a5a0acff6d7429c"
+    },
+    "partition": "solvable",
+    "baseline": {
+      "run_id": "lex-time-001.keyword.s17.a1",
+      "grades_digest": "ad250aa9eb0a5a28eb0cdb40fac983ad9fb9cd73a6efe3c7b36d11547d672d93",
+      "estimate": 0.4166666666666667,
+      "score": 0.4117647058823529,
+      "coverage": 1.0
+    },
+    "candidate": {
+      "run_id": "lex-time-001.temporal.s17.a1",
+      "grades_digest": "c46169bf0f44ab12924ba2fb31dc413917414e80ca8419c92e81a941ba8d7314",
+      "estimate": 0.875,
+      "score": 0.8823529411764706,
+      "coverage": 1.0
+    },
+    "difference": 0.45833333333333337,
+    "lower": 0.3125,
+    "upper": 0.5625,
+    "reason_code": null,
+    "effect_size": 2.3605864570171184,
+    "better": "candidate",
+    "groups": 8,
+    "cases": 17,
+    "weighting": "groups",
+    "block_length": 1,
+    "seed": 0,
+    "draws": 2000,
+    "undefined_draws": 0,
+    "mcnemar": null,
+    "context": [
+      "components",
+      "config_digest"
+    ]
+  },
+  "abstention": {
+    "partition": "unsolvable",
+    "outcomes": {
+      "keyword": {
+        "correct_reason": 0,
+        "other_reason": 0,
+        "answered": 7,
+        "failed": 0
+      },
+      "temporal": {
+        "correct_reason": 7,
+        "other_reason": 0,
+        "answered": 0,
+        "failed": 0
+      }
+    }
+  }
+}

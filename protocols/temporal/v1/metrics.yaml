@@ -1,0 +1,23 @@
+{
+  "schema": "temporal-metrics@1",
+  "protocol": "lex.temporal@1",
+  "primary": "applicable_version_accuracy@1",
+  "metrics": {
+    "applicable_version_accuracy@1": {
+      "hit": "The answer is the version of the label.",
+      "miss": "Another version, an abstention or a failure."
+    },
+    "correct_abstention_rate@1": {
+      "hit": "The system abstains with the reason of the label.",
+      "miss": "An answer, another reason or a failure."
+    }
+  },
+  "interval": {
+    "method": "paired-group-bootstrap",
+    "unit": "family",
+    "weighting": "groups",
+    "level": 0.95,
+    "draws": 2000,
+    "seed": 0
+  }
+}

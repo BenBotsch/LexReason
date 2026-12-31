@@ -1,0 +1,316 @@
+{
+  "schema": "fictional-law@1",
+  "notice": "Fictional law of an invented code (mgb). None of these provisions exists.",
+  "versions": [
+    {
+      "id": "mgb-1-v1",
+      "provision": "mgb/par-1",
+      "valid_from": "2000-01-01",
+      "valid_to": "2010-04-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer einer Standuhr lässt das Uhrwerk vor der Übergabe eine Woche laufen."
+    },
+    {
+      "id": "mgb-1-v2",
+      "provision": "mgb/par-1",
+      "valid_from": "2010-04-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer einer Standuhr lässt das Uhrwerk vor der Übergabe zwei Wochen laufen."
+    },
+    {
+      "id": "mgb-2-v1",
+      "provision": "mgb/par-2",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-09-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einem Lenkdrachen gehört eine Ersatzschnur."
+    },
+    {
+      "id": "mgb-2-v2",
+      "provision": "mgb/par-2",
+      "valid_from": "2012-09-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einem Lenkdrachen gehören zwei Ersatzschnüre und eine Spule."
+    },
+    {
+      "id": "mgb-3-v1",
+      "provision": "mgb/par-3",
+      "valid_from": "2000-01-01",
+      "valid_to": "2008-07-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Fehlt der Deckel einer Teekanne, liefert der Verkäufer ihn innerhalb von zehn Tagen nach."
+    },
+    {
+      "id": "mgb-3-v2",
+      "provision": "mgb/par-3",
+      "valid_from": "2008-07-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Fehlt der Deckel einer Teekanne, liefert der Verkäufer ihn innerhalb von zwanzig Tagen nach."
+    },
+    {
+      "id": "mgb-4-v1",
+      "provision": "mgb/par-4",
+      "valid_from": "2000-01-01",
+      "valid_to": "2015-03-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer eines Kompasses prüft die Nadel vor dem Verkauf."
+    },
+    {
+      "id": "mgb-4-v2",
+      "provision": "mgb/par-4",
+      "valid_from": "2015-03-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer eines Kompasses prüft die Nadel vor dem Verkauf und bestätigt die Prüfung schriftlich."
+    },
+    {
+      "id": "mgb-5-v1",
+      "provision": "mgb/par-5",
+      "valid_from": "2000-01-01",
+      "valid_to": "2005-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einer Laterne gehört ein Docht."
+    },
+    {
+      "id": "mgb-5-v2",
+      "provision": "mgb/par-5",
+      "valid_from": "2005-01-01",
+      "valid_to": "2016-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einer Laterne gehören zwei Dochte."
+    },
+    {
+      "id": "mgb-5-v3",
+      "provision": "mgb/par-5",
+      "valid_from": "2016-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einer Laterne gehören drei Dochte."
+    },
+    {
+      "id": "mgb-6-v1",
+      "provision": "mgb/par-6",
+      "valid_from": "2000-01-01",
+      "valid_to": "2019-05-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Globus zeigt die Grenzen des Vorjahres."
+    },
+    {
+      "id": "mgb-6-v2",
+      "provision": "mgb/par-6",
+      "valid_from": "2019-05-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Globus zeigt die Grenzen des laufenden Jahres."
+    },
+    {
+      "id": "mgb-7-v1",
+      "provision": "mgb/par-7",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Kufen eines Schaukelstuhls tragen eine Last von hundert Kilogramm."
+    },
+    {
+      "id": "mgb-7-v2",
+      "provision": "mgb/par-7",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Kufen eines Schaukelstuhls tragen eine Last von hundertfünfzig Kilogramm."
+    },
+    {
+      "id": "mgb-8-v1",
+      "provision": "mgb/par-8",
+      "valid_from": "2000-01-01",
+      "valid_to": "2014-11-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Eine Spieluhr spielt mindestens eine vollständige Melodie."
+    },
+    {
+      "id": "mgb-8-v2",
+      "provision": "mgb/par-8",
+      "valid_from": "2014-11-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Eine Spieluhr spielt mindestens zwei vollständige Melodien."
+    },
+    {
+      "id": "mgb-11-v1",
+      "provision": "mgb/par-11",
+      "valid_from": "2000-01-01",
+      "valid_to": "2011-06-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Stoff eines Regenschirms hält einen Tag Regen stand."
+    },
+    {
+      "id": "mgb-11-v2",
+      "provision": "mgb/par-11",
+      "valid_from": "2011-06-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Stoff eines Regenschirms hält zwei Tage Regen stand."
+    },
+    {
+      "id": "mgb-12-v1",
+      "provision": "mgb/par-12",
+      "valid_from": "2000-01-01",
+      "valid_to": "2013-02-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Linse eines Fernrohrs ist frei von Kratzern."
+    },
+    {
+      "id": "mgb-12-v2",
+      "provision": "mgb/par-12",
+      "valid_from": "2013-02-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Linse eines Fernrohrs ist frei von Kratzern und Staub."
+    },
+    {
+      "id": "mgb-13-v1",
+      "provision": "mgb/par-13",
+      "valid_from": "2000-01-01",
+      "valid_to": "2010-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Ein Schlitten trägt ein Kind."
+    },
+    {
+      "id": "mgb-13-v2",
+      "provision": "mgb/par-13",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Ein Schlitten trägt zwei Kinder."
+    },
+    {
+      "id": "mgb-14-v1",
+      "provision": "mgb/par-14",
+      "valid_from": "2000-01-01",
+      "valid_to": "2017-01-01",
+      "review": "draft",
+      "stored": true,
+      "text": "Das Dach eines Vogelhauses ist wasserdicht."
+    },
+    {
+      "id": "mgb-14-v2",
+      "provision": "mgb/par-14",
+      "valid_from": "2017-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Das Dach eines Vogelhauses ist wasserdicht und abnehmbar."
+    },
+    {
+      "id": "mgb-15-v1",
+      "provision": "mgb/par-15",
+      "valid_from": "2000-01-01",
+      "valid_to": "2018-07-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Seile einer Hängematte sind drei Meter lang."
+    },
+    {
+      "id": "mgb-15-v2",
+      "provision": "mgb/par-15",
+      "valid_from": "2018-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Seile einer Hängematte sind vier Meter lang."
+    },
+    {
+      "id": "mgb-16-v1",
+      "provision": "mgb/par-16",
+      "valid_from": "2000-01-01",
+      "valid_to": "2009-10-01",
+      "review": "reviewed",
+      "stored": false,
+      "text": "Eine Sanduhr läuft genau drei Minuten."
+    },
+    {
+      "id": "mgb-16-v2",
+      "provision": "mgb/par-16",
+      "valid_from": "2009-10-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Eine Sanduhr läuft genau fünf Minuten."
+    },
+    {
+      "id": "mgb-17-v2",
+      "provision": "mgb/par-17",
+      "valid_from": "2021-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Eine Wetterfahne dreht sich bei leichtem Wind."
+    }
+  ],
+  "rules": [
+    {
+      "id": "mgb-rocking-chairs-2020",
+      "provision": "mgb/par-101",
+      "laws": [],
+      "sections": [
+        {
+          "law": "mgb",
+          "first": "7",
+          "last": "7"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2020-01-01",
+      "as_of": "2019-12-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "mgb-weather-vanes-2021",
+      "provision": "mgb/par-102",
+      "laws": [],
+      "sections": [
+        {
+          "law": "mgb",
+          "first": "17",
+          "last": "17"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2021-01-01",
+      "as_of": "2020-12-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    }
+  ]
+}
