@@ -1,0 +1,43 @@
+# LexReason
+
+**Evidence-grounded legal reasoning with adaptive interviews, versioned statutes and reproducible case-level evaluation.**
+
+LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
+
+> **Status.** This repository contains the plan and one constructed example case. There is no application yet, and nothing has been measured. LexReason is a research project and gives no legal advice.
+
+## First demo
+
+Two almost identical fictional laptop sales differ in the date of the contract. The first pass lacks this date. The visitor sees why the system asks for it, which version of the norm it uses afterwards and which points remain open. A switch shows the same case with and without the temporal filter.
+
+```mermaid
+flowchart TD
+    A["Case and desired result"] --> B["Facts with their origin"]
+    B --> C{"Decisive gap?"}
+    C -->|Yes| Q["Targeted question"]
+    Q --> B
+    C -->|No| D["Check version and transitional rules"]
+    D --> E["Search norms and decisions"]
+    E --> F["Check elements and counterarguments"]
+    F --> G["Validate evidence per statement"]
+    G --> R["Review report or open points"]
+```
+
+## Limits
+
+The public product uses predefined fictional files only. It accepts no real mandates and sends nothing automatically. Before any advice in an individual case, [§ 2 RDG](https://www.gesetze-im-internet.de/rdg/__2.html) and [§ 3 RDG](https://www.gesetze-im-internet.de/rdg/__3.html) need an expert review. A disclaimer alone does not settle whether such a service is permitted.
+
+## Documentation
+
+- [Architecture](docs/architecture/overview.md)
+- [Experiments](docs/research/experiments.md) and [research register](docs/research/register.md)
+- [Data card](DATA_CARD.md)
+- [Backlog](docs/planning/backlog.md) with 4 epics and 17 features
+- [Decisions](docs/adr/README.md)
+- [All documents](docs/README.md)
+
+Contracts, benchmark rules and the roadmap across all repositories live in [ResearchKit](https://github.com/BenBotsch/ResearchKit).
+
+## Licence
+
+The code is available under the [MIT licence](LICENSE). Datasets, models and papers keep their own terms.

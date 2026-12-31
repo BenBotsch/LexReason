@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "LexReason"
+abstract: "Evidence-grounded legal reasoning with adaptive interviews, versioned statutes and reproducible case-level evaluation."
+type: software
+authors:
+  - family-names: Botsch
+    given-names: Benny
+repository-code: "https://github.com/BenBotsch/LexReason"
+license: MIT

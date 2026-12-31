@@ -1,0 +1,14 @@
+{
+  "case_id": "sale-017",
+  "family": "laptop-08",
+  "jurisdiction": "DE",
+  "goal": "repair",
+  "facts": [
+    {"key": "contract_date", "value": "2021-12-29", "state": "reported", "source": "answer-1"},
+    {"key": "delivery_date", "value": "2022-01-05", "state": "reported", "source": "answer-2"},
+    {"key": "defect_cause", "value": null, "state": "unknown", "source": "answer-3"}
+  ],
+  "disputed": ["cause_of_damage"],
+  "documents": [],
+  "review": "draft"
+}
