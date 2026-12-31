@@ -1,6 +1,6 @@
 # ADR-013 Federal Law Gazette as the first further source
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -20,4 +20,4 @@ The start of a version from 2026 can be proven with an official source. The chan
 
 ## Origin
 
-The guide names the sources without an order. The order and the limits are new assumptions, and the maintainer has not confirmed them yet.
+The guide names the sources without an order. The order and the limits were new assumptions, and the maintainer accepted them on 2026-12-31.

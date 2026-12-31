@@ -20,9 +20,9 @@ Make court decisions and further official texts available under the same rules a
 
 ## Scope
 
-- Separate connectors for Recht des Bundes, Rechtsprechung im Internet, the legal information portal of DigitalService, EUR-Lex and Cellar
+- Separate connectors for Rechtsprechung im Internet, the legal information portal of DigitalService, EUR-Lex and Cellar
 - Permitted access, data licence and historical coverage per source
-- Decision which source comes first, because the terms of all of them are still open
+- Decision when each source follows after the Federal Law Gazette, which [LX-01-10](LX-01-10-federal-law-gazette.md) covers
 
 ## Not in scope
 
@@ -59,3 +59,4 @@ Section 1 of the [LexReason guide](../../source/LexReason.md).
 
 - 2026-12-31: Created from the LexReason guide. No implementation and no measurement yet.
 - 2026-12-31: Examined access, terms and coverage of the [official sources](../../../research/sources/official-sources.md) without retrieving legal data. Negative finding: no examined source offers earlier consolidated versions of German federal law to software before 2028. [ADR-013](../../adr/ADR-013-first-further-source.md) proposes the Federal Law Gazette as the first source. The feature stays an idea until the maintainer decides.
+- 2026-12-31: The maintainer accepted ADR-013. The Federal Law Gazette moved to [LX-01-10](LX-01-10-federal-law-gazette.md), so that it does not wait for the other sources. This feature stays an idea, because the portal expects its licence and earlier versions in 2028 only and Rechtsprechung im Internet blocks automated access.

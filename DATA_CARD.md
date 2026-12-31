@@ -32,7 +32,7 @@ The same holds for the law `xgb` of the difficult cases. The file name and the f
 | Source | Planned use | Open before use |
 |---|---|---|
 | Gesetze im Internet | Current text of BGB and EGBGB | Redistribution of the bytes |
-| Recht des Bundes | Evidence for promulgation and start of validity | Terms of use, decision on [ADR-013](docs/adr/ADR-013-first-further-source.md) |
+| Recht des Bundes | Evidence for promulgation and start of validity | Terms of use, which the maintainer has to read according to [ADR-013](docs/adr/ADR-013-first-further-source.md) |
 | Rechtsprechung im Internet | Decisions | Permission for automated access |
 | Legal information portal | Norm versions and decisions | Licence and earlier versions, both expected in 2028 |
 | EUR-Lex and Cellar | European law | Reuse terms of Cellar, historical coverage |

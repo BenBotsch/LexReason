@@ -39,6 +39,7 @@ No legal advice, no real case files and no calculation of deadlines while the re
 | [LX-01-07](../features/LX-01-07-further-source-connectors.md) | Connectors for decisions and further official sources | [LX-01-02](../features/LX-01-02-source-snapshot.md) |
 | [LX-01-08](../features/LX-01-08-passage-links.md) | Links between definitions, exceptions and footnotes | [LX-01-02](../features/LX-01-02-source-snapshot.md) |
 | [LX-01-09](../features/LX-01-09-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | [LX-01-04](../features/LX-01-04-transitional-rules.md) |
+| [LX-01-10](../features/LX-01-10-federal-law-gazette.md) | Connector for the Federal Law Gazette | [LX-01-02](../features/LX-01-02-source-snapshot.md) |
 
 ## Source
 
