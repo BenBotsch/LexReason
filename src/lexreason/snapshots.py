@@ -233,6 +233,11 @@ class Ledger:
         """The active snapshot, or `None` as long as nothing was confirmed."""
         return self.get(self.activations[-1].snapshot) if self.activations else None
 
+    def active_at(self, time: Timestamp) -> Snapshot | None:
+        """Return the snapshot that was active at this time, or `None` if there was none."""
+        past = [item for item in self.activations if item.at.moment <= time.moment]
+        return self.get(past[-1].snapshot) if past else None
+
     def add(self, snapshot: Snapshot) -> Self:
         """Add a snapshot without activating it. A known one keeps its first retrieval."""
         if any(known.id == snapshot.id for known in self.snapshots):

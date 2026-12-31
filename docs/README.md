@@ -6,6 +6,7 @@
 | [Experiments](research/experiments.md) | Hypotheses, variants, data and metrics |
 | [Research register](research/register.md) | Papers and sources with their review state |
 | [Report template](research/report-template.md) | Form of a release report |
+| [Limits of the temporal selection](../research/temporal/limitations.md) | What the selection of versions does not show |
 | [Backlog](planning/backlog.md) | Epics and features with status |
 | [Definition of done](planning/definition-of-done.md) | Common completion criteria |
 | [Feature template](planning/feature-template.md) | Form of a feature file |

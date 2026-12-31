@@ -4,7 +4,7 @@
 
 LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
 
-> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. There is no application yet, and nothing has been measured. LexReason is a research project and gives no legal advice.
+> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. There is no application, and nothing has been measured. LexReason is a research project and gives no legal advice.
 
 ## First demo
 
@@ -45,6 +45,8 @@ uv run python scripts/sources.py show gii-bgb <snapshot> bgb/par-477/abs-1/satz-
 [ADR-006](docs/adr/ADR-006-source-snapshots.md) explains the states and the addresses.
 
 ## Limits
+
+The selection of versions has been tested with fictional versions only. [Its limits](research/temporal/limitations.md) are listed separately.
 
 The public product uses predefined fictional files only. It accepts no real mandates and sends nothing automatically. Before any advice in an individual case, [§ 2 RDG](https://www.gesetze-im-internet.de/rdg/__2.html) and [§ 3 RDG](https://www.gesetze-im-internet.de/rdg/__3.html) need an expert review. A disclaimer alone does not settle whether such a service is permitted.
 

@@ -69,7 +69,7 @@ class ReviewState(StrEnum):
     REVIEWED = "reviewed"
 
 
-_DATES = frozenset(
+DATES = frozenset(
     {
         FactKey.CONTRACT_DATE,
         FactKey.DELIVERY_DATE,
@@ -101,7 +101,7 @@ class Fact:
             raise ValueError(f"{self.key}: exactly an unknown fact has no value")
         if self.value is None:
             return
-        if self.key in _DATES:
+        if self.key in DATES:
             valid = type(self.value) is date
         elif self.key is FactKey.NEW_GOODS:
             valid = isinstance(self.value, bool)
@@ -117,7 +117,7 @@ class Fact:
         """Read the JSON form."""
         key_text, value, state, source = _fields(data, "key", "value", "state", "source")
         key = FactKey(key_text)
-        if key in _DATES and value is not None:
+        if key in DATES and value is not None:
             value = _day(value)
         return cls(key, value, FactState(state), _match(_NAME, source, "source"))
 
@@ -295,7 +295,7 @@ class Case:
         Raises:
             ValueError: If the key does not name a date.
         """
-        if key not in _DATES:
+        if key not in DATES:
             raise ValueError(f"{key} is not a date")
         fact = self.fact(key)
         if fact.state is not FactState.VERIFIED or not isinstance(fact.value, date):

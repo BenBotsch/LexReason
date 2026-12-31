@@ -10,3 +10,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-004](ADR-004-temporal-pilot.md) | Constructed pilot over four norm changes | accepted |
 | [ADR-005](ADR-005-pinned-contracts.md) | Contracts of ResearchKit from a pinned commit | accepted |
 | [ADR-006](ADR-006-source-snapshots.md) | Confirmed snapshots of external sources | accepted |
+| [ADR-007](ADR-007-version-selection.md) | Selection of versions and its reasons for abstention | proposed |
