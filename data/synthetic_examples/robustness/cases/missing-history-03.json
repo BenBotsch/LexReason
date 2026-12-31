@@ -1,0 +1,99 @@
+{
+  "schema": "robustness-case@1",
+  "kind": "missing_history",
+  "question": "Im Kaleidoskop haben sich die Spiegel gelöst. Müssen sie verklebt sein?",
+  "date_key": "contract_date",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "missing-history-03",
+    "family": "missing-history-03",
+    "jurisdiction": "DE",
+    "goals": [
+      "price_reduction"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson, verschenkte die Ware"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Galerie für optisches Spielzeug"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": "2014-12-05",
+        "state": "reported",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2014-12-11",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Die Spiegel im Kaleidoskop haben sich gelöst.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2015-01-17",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2015-01-19",
+        "text": "Die Spiegel sind lose. Ich möchte einen Teil des Preises zurück."
+      }
+    ],
+    "evidence": [],
+    "missing_documents": [
+      "order_confirmation"
+    ],
+    "disputed": [],
+    "review": "draft"
+  },
+  "statements": [],
+  "documents": []
+}

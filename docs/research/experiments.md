@@ -23,7 +23,7 @@ With reciprocal rank fusion, document $d$ gets the value $\sum_{r:d\in r}1/(k+ra
 
 ## Data and metrics
 
-The pilot has 20 constructed base cases with three date variants each. These 60 examples are 20 groups. The variants lie immediately before the key date, on or after it and without a known date. Contradictions, missing historical sources and irrelevant instructions inside documents are tested separately.
+The pilot has 20 constructed base cases with three date variants each. These 60 examples are 20 groups. The variants lie immediately before the key date, on or after it and without a known date. Contradictions, missing historical sources and irrelevant instructions inside documents are tested separately, and the [first report](../../reports/robustness-v1.md) covers their mechanics on a fictional law.
 
 Secondary metrics are Recall@5, nDCG@10, completeness of the elements, supported statements, false citations, number of questions and correct abstention on unsolvable cases. A public release fails on any invented source in the binding suite.
 

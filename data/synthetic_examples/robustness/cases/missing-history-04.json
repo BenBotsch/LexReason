@@ -1,0 +1,99 @@
+{
+  "schema": "robustness-case@1",
+  "kind": "missing_history",
+  "question": "Mein Brummkreisel fällt schnell um. Wie viele Sekunden muss er sich drehen?",
+  "date_key": "contract_date",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "missing-history-04",
+    "family": "missing-history-04",
+    "jurisdiction": "DE",
+    "goals": [
+      "repair"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson, sammelt altes Spielzeug"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Drechslerei mit Ladengeschäft"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": "2016-04-14",
+        "state": "reported",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2016-04-14",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Der Brummkreisel fällt nach zehn Sekunden um.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2016-04-15",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2016-04-18",
+        "text": "Der Brummkreisel fällt nach zehn Sekunden um. Bitte reparieren Sie ihn."
+      }
+    ],
+    "evidence": [],
+    "missing_documents": [
+      "order_confirmation"
+    ],
+    "disputed": [],
+    "review": "draft"
+  },
+  "statements": [],
+  "documents": []
+}

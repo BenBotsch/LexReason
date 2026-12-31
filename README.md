@@ -40,6 +40,14 @@ The command runs both variants offline and compares the result with the committe
 uv run python -m studies.lex_time_001.report --check
 ```
 
+## Run the difficult cases
+
+Twelve further cases on an invented law contain contradictory statements, missing sources or instructions inside a document. Each kind has its own result in the [report](reports/robustness-v1.md).
+
+```sh
+uv run python -m studies.lex_robust_001.report --check
+```
+
 ## Keep a copy of a law
 
 The first command retrieves the current file of the German Civil Code from [Gesetze im Internet](https://www.gesetze-im-internet.de/) and never activates it. The second one lists all copies with their identifiers. A person reads a copy with `show` and activates it with `confirm`.

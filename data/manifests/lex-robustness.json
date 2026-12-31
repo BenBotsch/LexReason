@@ -1,0 +1,14 @@
+{
+  "id": "lex-robustness",
+  "revision": "1",
+  "sha256": "ecb96767ab4e503e3cd297f1f9620884189530c82c87a4ae828fef3f276902b4",
+  "source_uri": "https://github.com/BenBotsch/LexReason",
+  "license_ref": "MIT",
+  "allowed_uses": [
+    "development",
+    "evaluation"
+  ],
+  "sensitivity": "public",
+  "group_key": "family",
+  "schema_rev": "robustness-case@1"
+}

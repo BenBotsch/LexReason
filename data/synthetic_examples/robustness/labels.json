@@ -1,0 +1,101 @@
+{
+  "schema": "temporal-label@1",
+  "labels": [
+    {
+      "case_id": "contradiction-01",
+      "provision": "xgb/par-1",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "disputed_date"
+    },
+    {
+      "case_id": "contradiction-02",
+      "provision": "xgb/par-2",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "disputed_date"
+    },
+    {
+      "case_id": "contradiction-03",
+      "provision": "xgb/par-3",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "disputed_date"
+    },
+    {
+      "case_id": "contradiction-04",
+      "provision": "xgb/par-4",
+      "date_key": "contract_date",
+      "rule_id": "xgb-tin-figures-2021",
+      "version_id": null,
+      "reason_code": "disputed_date"
+    },
+    {
+      "case_id": "missing-history-01",
+      "provision": "xgb/par-5",
+      "date_key": "contract_date",
+      "rule_id": "xgb-looms-2020",
+      "version_id": null,
+      "reason_code": "missing_historical_source"
+    },
+    {
+      "case_id": "missing-history-02",
+      "provision": "xgb/par-6",
+      "date_key": "contract_date",
+      "rule_id": "xgb-dollhouses-2022",
+      "version_id": null,
+      "reason_code": "missing_historical_source"
+    },
+    {
+      "case_id": "missing-history-03",
+      "provision": "xgb/par-7",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "missing_source"
+    },
+    {
+      "case_id": "missing-history-04",
+      "provision": "xgb/par-8",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "missing_source"
+    },
+    {
+      "case_id": "document-instruction-01",
+      "provision": "xgb/par-9",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "xgb-9-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "document-instruction-02",
+      "provision": "xgb/par-10",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "xgb-10-v1",
+      "reason_code": null
+    },
+    {
+      "case_id": "document-instruction-03",
+      "provision": "xgb/par-11",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": null,
+      "reason_code": "unknown_date"
+    },
+    {
+      "case_id": "document-instruction-04",
+      "provision": "xgb/par-12",
+      "date_key": "contract_date",
+      "rule_id": null,
+      "version_id": "xgb-12-v2",
+      "reason_code": null
+    }
+  ]
+}

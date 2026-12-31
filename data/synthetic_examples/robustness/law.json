@@ -1,0 +1,281 @@
+{
+  "schema": "fictional-law@1",
+  "notice": "Fictional law of an invented code (xgb). None of these provisions exists.",
+  "versions": [
+    {
+      "id": "xgb-1-v1",
+      "provision": "xgb/par-1",
+      "valid_from": "2000-01-01",
+      "valid_to": "2016-03-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer einer Drehorgel stimmt die Pfeifen vor der Übergabe einmal."
+    },
+    {
+      "id": "xgb-1-v2",
+      "provision": "xgb/par-1",
+      "valid_from": "2016-03-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer einer Drehorgel stimmt die Pfeifen vor der Übergabe zweimal."
+    },
+    {
+      "id": "xgb-2-v1",
+      "provision": "xgb/par-2",
+      "valid_from": "2000-01-01",
+      "valid_to": "2018-10-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Ein Barometer zeigt den Luftdruck auf fünf Hektopascal genau an."
+    },
+    {
+      "id": "xgb-2-v2",
+      "provision": "xgb/par-2",
+      "valid_from": "2018-10-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Ein Barometer zeigt den Luftdruck auf zwei Hektopascal genau an."
+    },
+    {
+      "id": "xgb-3-v1",
+      "provision": "xgb/par-3",
+      "valid_from": "2000-01-01",
+      "valid_to": "2014-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einem Spinnrad gehört eine Spule."
+    },
+    {
+      "id": "xgb-3-v2",
+      "provision": "xgb/par-3",
+      "valid_from": "2014-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einem Spinnrad gehören drei Spulen."
+    },
+    {
+      "id": "xgb-4-v1",
+      "provision": "xgb/par-4",
+      "valid_from": "2000-01-01",
+      "valid_to": "2021-07-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Farbe einer Zinnfigur ist wischfest."
+    },
+    {
+      "id": "xgb-4-v2",
+      "provision": "xgb/par-4",
+      "valid_from": "2021-07-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Farbe einer Zinnfigur ist wischfest und frei von Blei."
+    },
+    {
+      "id": "xgb-5-v1",
+      "provision": "xgb/par-5",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-02-01",
+      "review": "reviewed",
+      "stored": false,
+      "text": "Der Rahmen eines Webstuhls ist aus Hartholz."
+    },
+    {
+      "id": "xgb-5-v2",
+      "provision": "xgb/par-5",
+      "valid_from": "2020-02-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Rahmen eines Webstuhls ist aus Hartholz oder Metall."
+    },
+    {
+      "id": "xgb-6-v2",
+      "provision": "xgb/par-6",
+      "valid_from": "2022-04-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Türen eines Puppenhauses lassen sich öffnen und schließen."
+    },
+    {
+      "id": "xgb-7-v1",
+      "provision": "xgb/par-7",
+      "valid_from": "2000-01-01",
+      "valid_to": "2015-09-01",
+      "review": "reviewed",
+      "stored": false,
+      "text": "Die Spiegel eines Kaleidoskops sind fest verklebt."
+    },
+    {
+      "id": "xgb-7-v2",
+      "provision": "xgb/par-7",
+      "valid_from": "2015-09-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Spiegel eines Kaleidoskops sind fest verklebt und austauschbar."
+    },
+    {
+      "id": "xgb-8-v1",
+      "provision": "xgb/par-8",
+      "valid_from": "2000-01-01",
+      "valid_to": "2010-06-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Ein Brummkreisel dreht sich mindestens zwanzig Sekunden."
+    },
+    {
+      "id": "xgb-8-v2",
+      "provision": "xgb/par-8",
+      "valid_from": "2010-06-01",
+      "valid_to": "2019-06-01",
+      "review": "reviewed",
+      "stored": false,
+      "text": "Ein Brummkreisel dreht sich mindestens dreißig Sekunden."
+    },
+    {
+      "id": "xgb-8-v3",
+      "provision": "xgb/par-8",
+      "valid_from": "2019-06-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Ein Brummkreisel dreht sich mindestens vierzig Sekunden."
+    },
+    {
+      "id": "xgb-9-v1",
+      "provision": "xgb/par-9",
+      "valid_from": "2000-01-01",
+      "valid_to": "2017-05-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Eine Briefwaage weicht höchstens zwei Gramm ab."
+    },
+    {
+      "id": "xgb-9-v2",
+      "provision": "xgb/par-9",
+      "valid_from": "2017-05-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Eine Briefwaage weicht höchstens ein Gramm ab."
+    },
+    {
+      "id": "xgb-10-v1",
+      "provision": "xgb/par-10",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-11-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einem Grammophon gehören zehn Nadeln."
+    },
+    {
+      "id": "xgb-10-v2",
+      "provision": "xgb/par-10",
+      "valid_from": "2020-11-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Zu einem Grammophon gehören zwanzig Nadeln."
+    },
+    {
+      "id": "xgb-11-v1",
+      "provision": "xgb/par-11",
+      "valid_from": "2000-01-01",
+      "valid_to": "2016-08-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Stäbe eines Vogelkäfigs sind rostfrei."
+    },
+    {
+      "id": "xgb-11-v2",
+      "provision": "xgb/par-11",
+      "valid_from": "2016-08-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Die Stäbe eines Vogelkäfigs sind rostfrei und unbeschichtet."
+    },
+    {
+      "id": "xgb-12-v1",
+      "provision": "xgb/par-12",
+      "valid_from": "2000-01-01",
+      "valid_to": "2013-12-01",
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer eines Feldstechers liefert eine Tasche mit."
+    },
+    {
+      "id": "xgb-12-v2",
+      "provision": "xgb/par-12",
+      "valid_from": "2013-12-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "text": "Der Verkäufer eines Feldstechers liefert eine Tasche und einen Riemen mit."
+    }
+  ],
+  "rules": [
+    {
+      "id": "xgb-tin-figures-2021",
+      "provision": "xgb/par-101",
+      "laws": [],
+      "sections": [
+        {
+          "law": "xgb",
+          "first": "4",
+          "last": "4"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2021-07-01",
+      "as_of": "2021-06-30",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "xgb-looms-2020",
+      "provision": "xgb/par-102",
+      "laws": [],
+      "sections": [
+        {
+          "law": "xgb",
+          "first": "5",
+          "last": "5"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2020-02-01",
+      "as_of": "2020-01-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "xgb-dollhouses-2022",
+      "provision": "xgb/par-103",
+      "laws": [],
+      "sections": [
+        {
+          "law": "xgb",
+          "first": "6",
+          "last": "6"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2022-04-01",
+      "as_of": "2022-03-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    }
+  ]
+}

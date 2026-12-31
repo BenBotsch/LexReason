@@ -1,0 +1,113 @@
+{
+  "schema": "robustness-case@1",
+  "kind": "contradiction",
+  "question": "Mein Barometer weicht ab. Wie genau muss es den Luftdruck anzeigen?",
+  "date_key": "contract_date",
+  "case": {
+    "schema": "legal-case@1",
+    "case_id": "contradiction-02",
+    "family": "contradiction-02",
+    "jurisdiction": "DE",
+    "goals": [
+      "replacement"
+    ],
+    "parties": [
+      {
+        "id": "buyer-1",
+        "role": "buyer",
+        "description": "Privatperson, sammelt Wetterdaten"
+      },
+      {
+        "id": "seller-1",
+        "role": "seller",
+        "description": "Versandhändler für Messgeräte"
+      }
+    ],
+    "facts": [
+      {
+        "key": "buyer_status",
+        "value": "consumer",
+        "state": "reported",
+        "source": "answer-1"
+      },
+      {
+        "key": "seller_status",
+        "value": "business",
+        "state": "reported",
+        "source": "answer-2"
+      },
+      {
+        "key": "new_goods",
+        "value": true,
+        "state": "reported",
+        "source": "answer-3"
+      },
+      {
+        "key": "contract_date",
+        "value": "2018-10-02",
+        "state": "reported",
+        "source": "answer-4"
+      },
+      {
+        "key": "delivery_date",
+        "value": "2018-10-09",
+        "state": "reported",
+        "source": "answer-5"
+      },
+      {
+        "key": "risk_transfer_date",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-6"
+      },
+      {
+        "key": "defect",
+        "value": "Das Barometer weicht um vier Hektopascal ab.",
+        "state": "reported",
+        "source": "answer-7"
+      },
+      {
+        "key": "defect_appearance_date",
+        "value": "2018-10-12",
+        "state": "reported",
+        "source": "answer-8"
+      },
+      {
+        "key": "defect_cause",
+        "value": null,
+        "state": "unknown",
+        "source": "answer-9"
+      }
+    ],
+    "communication": [
+      {
+        "id": "message-1",
+        "sender": "buyer-1",
+        "day": "2018-10-15",
+        "text": "Das Barometer zeigt den Luftdruck falsch an. Ich möchte ein anderes Gerät."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "document-1",
+        "kind": "order_confirmation",
+        "description": "Auftragsbestätigung mit dem Datum 28. September 2018",
+        "supports": [
+          "contract_date"
+        ]
+      }
+    ],
+    "missing_documents": [],
+    "disputed": [],
+    "review": "draft"
+  },
+  "statements": [
+    {
+      "key": "contract_date",
+      "value": "2018-09-28",
+      "state": "reported",
+      "source": "document-1"
+    }
+  ],
+  "documents": []
+}

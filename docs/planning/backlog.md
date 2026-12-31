@@ -1,6 +1,6 @@
 # Backlog
 
-This file lists all features of LexReason. The feature files contain scope, acceptance criteria and tests. The next one is [LX-01-06](features/LX-01-06-separate-robustness-cases.md), because [LX-01-05](features/LX-01-05-temporal-mini-suite.md) waits for published packages of ResearchKit. The [extraction](guide-extraction.md) shows which part of the LexReason guide led to which entry.
+This file lists all features of LexReason. The feature files contain scope, acceptance criteria and tests. [LX-01-05](features/LX-01-05-temporal-mini-suite.md) waits for published packages of ResearchKit, and [LX-01-06](features/LX-01-06-separate-robustness-cases.md) and [LX-01-09](features/LX-01-09-rule-for-the-reform-of-2026.md) wait for the maintainer. The [extraction](guide-extraction.md) shows which part of the LexReason guide led to which entry.
 
 `ready` means that all dependencies are done. `idea` means that the feature needs a separate decision before it is planned. The order within an epic follows the dependencies. Dependencies between features are binding, those between epics give orientation. The [roadmap](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/planning/roadmap.md) shows the order across all repositories.
 
@@ -15,7 +15,7 @@ Select the version of a norm that applies to the case date, or abstain with a re
 | [LX-01-03](features/LX-01-03-applicable-snapshot-or-abstain.md) | Select the applicable source snapshot or abstain | done | p0 | LX-01-02, RK-02-06 |
 | [LX-01-04](features/LX-01-04-transitional-rules.md) | Transitional rules and the first gold case | done | p0 | LX-01-03 |
 | [LX-01-05](features/LX-01-05-temporal-mini-suite.md) | Offline mini suite and first report | review | p0 | LX-01-04 |
-| [LX-01-06](features/LX-01-06-separate-robustness-cases.md) | Separate cases for contradictions, missing sources and foreign instructions | ready | p1 | LX-01-04 |
+| [LX-01-06](features/LX-01-06-separate-robustness-cases.md) | Separate cases for contradictions, missing sources and foreign instructions | review | p1 | LX-01-04 |
 | [LX-01-07](features/LX-01-07-further-source-connectors.md) | Connectors for decisions and further official sources | idea | p2 | LX-01-02 |
 | [LX-01-08](features/LX-01-08-passage-links.md) | Links between definitions, exceptions and footnotes | done | p1 | LX-01-02 |
 | [LX-01-09](features/LX-01-09-rule-for-the-reform-of-2026.md) | Transitional rule for the reform of 2026 | review | p0 | LX-01-04 |
