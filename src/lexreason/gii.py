@@ -43,6 +43,7 @@ _LABELS = (
     ("doppelbuchst", re.compile(r"(([a-z])\2)\)")),
 )
 
+_NOTE = re.compile(r"\(\+\+\+(.*?)\+\+\+\)")
 _EDITORIAL = frozenset({"noindex", "kommentar"})
 _WINDOW = 1000  # Characters before a full stop that decide whether it ends a sentence.
 _LIST = "\ufffc"  # Stands for a list inside the running text.
@@ -77,6 +78,8 @@ class Provision:
         text: Whole text without the footnotes.
         passages: Paragraphs, sentences and numbers in their order. An annex has none,
             because its forms and tables follow no common numbering.
+        footnotes: Notes of the editor and official notes, such as `bgb/par-204/fn-1`.
+            They are not part of the law, and their number is their position.
     """
 
     address: str
@@ -84,6 +87,7 @@ class Provision:
     title: str
     text: str
     passages: tuple[Passage, ...]
+    footnotes: tuple[Passage, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -111,7 +115,7 @@ class Document:
             if provision.address == address:
                 return provision.text
             if address.startswith(provision.address + "/"):
-                for passage in provision.passages:
+                for passage in (*provision.passages, *provision.footnotes):
                     if passage.address == address:
                         return passage.text
         raise KeyError(address)
@@ -274,7 +278,20 @@ def _provision(norm: ET.Element, slug: str) -> Iterator[Provision]:
         title=_clean("".join(_strings(norm.find("metadaten/titel")))),
         text="\n".join(text for text in texts if text),
         passages=() if annex else tuple(_paragraphs(blocks, address)),
+        footnotes=tuple(
+            Passage(f"{address}/fn-{number}", note)
+            for number, note in enumerate(_footnotes(norm), start=1)
+        ),
     )
+
+
+def _footnotes(norm: ET.Element) -> Iterator[str]:
+    """Yield the notes of the editor and then the official ones."""
+    for block in norm.iterfind("textdaten/fussnoten/Content/*"):
+        # The captured text of a marked note and the text between two of them alternate.
+        yield from filter(None, map(_clean, _NOTE.split(_flat(block))))
+    for note in norm.iterfind("textdaten/text/Footnotes/Footnote"):
+        yield from filter(None, [_flat(note)])
 
 
 def _paragraphs(blocks: list[ET.Element], address: str) -> Iterator[Passage]:

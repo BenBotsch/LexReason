@@ -14,7 +14,8 @@ from urllib.parse import urlsplit
 
 from bb_contracts import Digest, Timestamp
 
-from lexreason.gii import CONNECTORS, MAX_BYTES
+from lexreason.gii import CONNECTORS, MAX_BYTES, Document
+from lexreason.links import extract
 from lexreason.snapshots import Ledger, Store
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -47,6 +48,25 @@ def show(ledger: Ledger) -> None:
         print(f"  {snapshot.id} {mark}, {snapshot.retrieved_at.to_json()}, {detail}")
 
 
+def show_links(document: Document, snapshot: Digest, address: str) -> None:
+    """Print the draft links and the unresolved references that concern an address."""
+
+    def concerns(*names: str) -> bool:
+        return any(name == address or name.startswith(address + "/") for name in names)
+
+    found = extract(document, snapshot)
+    for link in found.links:
+        if concerns(link.source, link.target):
+            place = link.location
+            quote = document.text(place.address)[place.start : place.end]
+            print(f"{link.review} {link.kind} {link.source} -> {link.target}: {quote}")
+    for item in found.unresolved:
+        place = item.location
+        if concerns(place.address):
+            quote = document.text(place.address)[place.start : place.end]
+            print(f"unresolved {item.kind} in {place.address}, {item.problem}: {quote}")
+
+
 def main() -> int:
     """Run the command line."""
     for stream in (sys.stdout, sys.stderr):
@@ -60,14 +80,15 @@ def main() -> int:
         ("fetch", "retrieve the current files without activating them"),
         ("recheck", "examine the stored bytes of a snapshot with the current parser"),
         ("show", "print the stated revision and the text below an address"),
+        ("links", "print the draft links of an address without recording them"),
         ("confirm", "activate a reviewed snapshot"),
         ("rollback", "activate a snapshot that was confirmed before"),
     ):
         command = commands.add_parser(name, help=text)
         command.add_argument("source", choices=sorted(CONNECTORS))
-        if name in ("recheck", "show", "confirm", "rollback"):
+        if name in ("recheck", "show", "links", "confirm", "rollback"):
             command.add_argument("snapshot", type=Digest)
-        if name == "show":
+        if name in ("show", "links"):
             command.add_argument("address")
     try:
         return run(parser.parse_args())
@@ -84,13 +105,16 @@ def run(args: argparse.Namespace) -> int:
     ledger = Ledger.load(path, connector.source)
     now = Timestamp(datetime.now(UTC))
     snapshot = None
-    if args.command == "show":
+    if args.command in ("show", "links"):
         document = connector.read(store, ledger.get(args.snapshot))
         try:
             text = document.text(args.address)
         except KeyError:
             raise ValueError(f"unknown address {args.address}") from None
-        print("\n".join((*document.notes, "", text)))
+        if args.command == "links":
+            show_links(document, args.snapshot, args.address)
+        else:
+            print("\n".join((*document.notes, "", text)))
         return 0
     if args.command == "fetch":
         source = connector.source

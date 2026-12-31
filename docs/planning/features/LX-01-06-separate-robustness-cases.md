@@ -2,7 +2,7 @@
 id: LX-01-06
 title: "Separate cases for contradictions, missing sources and foreign instructions"
 epic: LX-01
-status: planned
+status: ready
 priority: p1
 owner: unassigned
 depends_on: [LX-01-04]

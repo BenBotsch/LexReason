@@ -13,7 +13,7 @@ from bb_contracts import Reference, Timestamp
 from gii_example import DTD, archive, example, norm, xml
 
 from lexreason.gii import CONNECTORS
-from lexreason.snapshots import Ledger, Snapshot, SnapshotState, Store
+from lexreason.snapshots import Ledger, Snapshot, SnapshotState, Store, sha256
 
 ROOT = Path(__file__).resolve().parent.parent
 FIRST = archive(xml(norm(1, "§ 1", "<P>Alt.</P>")))
@@ -227,6 +227,8 @@ def test_command_line(
     first, second = ids()
     assert "Neu." in run("show", second, "mgb/par-1")[1]
     assert run("show", second, "mgb/par-2") == (1, "error: unknown address mgb/par-2\n")
+    assert run("links", second, "mgb/par-1") == (0, "")
+    assert run("links", second, "mgb/par-2") == (1, "error: unknown address mgb/par-2\n")
     assert run("rollback", first)[0] == 1
     assert run("confirm", first)[0] == 0
     assert run("confirm", second)[0] == 0
@@ -239,3 +241,20 @@ def test_command_line(
     assert run("confirm", ids()[2])[0] == 1
     assert run("recheck", ids()[2])[0] == 2
     assert len(ids()) == 3
+
+
+def test_links_are_printed_for_an_address(capsys: pytest.CaptureFixture[str]) -> None:
+    content = "<P>(1) Der Helm ist rot.</P><P>(2) Absatz 1 gilt nicht. Dies gilt nicht.</P>"
+    document = MGB.parse(archive(xml(norm(1, "§ 1", content))), DTD)
+    sources = load_script()
+    exception = "draft exception mgb/par-1/abs-1 -> mgb/par-1/abs-2/satz-1: Absatz 1 gilt nicht\n"
+    problem = (
+        "unresolved exception in mgb/par-1/abs-2/satz-2, implicit_reference: Dies gilt nicht\n"
+    )
+    for address, expected in (
+        ("mgb/par-1", exception + problem),
+        ("mgb/par-1/abs-1", exception),
+        ("mgb/par-1/abs-2/satz-2", problem),
+    ):
+        sources.show_links(document, sha256(b"fictional"), address)
+        assert capsys.readouterr().out == expected

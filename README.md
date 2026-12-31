@@ -50,7 +50,13 @@ uv run python scripts/sources.py status gii-bgb
 uv run python scripts/sources.py show gii-bgb <snapshot> bgb/par-477/abs-1/satz-1
 ```
 
-[ADR-006](docs/adr/ADR-006-source-snapshots.md) explains the states and the addresses.
+The command `links` prints the definitions, exceptions and footnotes that the text names explicitly for an address. They are drafts, and references that it cannot resolve are listed as well.
+
+```sh
+uv run python scripts/sources.py links gii-bgb <snapshot> bgb/par-311b
+```
+
+[ADR-006](docs/adr/ADR-006-source-snapshots.md) explains the states and the addresses, and [ADR-011](docs/adr/ADR-011-passage-links.md) explains the links.
 
 ## Limits
 

@@ -22,8 +22,10 @@ DTD = b"""<?xml version="1.0" encoding="UTF-8"?>
 <!ELEMENT standangabe (standtyp, standkommentar)>
 <!ELEMENT standtyp (#PCDATA)>
 <!ELEMENT standkommentar (#PCDATA)>
-<!ELEMENT text (Content?)>
+<!ELEMENT text (Content?, Footnotes?)>
 <!ELEMENT fussnoten (Content?)>
+<!ELEMENT Footnotes (Footnote+)>
+<!ELEMENT Footnote (#PCDATA)>
 <!ELEMENT Content (P*)>
 <!ELEMENT P (%block;)*>
 <!ELEMENT BR EMPTY>
@@ -48,18 +50,27 @@ LIST = (
 )
 
 
-def norm(number: int, label: str, content: str, division: str = "") -> str:
-    """Return one provision."""
+def norm(
+    number: int,
+    label: str,
+    content: str,
+    division: str = "",
+    notes: tuple[str, str] = ("", ""),
+) -> str:
+    """Return one provision with optional notes of the editor and an official note."""
+    editor, official = notes
     unit = (
         f"<gliederungseinheit><gliederungsbez>{division}</gliederungsbez></gliederungseinheit>"
         if division
         else ""
     )
     enbez = f"<enbez>{label}</enbez>" if label else ""
+    footnotes = f"<Footnotes><Footnote>{official}</Footnote></Footnotes>" if official else ""
+    editorial = f"<fussnoten><Content>{editor}</Content></fussnoten>" if editor else "<fussnoten/>"
     return (
         f'<norm doknr="BJNR999999999BJNE{number:09d}"><metadaten><jurabk>MGB</jurabk>{unit}{enbez}'
-        f"<titel>Mondgäste</titel></metadaten><textdaten><text><Content>{content}</Content></text>"
-        "<fussnoten/></textdaten></norm>"
+        f"<titel>Mondgäste</titel></metadaten><textdaten><text><Content>{content}</Content>"
+        f"{footnotes}</text>{editorial}</textdaten></norm>"
     )
 
 
