@@ -26,7 +26,7 @@ The guide names one issue explicitly. All other entries are derived from its tex
 | [LX-01-05](features/LX-01-05-temporal-mini-suite.md) | 1, pilot, 4, study plan | rule for seeds added |
 | [LX-01-06](features/LX-01-06-separate-robustness-cases.md) | 1, acceptance, separate tests | new |
 | [LX-01-07](features/LX-01-07-further-source-connectors.md) | 1, source pipeline, step 1 | new |
-| [LX-01-08](features/LX-01-08-passage-links.md) | 1, source pipeline, step 3 | new |
+| [LX-01-08](features/LX-01-08-passage-links.md) | 1, source pipeline, step 3 | new, done |
 | [LX-02-01](features/LX-02-01-bm25-baseline.md) | 1, L0 | none |
 | [LX-02-02](features/LX-02-02-dense-and-rrf.md) | 1, L1 and L2 | none |
 | [LX-02-03](features/LX-02-03-temporal-and-graph.md) | 1, L3, L4 and graph | none |

@@ -14,4 +14,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-008](ADR-008-transitional-rules.md) | Transitional rules before validity | accepted |
 | [ADR-009](ADR-009-sections-in-the-scope.md) | Sections in the scope of a transitional rule | accepted |
 | [ADR-010](ADR-010-fictional-mini-suite.md) | Mini suite on a fictional law and packages from one commit | accepted |
-| [ADR-011](ADR-011-passage-links.md) | Links from explicit references only | proposed |
+| [ADR-011](ADR-011-passage-links.md) | Links from explicit references only | accepted |

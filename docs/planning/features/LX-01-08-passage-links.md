@@ -2,7 +2,7 @@
 id: LX-01-08
 title: "Links between definitions, exceptions and footnotes"
 epic: LX-01
-status: review
+status: done
 priority: p1
 owner: unassigned
 depends_on: [LX-01-02]
@@ -61,3 +61,4 @@ Section 1 of the [LexReason guide](../../source/LexReason.md).
 - 2026-12-31: A sample of the drafts from both laws was read. Terms in front of a list of sections, as in § 549 (2) BGB, were wrongly taken as definitions, "jenes Gesetzes" was not recognised as another law, and "des § 910 und des § 923" ended too early. All three were corrected. The sample was not annotated, so precision and recall are unmeasured.
 - 2026-12-31: No link has been recorded or reviewed yet, and therefore none is binding. References without an address, references to other laws and letters in the long lists of §§ 308 and 309 BGB are reported and not linked.
 - 2026-12-31: Points of the definition of done that do not apply are the comparison with a baseline, the published result, cancellation and the model card, because there is no system or run. The changed CI has not run on GitHub yet, and Linux was not checked.
+- 2026-12-31: The maintainer accepted ADR-011. The feature is done. The unmeasured quality of the drafts and the sentences that are neither linked nor reported remain as known limits.

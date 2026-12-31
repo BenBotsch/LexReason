@@ -1,6 +1,6 @@
 # ADR-011 Links from explicit references only
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -25,4 +25,4 @@ A draft can be wrong. "Ansprüche nach § 5 gelten nicht" has the form of an exc
 
 ## Origin
 
-The guide asks for the links, their location and their review. The forms of a reference, the direction, the reasons and the addresses of footnotes are new assumptions and wait for the maintainer.
+The guide asks for the links, their location and their review. The forms of a reference, the direction, the reasons and the addresses of footnotes were new assumptions, and the maintainer accepted them on 2026-12-31.
