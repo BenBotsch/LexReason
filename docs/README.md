@@ -12,6 +12,8 @@
 | [Report of the difficult inputs](../reports/robustness-v1.md) | Contradictions, missing sources and instructions inside documents on a fictional law |
 | [Report of the keyword baseline](../reports/retrieval-v1.md) | Mechanics of the search and its budget on a fictional law |
 | [Report of the evidence spans](../reports/retrieval-v2.md) | How much of the returned text is evidence, on a fictional law |
+| [Report of the dense search](../reports/dense-and-rrf-v1.md) | Keyword search, dense search and fusion on two fictional laws |
+| [Model card](../MODEL_CARD.md) | Encoder of the dense search with its licence, cost and limits |
 | [Backlog](planning/backlog.md) | Epics and features with status |
 | [Extraction of the guide](planning/guide-extraction.md) | Where each part of the LexReason guide went and what differs |
 | [Definition of done](planning/definition-of-done.md) | Common completion criteria |

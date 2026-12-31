@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "study_id": "lex-ret-004",
+  "protocol": "lex.retrieval@2",
+  "dataset": "lexreason-evidence-spans@1",
+  "split": "lex-evidence-spans-v1@1",
+  "variants": [
+    {
+      "id": "bm25",
+      "retriever": "keyword-bm25-spans@1"
+    },
+    {
+      "id": "dense",
+      "retriever": "dense-bge-m3@1",
+      "index": "bge-m3-vectors@1"
+    },
+    {
+      "id": "fused",
+      "retriever": "rrf-bm25-bge-m3@1",
+      "index": "bge-m3-vectors@1"
+    }
+  ],
+  "fixed": {},
+  "seeds": [
+    17
+  ],
+  "primary": "recall_at_5@1",
+  "resampling_unit": "family",
+  "failure_policy": "keep_in_denominator",
+  "network": "disabled"
+}

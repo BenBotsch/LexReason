@@ -1,6 +1,6 @@
 # ADR-018 Dense search and rank fusion
 
-Status: proposed
+Status: accepted
 
 Date: 2027-01-01
 
@@ -34,7 +34,7 @@ The weights exceed what CI should load for every commit, and results of floating
 2. **Pinning.** A manifest in `data/manifests/models/` names the repository, the revision, the licence and the SHA-256 digest and size of every loaded file. A file with another digest is refused before it is opened. Only the ONNX files and the tokenizer are loaded, so no code of the model repository is executed. The weights stay in the ignored folder `.sources/` and are never committed.
 3. **Runtime.** The encoder runs on the CPU with `onnxruntime` and `tokenizers`. Both belong to a separate dependency group `embedding`, which neither the package nor CI needs. The free memory of the two local graphics cards depends on other programs, and a CPU suffices for the few short texts.
 4. **Text.** The model reads the heading, a line break and the text of a unit, which are the same words that BM25 searches. A question is read unchanged. The vector of the first token is normalised, as the configuration of the model prescribes. A text above 8192 tokens is refused and never cut silently.
-5. **Stored vectors.** `scripts/embed.py` writes the vectors of the fictional units and questions as 32-bit numbers together with the digest of each text and of the manifest. They are committed, which are 168 vectors with about 0.7 MB. The studies and CI read only these files, and a text without a matching digest makes the run fail. Running the script again with `--check` compares new vectors with the stored ones and allows a deviation of the cosine similarity of at most 0.0001.
+5. **Stored vectors.** `scripts/embed.py` writes the vectors of the fictional units and questions as 32-bit numbers together with the digest of each text and of the manifest. They are committed, which are 168 vectors with about 0.7 MB. The studies and CI read only these files, and a text without a matching digest makes the run fail. The command `check` of the script compares new vectors with the stored ones and allows a deviation of the cosine similarity of at most 0.0001.
 6. **L1.** The search is exact and compares the question with every unit by cosine similarity. There is no approximate index and no threshold. The address decides a tie. The sparse and the multi-vector output of BGE-M3 are not used, because they would be further methods for [LX-02-07](../planning/features/LX-02-07-further-retrieval-methods.md).
 7. **L2.** Reciprocal rank fusion adds 1 / (60 + rank) for the first 100 units of the ranking of L0 and of L1. A unit missing from a ranking gets nothing from it. Both rankings have the same weight, the address decides a tie, and neither value is tuned.
 8. **Same conditions.** All three variants share the units, the budget, the neighbours and the token count of [ADR-016](ADR-016-keyword-baseline.md). L1 against L0 exchanges the ranking, and L2 against L1 adds only the keyword ranking and the fusion.
@@ -66,4 +66,4 @@ The number of returned units stays the same, so the span precision can rise only
 
 ## Origin
 
-The guide supplies the three models, the fusion with k = 60 and the equal budget. The choice of the model, the pinning, the runtime, the stored vectors, the depth of the fusion and the two studies are new assumptions, and the maintainer has not accepted them yet.
+The guide supplies the three models, the fusion with k = 60 and the equal budget. The choice of the model, the pinning, the runtime, the stored vectors, the depth of the fusion and the two studies were new assumptions, and the maintainer accepted them on 2027-01-01.

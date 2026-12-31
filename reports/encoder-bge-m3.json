@@ -1,0 +1,20 @@
+{
+  "schema": "encoder-cost@1",
+  "command": "python scripts/embed.py write",
+  "model": "d2f866ea7467ee435b9b61bf30623ce1c19083dfd7a9faac77b844e456344b5d",
+  "units": 104,
+  "questions": 64,
+  "seconds": {
+    "load_and_verify": 12.6032,
+    "per_unit": 0.2116,
+    "per_question": 0.1494
+  },
+  "peak_memory_bytes": 1578135552,
+  "processor": "Intel Core i5-10600K",
+  "system": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "python": "3.12.7",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  }
+}

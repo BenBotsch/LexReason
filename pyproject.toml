@@ -26,6 +26,9 @@ dev = [
     "pytest",
     "ruff",
 ]
+# Only scripts/embed.py needs this group, and the studies read the stored vectors (ADR-018).
+# Version 1 of tokenizers has another interface.
+embedding = ["onnxruntime>=1.32,<2", "tokenizers<1"]
 
 # One commit for all packages. The entries are removed once the packages are on PyPI (ADR-010).
 [tool.uv.sources]
@@ -52,6 +55,12 @@ convention = "google"
 [tool.mypy]
 strict = true
 files = ["src", "scripts", "studies"]
+
+# The group `embedding` is not installed for the checks, so its types are never read.
+[[tool.mypy.overrides]]
+module = ["onnxruntime.*", "tokenizers.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

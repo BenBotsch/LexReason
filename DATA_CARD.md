@@ -12,11 +12,13 @@ The repository contains constructed cases only. They describe no real person and
 | `data/synthetic_examples/robustness/` | Invented law `xgb` with twelve cases and their expected results, four each for contradictory statements, missing sources and instructions inside documents |
 | `data/synthetic_examples/retrieval/` | Invented law `qgb` with 40 questions in 20 groups, their relevant units and three review points, for the mechanics of the keyword search only |
 | `data/synthetic_examples/evidence_spans/` | Invented law `vgb` with 24 questions in 12 groups and literal quotes as evidence, for the mechanics of the span metrics only |
+| `data/synthetic_examples/embeddings/` | Vectors of the units and questions of `qgb` and `vgb`, computed with the model of the [model card](MODEL_CARD.md) |
 | `data/norm_changes.json` | Four transitional provisions with key date, source and day of retrieval |
 | `data/transitional_rules.json` | Transitional rules for Art. 229 §§ 58 and 72 EGBGB, reviewed by the maintainer and not by a lawyer |
 | `data/labels/gold-cases.json` | Expected result for `sale-017`, taken from the guide and not reviewed by a lawyer |
 | `data/manifests/lex-temporal-pilot.json` | Manifest with digest, licence and permitted uses |
 | `data/manifests/lex-robustness.json` | Manifest of the difficult cases with digest, licence and permitted uses |
+| `data/manifests/models/bge-m3.json` | Revision, licence and digests of the encoder, without its weights |
 | `protocols/temporal/v1/splits.json` | Split into development and test |
 
 Each base case of the pilot has three variants, with a contract on the day before the key date, on the key date and on an unknown date. The 60 examples are therefore 20 groups and never 60 independent cases. A norm change is never spread over two partitions, and each partition contains two of them.

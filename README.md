@@ -4,7 +4,7 @@
 
 LexReason examines when the historical state of the law decides a case. It asks for missing facts, selects the version of a norm that applied on the relevant date and shows for each statement which source supports it. When no documented version is available, it abstains.
 
-> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. A first transitional rule, reviewed by the maintainer, covers contracts of sale from October to December 2021. A second one, also reviewed by the maintainer, covers contracts from 2022 up to 30 July 2026. A small offline suite compares a keyword search with and without temporal selection on an invented law. A keyword baseline with a fixed budget runs on two other invented laws, and the second run measures how much of the returned text is evidence. All of them test the mechanics only, and nothing has been measured on real law. There is no application. LexReason is a research project and gives no legal advice.
+> **Status.** This repository contains the plan, the format of the case file and a pilot of 20 constructed disputes with three date variants each. It can keep unchanged copies of two federal laws, and the maintainer has confirmed the current version of both. It can select the version of a provision for a date or abstain with a reason, but it contains no reviewed version of a real provision yet. A first transitional rule, reviewed by the maintainer, covers contracts of sale from October to December 2021. A second one, also reviewed by the maintainer, covers contracts from 2022 up to 30 July 2026. A small offline suite compares a keyword search with and without temporal selection on an invented law. A keyword baseline with a fixed budget runs on two other invented laws, and the second run measures how much of the returned text is evidence. A dense search with a pinned model and its fusion with the keyword search run on the same two laws. All of them test the mechanics only, and nothing has been measured on real law. There is no application. LexReason is a research project and gives no legal advice.
 
 ## First demo
 
@@ -62,6 +62,14 @@ The next command measures the same search on a fourth invented law with 24 quest
 uv run python -m studies.lex_ret_002.report --check
 ```
 
+## Run the dense search and the fusion
+
+The command compares the keyword search, a dense search and the fusion of both on the same questions. It reads stored vectors and needs no model. The [report](reports/dense-and-rrf-v1.md) states each difference with its interval, and the [model card](MODEL_CARD.md) explains how to repeat the vectors.
+
+```sh
+uv run python -m studies.lex_ret_003.report --check
+```
+
 ## Keep a copy of a law
 
 The first command retrieves the current file of the German Civil Code from [Gesetze im Internet](https://www.gesetze-im-internet.de/) and never activates it. The second one lists all copies with their identifiers. A person reads a copy with `show` and activates it with `confirm`.
@@ -90,7 +98,7 @@ The public product uses predefined fictional files only. It accepts no real mand
 
 - [Architecture](docs/architecture/overview.md)
 - [Experiments](docs/research/experiments.md) and [research register](docs/research/register.md)
-- [Data card](DATA_CARD.md)
+- [Data card](DATA_CARD.md) and [model card](MODEL_CARD.md)
 - [Backlog](docs/planning/backlog.md) with 4 epics and 31 features
 - [Decisions](docs/adr/README.md)
 - [All documents](docs/README.md)

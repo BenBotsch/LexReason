@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "id": "dense-bge-m3",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_003.strategy:build",
+      "digest": "4c85d7ce2aeeb0d0103e431a3e684e900ce89aab5f851efbade8dc8afe2e0f24",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "rrf-bm25-bge-m3",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_003.strategy:build",
+      "digest": "4c85d7ce2aeeb0d0103e431a3e684e900ce89aab5f851efbade8dc8afe2e0f24",
+      "params": {
+        "depth": 100,
+        "k": 60
+      },
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "bge-m3-vectors",
+      "version": 1,
+      "kind": "index",
+      "entrypoint": "lexreason.dense:Vectors",
+      "digest": "a261755fa48dbaf06f5bca44526aaa749c237ff7ad8687561ee01412d03e9a29",
+      "params": {
+        "model": "BAAI/bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "manifest": "d2f866ea7467ee435b9b61bf30623ce1c19083dfd7a9faac77b844e456344b5d"
+      },
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    }
+  ],
+  "datasets": {},
+  "splits": {},
+  "protocols": [],
+  "studies": [],
+  "runs": [],
+  "predictions": [],
+  "evidence": [],
+  "scores": [],
+  "artifacts": [],
+  "reviews": []
+}
