@@ -1,6 +1,6 @@
 # ADR-008 Transitional rules before validity
 
-Status: proposed
+Status: accepted
 
 Date: 2026-12-31
 
@@ -31,7 +31,7 @@ A selection states the rule that led to it.
 
 ## Consequences
 
-The result for the [gold case](../../data/labels/gold-cases.json) with a contract of 29 December 2021 is `missing_historical_source` once the rule is reviewed. With the committed draft it is `unreviewed_rule`. The current § 477 BGB is not selected in either case.
+The result for the [gold case](../../data/labels/gold-cases.json) with a contract of 29 December 2021 is `missing_historical_source` with the reviewed rule. At a time when the rule was a draft, it is `unreviewed_rule`. The current § 477 BGB is not selected in either case.
 
 A rule for contracts of sale can be used only because the case format `legal-case@1` describes nothing else. A format with other types of contract needs a further field in the scope.
 
@@ -41,4 +41,4 @@ Each new activation of the EGBGB makes a rule unavailable with `missing_source`,
 
 ## Origin
 
-The provision, the gold case, the review and `missing_historical_source` come from [chapter 5](../source/05-lexreason.md) of the guide. The order of the rules, the checked period, `unreviewed_rule`, `conflicting_rules` and the abstention for a draft are new assumptions and need the approval of the maintainer.
+The provision, the gold case, the review and `missing_historical_source` come from [chapter 5](../source/05-lexreason.md) of the guide. The order of the rules, the checked period, `unreviewed_rule`, `conflicting_rules` and the abstention for a draft are new. The maintainer accepted them on 2026-12-31.

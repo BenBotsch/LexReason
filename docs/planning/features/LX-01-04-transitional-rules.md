@@ -2,7 +2,7 @@
 id: LX-01-04
 title: "Transitional rules and the first gold case"
 epic: LX-01
-status: review
+status: done
 priority: p0
 owner: unassigned
 depends_on: [LX-01-03]
@@ -62,3 +62,4 @@ The [definition of done](../definition-of-done.md) applies as well.
 - 2026-12-31: The confirmed copy of the EGBGB contains Art. 229 § 72, which concerns contracts of sale before 31 July 2026. This rule is outside the scope of the feature and is described as a gap in ADR-008.
 - 2026-12-31: `protocol.yaml` is written in JSON syntax, which is valid YAML and needs no further dependency. The class `Protocol` in the current state of ResearchKit read it without an error. This check is not part of the test suite, because version 0.1.0 of the contracts lacks the class. The metric for correct abstention is new and unmeasured, as is the accuracy.
 - 2026-12-31: Ruff, mypy, 174 tests, the planning check and the check of the pilot passed with the built package on clean copies under Windows with Python 3.12 and 3.13 and under Linux with Python 3.12. The tests noticed all 31 inserted defects, and the control run without a defect passed.
+- 2026-12-31: The maintainer accepted ADR-008, reviewed the rule for contracts from 1 October 2021 to 31 December 2021 and closed the feature. The committed rule now leads to `missing_historical_source` in the gold case. The review is a second record, so the state before it can be repeated.

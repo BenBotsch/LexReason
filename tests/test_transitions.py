@@ -32,8 +32,9 @@ SNAPSHOTS = {
     for ledger in LEDGERS
     if (snapshot := ledger.active_at(NOW)) is not None
 }
-(DRAFT,) = load_rules(ROOT / "data/transitional_rules.json")
-RULE = replace(DRAFT, review=ReviewState.REVIEWED)
+RECORDS = load_rules(ROOT / "data/transitional_rules.json")
+(RULE,) = (item for item in RECORDS if item.known_to is None)
+DRAFT = replace(RULE, review=ReviewState.DRAFT)
 CURRENT = Version(
     id="fictional-current",
     provision=PROVISION,
@@ -94,7 +95,7 @@ def test_missing_historical_source(sale: Case) -> None:
     for versions in ((), (CURRENT,)):
         selection = select(
             sale,
-            RULE,
+            *RECORDS,
             versions=versions,
             key=FactKey(label["date_key"]),
             provision=label["provision"],
@@ -103,6 +104,9 @@ def test_missing_historical_source(sale: Case) -> None:
         assert selection.version_id == label["version_id"]
         assert selection.rule_id == label["rule_id"]
         assert selection.question is None
+    # Before the review, the committed rule was not binding.
+    earlier = Timestamp(RULE.known_from.moment - timedelta(microseconds=1))
+    assert select(sale, *RECORDS, time=earlier).reason_code is Reason.UNREVIEWED_RULE
 
 
 def test_documented_former_version_is_selected(sale: Case) -> None:
@@ -225,7 +229,7 @@ def test_review_is_a_new_record(sale: Case, tmp_path: Path) -> None:
     data = json.loads((ROOT / "data/transitional_rules.json").read_text(encoding="utf-8"))
     rule = data["rules"][0]
     review = "2027-01-01T00:00:00Z"
-    reviewed = {**rule, "known_from": review, "review": "reviewed"}
+    reviewed = {**rule, "known_from": review, "known_to": None, "review": "reviewed"}
     path = tmp_path / "rules.json"
     path.write_text(
         json.dumps({**data, "rules": [{**rule, "known_to": review}, reviewed]}), encoding="utf-8"
@@ -245,9 +249,10 @@ def test_unreviewed_and_overlapping_former_versions(sale: Case) -> None:
 
 def test_committed_rule_matches_the_norm_change_and_the_active_source() -> None:
     changes = {base.norm_change.id: base.norm_change for base in pilot().base_cases}
-    assert DRAFT.before == changes[DRAFT.id].applies_from
-    assert DRAFT.as_of == DRAFT.before - timedelta(days=1)
-    assert DRAFT.snapshot == SNAPSHOTS["gii-bgbeg"]
+    assert RULE.review is ReviewState.REVIEWED
+    assert RULE.before == changes[RULE.id].applies_from
+    assert RULE.as_of == RULE.before - timedelta(days=1)
+    assert RULE.snapshot == SNAPSHOTS["gii-bgbeg"]
 
 
 def test_variants_of_the_reform_of_2022() -> None:

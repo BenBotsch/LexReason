@@ -2,7 +2,7 @@
 id: LX-01-05
 title: "Offline mini suite and first report"
 epic: LX-01
-status: planned
+status: ready
 priority: p0
 owner: unassigned
 depends_on: [LX-01-04]
