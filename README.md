@@ -99,7 +99,7 @@ The public product uses predefined fictional files only. It accepts no real mand
 - [Architecture](docs/architecture/overview.md)
 - [Experiments](docs/research/experiments.md) and [research register](docs/research/register.md)
 - [Data card](DATA_CARD.md) and [model card](MODEL_CARD.md)
-- [Backlog](docs/planning/backlog.md) with 4 epics and 31 features
+- [Backlog](docs/planning/backlog.md) with 4 epics and 32 features
 - [Decisions](docs/adr/README.md)
 - [All documents](docs/README.md)
 

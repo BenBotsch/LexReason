@@ -22,3 +22,4 @@ A decision is `proposed` until the maintainer accepts it. An accepted decision i
 | [ADR-016](ADR-016-keyword-baseline.md) | Keyword baseline with a fixed budget | accepted |
 | [ADR-017](ADR-017-evidence-spans.md) | Evidence spans in the second version of the retrieval protocol | accepted |
 | [ADR-018](ADR-018-dense-search-and-rank-fusion.md) | Dense search and rank fusion | accepted |
+| [ADR-019](ADR-019-temporal-selection-and-exceptions.md) | Temporal selection and exceptions in the retrieval ladder | proposed |

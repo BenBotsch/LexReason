@@ -5,7 +5,7 @@ status: planned
 priority: p1
 depends_on: [LX-01]
 created_at: 2026-12-31
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 ---
 
 # LX-02 Retrieval ladder from L0 to L5
@@ -39,9 +39,10 @@ A generated hypothetical passage is never evidence.
 | [LX-02-07](../features/LX-02-07-further-retrieval-methods.md) | Further retrieval methods compared one at a time | [LX-02-04](../features/LX-02-04-reranking-and-counterarguments.md), [LX-02-06](../features/LX-02-06-span-evidence-metric.md) |
 | [LX-02-08](../features/LX-02-08-external-benchmarks.md) | Evaluation on external benchmarks | [LX-02-04](../features/LX-02-04-reranking-and-counterarguments.md) |
 | [LX-02-09](../features/LX-02-09-questions-on-the-current-bgb.md) | Reviewed questions on the current BGB | [LX-02-01](../features/LX-02-01-bm25-baseline.md) |
+| [LX-02-10](../features/LX-02-10-ladder-on-real-versions.md) | L0 to L4 on reviewed versions of real provisions | [LX-02-03](../features/LX-02-03-temporal-and-graph.md), [LX-02-09](../features/LX-02-09-questions-on-the-current-bgb.md), [LX-01-10](../features/LX-01-10-federal-law-gazette.md) |
 
 ## Source
 
 The epic comes from [chapter 12](https://github.com/BenBotsch/ResearchKit/blob/develop/docs/source/12-backlog.md) of the guide.
 
-The [LexReason guide](../../source/LexReason.md) confirms the goal and the acceptance and adds LX-02-06 to LX-02-08. LX-02-09 was added while LX-02-01 was planned.
+The [LexReason guide](../../source/LexReason.md) confirms the goal and the acceptance and adds LX-02-06 to LX-02-08. LX-02-09 was added while LX-02-01 was planned, and LX-02-10 while LX-02-03 was planned.

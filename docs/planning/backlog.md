@@ -38,6 +38,7 @@ Measure what each additional retrieval step contributes and what it costs.
 | [LX-02-07](features/LX-02-07-further-retrieval-methods.md) | Further retrieval methods compared one at a time | idea | p2 | LX-02-04, LX-02-06 |
 | [LX-02-08](features/LX-02-08-external-benchmarks.md) | Evaluation on external benchmarks | idea | p2 | LX-02-04 |
 | [LX-02-09](features/LX-02-09-questions-on-the-current-bgb.md) | Reviewed questions on the current BGB | idea | p1 | LX-02-01 |
+| [LX-02-10](features/LX-02-10-ladder-on-real-versions.md) | L0 to L4 on reviewed versions of real provisions | idea | p1 | LX-02-03, LX-02-09, LX-01-10 |
 
 ## [LX-03](epics/LX-03-interview-and-matrix.md) Case interview, element matrix and counterarguments
 
