@@ -1,0 +1,887 @@
+{
+  "schema": "fictional-versions@1",
+  "notice": "Fictional law of an invented code (tgb). None of these provisions exists.",
+  "versions": [
+    {
+      "id": "tgb-1-v1",
+      "provision": "tgb/par-1",
+      "heading": "Anwendungsbereich",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Dieses Gesetz gilt für die Vermietung von Tretbooten auf stehenden Gewässern.",
+        "Ruderboote und Luftmatratzen sind keine Tretboote."
+      ]
+    },
+    {
+      "id": "tgb-2-v1",
+      "provision": "tgb/par-2",
+      "heading": "Begriffe",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Vermieter ist, wer ein Tretboot gegen Entgelt überlässt. Mieter ist, wer es übernimmt. Ein Schwanenboot ist ein Tretboot, dessen Hals mindestens einen Meter hoch ist."
+      ]
+    },
+    {
+      "id": "tgb-3-v1",
+      "provision": "tgb/par-3",
+      "heading": "Mietzeit",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Die Mietzeit beginnt mit dem Ablegen vom Steg. Eine angefangene Stunde zählt als volle Stunde."
+      ]
+    },
+    {
+      "id": "tgb-3-v2",
+      "provision": "tgb/par-3",
+      "heading": "Mietzeit",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Die Mietzeit beginnt mit dem Ablegen vom Steg. Abgerechnet wird nach Minuten."
+      ]
+    },
+    {
+      "id": "tgb-4-v1",
+      "provision": "tgb/par-4",
+      "heading": "Schwimmwesten",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Vermieter hält für jedes Kind eine Schwimmweste bereit. Die Weste ist rot.",
+        "Schwimmflügel ersetzen keine Weste."
+      ]
+    },
+    {
+      "id": "tgb-4-v2",
+      "provision": "tgb/par-4",
+      "heading": "Schwimmwesten",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Vermieter hält für jeden Mitfahrer eine Schwimmweste bereit. Die Weste leuchtet im Dunkeln.",
+        "Schwimmflügel ersetzen keine Weste."
+      ]
+    },
+    {
+      "id": "tgb-5-v1",
+      "provision": "tgb/par-5",
+      "heading": "Reinigung",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter wischt das Boot vor der Rückgabe trocken."
+      ]
+    },
+    {
+      "id": "tgb-5-v2",
+      "provision": "tgb/par-5",
+      "heading": "Reinigung",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Vermieter reinigt das Boot nach der Rückgabe selbst. Ein Entgelt darf er dafür nicht verlangen."
+      ]
+    },
+    {
+      "id": "tgb-6-v1",
+      "provision": "tgb/par-6",
+      "heading": "Fahrt in Ufernähe",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "In der Nähe des Ufers fährt das Boot höchstens so schnell wie eine Ente. Die Nähe des Ufers endet nach zwanzig Metern."
+      ]
+    },
+    {
+      "id": "tgb-6-v2",
+      "provision": "tgb/par-6",
+      "heading": "Fahrt in Ufernähe",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "In der Nähe des Ufers fährt das Boot höchstens so schnell wie eine Ente. Die Nähe des Ufers endet nach fünfzig Metern."
+      ]
+    },
+    {
+      "id": "tgb-7-v1",
+      "provision": "tgb/par-7",
+      "heading": "Signal",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Jedes Tretboot führt eine Hupe. Vor einer Brücke hupt der Mieter zweimal."
+      ]
+    },
+    {
+      "id": "tgb-7-v2",
+      "provision": "tgb/par-7",
+      "heading": "Signal",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Jedes Tretboot führt eine Glocke. Vor einer Brücke läutet der Mieter einmal."
+      ]
+    },
+    {
+      "id": "tgb-8-v1",
+      "provision": "tgb/par-8",
+      "heading": "Reservierung",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Eine Reservierung verfällt zehn Minuten nach der vereinbarten Uhrzeit."
+      ]
+    },
+    {
+      "id": "tgb-8-v2",
+      "provision": "tgb/par-8",
+      "heading": "Reservierung",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Eine Reservierung verfällt dreißig Minuten nach der vereinbarten Uhrzeit."
+      ]
+    },
+    {
+      "id": "tgb-9-v1",
+      "provision": "tgb/par-9",
+      "heading": "Gutscheine",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Ein Gutschein gilt ein Jahr.",
+        "Der Vermieter tauscht einen Gutschein nicht gegen Bargeld."
+      ]
+    },
+    {
+      "id": "tgb-9-v2",
+      "provision": "tgb/par-9",
+      "heading": "Gutscheine",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Ein Gutschein gilt drei Jahre.",
+        "Der Vermieter tauscht einen Gutschein nicht gegen Bargeld."
+      ]
+    },
+    {
+      "id": "tgb-10-v1",
+      "provision": "tgb/par-10",
+      "heading": "Regen",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Beginnt es während der Fahrt zu regnen, so erstattet der Vermieter ein Viertel des Entgelts.",
+        "Hagel steht dem Regen gleich."
+      ]
+    },
+    {
+      "id": "tgb-10-v2",
+      "provision": "tgb/par-10",
+      "heading": "Regen",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Beginnt es während der Fahrt zu regnen, so erstattet der Vermieter die Hälfte des Entgelts.",
+        "Hagel steht dem Regen gleich."
+      ]
+    },
+    {
+      "id": "tgb-11-v1",
+      "provision": "tgb/par-11",
+      "heading": "Kratzer",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter ersetzt Kratzer am Rumpf bis zu einem Betrag von fünfzig Talern."
+      ]
+    },
+    {
+      "id": "tgb-11-v2",
+      "provision": "tgb/par-11",
+      "heading": "Kratzer",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter ersetzt Kratzer am Rumpf nur, wenn er sie absichtlich verursacht hat."
+      ]
+    },
+    {
+      "id": "tgb-12-v1",
+      "provision": "tgb/par-12",
+      "heading": "Winterlager",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Ein Dauermieter kann das Boot im Winter kostenlos im Bootshaus lagern."
+      ]
+    },
+    {
+      "id": "tgb-12-v2",
+      "provision": "tgb/par-12",
+      "heading": "Winterlager",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Ein Dauermieter kann das Boot im Winter für zwanzig Taler im Bootshaus lagern."
+      ]
+    },
+    {
+      "id": "tgb-13-v1",
+      "provision": "tgb/par-13",
+      "heading": "Ersatzboot",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Läuft das Boot voll Wasser, so stellt der Vermieter innerhalb eines Tages ein Ersatzboot."
+      ]
+    },
+    {
+      "id": "tgb-13-v2",
+      "provision": "tgb/par-13",
+      "heading": "Ersatzboot",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Läuft das Boot voll Wasser, so stellt der Vermieter innerhalb einer Stunde ein Ersatzboot."
+      ]
+    },
+    {
+      "id": "tgb-14-v1",
+      "provision": "tgb/par-14",
+      "heading": "Sonnendach",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Für ein Sonnendach kann der Vermieter einen Aufpreis von zwei Talern verlangen."
+      ]
+    },
+    {
+      "id": "tgb-14-v2",
+      "provision": "tgb/par-14",
+      "heading": "Sonnendach",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Ein Sonnendach ist im Entgelt enthalten."
+      ]
+    },
+    {
+      "id": "tgb-15-v1",
+      "provision": "tgb/par-15",
+      "heading": "Rückgabe",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter bringt das Boot spätestens bei Sonnenuntergang an den Steg zurück."
+      ]
+    },
+    {
+      "id": "tgb-16-v1",
+      "provision": "tgb/par-16",
+      "heading": "Pfand",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Vermieter kann ein Pfand von zehn Talern verlangen.",
+        "Er zahlt das Pfand sofort aus, sobald das Boot wieder am Steg liegt."
+      ]
+    },
+    {
+      "id": "tgb-17-v1",
+      "provision": "tgb/par-17",
+      "heading": "Mindestalter",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Ein Tretboot darf nur lenken, wer vierzehn Jahre alt ist."
+      ]
+    },
+    {
+      "id": "tgb-18-v1",
+      "provision": "tgb/par-18",
+      "heading": "Tiere",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter darf keine Tiere an Bord nehmen."
+      ]
+    },
+    {
+      "id": "tgb-19-v1",
+      "provision": "tgb/par-19",
+      "heading": "Seerosen",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Das Befahren der Seerosenfelder ist verboten."
+      ]
+    },
+    {
+      "id": "tgb-20-v1",
+      "provision": "tgb/par-20",
+      "heading": "Verpflegung",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Essen und Getränke sind an Bord verboten."
+      ]
+    },
+    {
+      "id": "tgb-21-v1",
+      "provision": "tgb/par-21",
+      "heading": "Musik",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Musik ist auf dem Wasser nicht erlaubt."
+      ]
+    },
+    {
+      "id": "tgb-22-v1",
+      "provision": "tgb/par-22",
+      "heading": "Anlegen",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Das Boot darf nur am Steg des Vermieters anlegen."
+      ]
+    },
+    {
+      "id": "tgb-23-v1",
+      "provision": "tgb/par-23",
+      "heading": "Zahl der Mitfahrer",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "In ein Tretboot dürfen höchstens vier Personen einsteigen."
+      ]
+    },
+    {
+      "id": "tgb-24-v1",
+      "provision": "tgb/par-24",
+      "heading": "Tarif",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Das Entgelt beträgt höchstens sechs Taler für jede Stunde."
+      ]
+    },
+    {
+      "id": "tgb-24-v2",
+      "provision": "tgb/par-24",
+      "heading": "Tarif",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Das Entgelt beträgt höchstens acht Taler für jede Stunde."
+      ]
+    },
+    {
+      "id": "tgb-25-v1",
+      "provision": "tgb/par-25",
+      "heading": "Nebel",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Bei Nebel legt kein Tretboot ab."
+      ]
+    },
+    {
+      "id": "tgb-26-v1",
+      "provision": "tgb/par-26",
+      "heading": "Angeln",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Vom Tretboot aus darf niemand angeln."
+      ]
+    },
+    {
+      "id": "tgb-27-v1",
+      "provision": "tgb/par-27",
+      "heading": "Mondscheinfahrten",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 15 darf der Mieter das Boot in einer Vollmondnacht bis Mitternacht behalten."
+      ]
+    },
+    {
+      "id": "tgb-28-v1",
+      "provision": "tgb/par-28",
+      "heading": "Stammgäste",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "§ 16 Absatz 1 gilt nicht für Mieter, die in demselben Jahr zum zehnten Mal fahren."
+      ]
+    },
+    {
+      "id": "tgb-29-v1",
+      "provision": "tgb/par-29",
+      "heading": "Schulausflüge",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 17 darf ein Schulkind ab zehn Jahren lenken, wenn eine Lehrkraft daneben sitzt."
+      ]
+    },
+    {
+      "id": "tgb-30-v1",
+      "provision": "tgb/par-30",
+      "heading": "Assistenzhunde",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "§ 18 ist nicht anzuwenden auf einen ausgebildeten Assistenzhund."
+      ]
+    },
+    {
+      "id": "tgb-31-v1",
+      "provision": "tgb/par-31",
+      "heading": "Hochzeitsfahrten",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 19 darf ein Hochzeitspaar für eine Viertelstunde zwischen den Blüten fahren."
+      ]
+    },
+    {
+      "id": "tgb-31-v2",
+      "provision": "tgb/par-31",
+      "heading": "Hochzeitsfahrten",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 19 darf ein Hochzeitspaar für eine halbe Stunde zwischen den Blüten fahren."
+      ]
+    },
+    {
+      "id": "tgb-32-v1",
+      "provision": "tgb/par-32",
+      "heading": "Picknickkörbe",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 20 darf der Mieter einen Picknickkorb des Vermieters mitnehmen."
+      ]
+    },
+    {
+      "id": "tgb-33-v1",
+      "provision": "tgb/par-33",
+      "heading": "Wespen",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "§ 32 gilt nicht im August."
+      ]
+    },
+    {
+      "id": "tgb-34-v1",
+      "provision": "tgb/par-34",
+      "heading": "Seefeste",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 21 darf bei einem angemeldeten Seefest eine Kapelle spielen."
+      ]
+    },
+    {
+      "id": "tgb-35-v1",
+      "provision": "tgb/par-35",
+      "heading": "Brutzeit",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "§ 34 findet keine Anwendung, solange Enten auf dem Gewässer brüten."
+      ]
+    },
+    {
+      "id": "tgb-36-v1",
+      "provision": "tgb/par-36",
+      "heading": "Gewitter",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Abweichend von § 22 darf der Mieter bei einem Gewitter an jedem Ufer aussteigen."
+      ]
+    },
+    {
+      "id": "tgb-37-v1",
+      "provision": "tgb/par-37",
+      "heading": "Große Boote",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "§ 23 gilt nicht für ein Schwanenboot (§ 2)."
+      ]
+    },
+    {
+      "id": "tgb-38-v1",
+      "provision": "tgb/par-38",
+      "heading": "Feiertage",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "An einem Feiertag darf der Vermieter einen Zuschlag von einem Taler erheben."
+      ]
+    },
+    {
+      "id": "tgb-39-v1",
+      "provision": "tgb/par-39",
+      "heading": "Wasserwacht",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Boote der Wasserwacht fahren bei jeder Sicht."
+      ]
+    },
+    {
+      "id": "tgb-40-v1",
+      "provision": "tgb/par-40",
+      "heading": "Fischereischein",
+      "valid_from": "2000-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Wer einen Fischereischein vorlegt, darf eine Rute auswerfen, sobald das Boot still liegt."
+      ]
+    },
+    {
+      "id": "tgb-41-v1",
+      "provision": "tgb/par-41",
+      "heading": "Bootsnamen",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter darf dem Boot für die Dauer der Fahrt einen eigenen Namen geben."
+      ]
+    },
+    {
+      "id": "tgb-42-v1",
+      "provision": "tgb/par-42",
+      "heading": "Anker",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": false,
+      "paragraphs": []
+    },
+    {
+      "id": "tgb-42-v2",
+      "provision": "tgb/par-42",
+      "heading": "Anker",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Anker wiegt höchstens drei Kilogramm."
+      ]
+    },
+    {
+      "id": "tgb-43-v1",
+      "provision": "tgb/par-43",
+      "heading": "Lenkrad",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Das Lenkrad ist aus Holz."
+      ]
+    },
+    {
+      "id": "tgb-43-v2",
+      "provision": "tgb/par-43",
+      "heading": "Lenkrad",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "draft",
+      "stored": true,
+      "paragraphs": [
+        "Das Lenkrad darf aus Kunststoff sein."
+      ]
+    },
+    {
+      "id": "tgb-44-v1",
+      "provision": "tgb/par-44",
+      "heading": "Fender",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "An jeder Seite des Bootes hängen zwei Fender."
+      ]
+    },
+    {
+      "id": "tgb-44-v2",
+      "provision": "tgb/par-44",
+      "heading": "Fender",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "An jeder Seite des Bootes hängen drei Fender."
+      ]
+    },
+    {
+      "id": "tgb-45-v1",
+      "provision": "tgb/par-45",
+      "heading": "Wasserpistolen",
+      "valid_from": "2000-01-01",
+      "valid_to": "2012-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Wasserpistolen gibt der Mieter am Steg ab."
+      ]
+    },
+    {
+      "id": "tgb-45-v2",
+      "provision": "tgb/par-45",
+      "heading": "Wasserpistolen",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Wasserpistolen sind erlaubt, wenn alle Beteiligten einverstanden sind."
+      ]
+    },
+    {
+      "id": "tgb-46-v1",
+      "provision": "tgb/par-46",
+      "heading": "Baden",
+      "valid_from": "2000-01-01",
+      "valid_to": "2020-01-01",
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter darf vom Boot aus nicht ins Wasser springen."
+      ]
+    },
+    {
+      "id": "tgb-46-v2",
+      "provision": "tgb/par-46",
+      "heading": "Baden",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Der Mieter darf vom Boot aus ins Wasser springen, wenn eine zweite Person an Bord bleibt."
+      ]
+    },
+    {
+      "id": "tgb-47-v1",
+      "provision": "tgb/par-47",
+      "heading": "Übergangsvorschrift zum Winterlager",
+      "valid_from": "2012-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Auf Verträge, die vor dem 1. Januar 2012 geschlossen wurden, ist § 12 in der bis dahin geltenden Fassung anzuwenden."
+      ]
+    },
+    {
+      "id": "tgb-48-v1",
+      "provision": "tgb/par-48",
+      "heading": "Übergangsvorschrift zu Kratzern",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Auf Verträge, die vor dem 1. Januar 2020 geschlossen wurden, ist § 11 in der bis dahin geltenden Fassung anzuwenden."
+      ]
+    },
+    {
+      "id": "tgb-49-v1",
+      "provision": "tgb/par-49",
+      "heading": "Übergangsvorschrift zu Fendern",
+      "valid_from": "2020-01-01",
+      "valid_to": null,
+      "review": "reviewed",
+      "stored": true,
+      "paragraphs": [
+        "Auf Verträge, die vor dem 1. Januar 2020 geschlossen wurden, ist § 44 in der bis dahin geltenden Fassung anzuwenden."
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "tgb-winter-storage-2012",
+      "provision": "tgb/par-47",
+      "laws": [],
+      "sections": [
+        {
+          "law": "tgb",
+          "first": "12",
+          "last": "12"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2012-01-01",
+      "as_of": "2011-12-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "tgb-scratches-2020",
+      "provision": "tgb/par-48",
+      "laws": [],
+      "sections": [
+        {
+          "law": "tgb",
+          "first": "11",
+          "last": "11"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2020-01-01",
+      "as_of": "2019-12-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "reviewed"
+    },
+    {
+      "id": "tgb-fenders-2020",
+      "provision": "tgb/par-49",
+      "laws": [],
+      "sections": [
+        {
+          "law": "tgb",
+          "first": "44",
+          "last": "44"
+        }
+      ],
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "before": "2020-01-01",
+      "as_of": "2019-12-31",
+      "checked_from": "2000-01-01",
+      "priority": 1,
+      "review": "draft"
+    }
+  ]
+}

@@ -13,6 +13,8 @@ The repository contains constructed cases only. They describe no real person and
 | `data/synthetic_examples/retrieval/` | Invented law `qgb` with 40 questions in 20 groups, their relevant units and three review points, for the mechanics of the keyword search only |
 | `data/synthetic_examples/evidence_spans/` | Invented law `vgb` with 24 questions in 12 groups and literal quotes as evidence, for the mechanics of the span metrics only |
 | `data/synthetic_examples/embeddings/` | Vectors of the units and questions of `qgb` and `vgb`, computed with the model of the [model card](MODEL_CARD.md) |
+| `data/synthetic_examples/ladder/` | Invented law `tgb` with several versions, transitional rules and extracted links, and 60 questions in 30 groups with their expected results, for the mechanics of the retrieval ladder only. The review states of its versions, rules and links are part of the fiction. |
+| `data/synthetic_examples/embeddings_ladder/` | Vectors of the units and questions of `tgb`, computed with the same model |
 | `data/norm_changes.json` | Four transitional provisions with key date, source and day of retrieval |
 | `data/transitional_rules.json` | Transitional rules for Art. 229 §§ 58 and 72 EGBGB, reviewed by the maintainer and not by a lawyer |
 | `data/labels/gold-cases.json` | Expected result for `sale-017`, taken from the guide and not reviewed by a lawyer |

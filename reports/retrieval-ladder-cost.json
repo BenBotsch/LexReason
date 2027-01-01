@@ -1,0 +1,31 @@
+{
+  "schema": "ladder-cost@1",
+  "command": "python scripts/ladder_cost.py",
+  "repeats": 5,
+  "questions": 60,
+  "variants": {
+    "bm25": {
+      "build_ms": 6.78,
+      "question_ms": 0.1
+    },
+    "dense": {
+      "build_ms": 13.36,
+      "question_ms": 1.05
+    },
+    "fused": {
+      "build_ms": 13.81,
+      "question_ms": 1.22
+    },
+    "temporal": {
+      "build_ms": 12.78,
+      "question_ms": 2.39
+    },
+    "exceptions": {
+      "build_ms": 14.64,
+      "question_ms": 2.69
+    }
+  },
+  "processor": "Intel Core i5-10600K",
+  "system": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.7"
+}

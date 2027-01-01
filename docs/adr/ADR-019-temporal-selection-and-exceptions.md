@@ -1,6 +1,6 @@
 # ADR-019 Temporal selection and exceptions in the retrieval ladder
 
-Status: proposed
+Status: accepted
 
 Date: 2027-01-01
 
@@ -72,4 +72,4 @@ The second edge is rare in the confirmed copies. Its value on `tgb` cannot be tr
 
 ## Origin
 
-The guide supplies both steps, the question of each step, the limit of two edges, the types and the rule that only reviewed relations are binding. The fictional law, the entries, the place of the selection, the abstention by the first rank, the place of the exceptions, the restriction to exceptions, the partitions and both new metrics are new assumptions, and the maintainer has not accepted them yet.
+The guide supplies both steps, the question of each step, the limit of two edges, the types and the rule that only reviewed relations are binding. The fictional law, the entries, the place of the selection, the abstention by the first rank, the place of the exceptions, the restriction to exceptions, the partitions and both new metrics were new assumptions, and the maintainer accepted them on 2027-01-01.

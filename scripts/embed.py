@@ -2,7 +2,9 @@
 
 `fetch` downloads the files of the manifest into `.sources/models`, `write` computes and
 stores the vectors with a record of the cost, and `check` compares new vectors with the
-stored ones. Run it with `uv run --group embedding python scripts/embed.py COMMAND`.
+stored ones. Run it with `uv run --group embedding python scripts/embed.py COMMAND`. The
+option `--target ladder` selects the law of the retrieval ladder, whose vectors lie in a
+folder of their own.
 """
 
 import argparse
@@ -16,7 +18,7 @@ import urllib.request
 from collections.abc import Callable, Iterable, Sequence
 from math import sqrt, sumprod
 from pathlib import Path
-from typing import Any
+from typing import Any, NamedTuple
 
 from lexreason.dense import ModelManifest, Vectors, passage
 from lexreason.retrieval import Unit
@@ -26,31 +28,68 @@ sys.path.insert(0, str(ROOT))  # For the studies, which are no part of the packa
 
 from studies.lex_ret_001.strategy import load_units  # noqa: E402
 from studies.lex_ret_002.strategy import load_law  # noqa: E402
+from studies.lex_ret_005.strategy import Law  # noqa: E402
 
 MANIFEST = ROOT / "data" / "manifests" / "models" / "bge-m3.json"
 MODEL = ROOT / ".sources" / "models" / "bge-m3"
 EXAMPLES = ROOT / "data" / "synthetic_examples"
-VECTORS = EXAMPLES / "embeddings"
-COST = ROOT / "reports" / "encoder-bge-m3.json"
 TOLERANCE = 1e-4
 
 type Encoder = Callable[[str], Sequence[float]]
 
 
-def texts() -> tuple[list[str], list[str]]:
-    """Return the passages and the questions of both fictional laws."""
+def section_texts() -> tuple[list[str], list[str]]:
+    """Return the passages and the questions of the laws `qgb` and `vgb`."""
     units: Iterable[Unit] = (
         *load_units(EXAMPLES / "retrieval" / "law.json"),
         *load_law(EXAMPLES / "evidence_spans" / "law.json")[1],
     )
-    questions = [
+    return [passage(unit) for unit in units], _questions("retrieval", "evidence_spans")
+
+
+def ladder_texts() -> tuple[list[str], list[str]]:
+    """Return the passages of all versions of the law `tgb` and its questions.
+
+    A text that two versions share appears once.
+    """
+    entries = Law.load(EXAMPLES / "ladder" / "law.json").entries
+    passages = (passage(Unit("", "", entry.heading, entry.text)) for entry in entries)
+    return list(dict.fromkeys(passages)), _questions("ladder")
+
+
+def _questions(*names: str) -> list[str]:
+    return [
         case["question"]
-        for name in ("retrieval", "evidence_spans")
+        for name in names
         for case in json.loads((EXAMPLES / name / "cases.json").read_text(encoding="utf-8"))[
             "cases"
         ]
     ]
-    return [passage(unit) for unit in units], questions
+
+
+class Target(NamedTuple):
+    """Texts with the folder of their vectors and the record of the cost."""
+
+    texts: Callable[[], tuple[list[str], list[str]]]
+    vectors: Path
+    cost: Path
+    command: str
+
+
+TARGETS = {
+    "sections": Target(
+        section_texts,
+        EXAMPLES / "embeddings",
+        ROOT / "reports" / "encoder-bge-m3.json",
+        "python scripts/embed.py write",
+    ),
+    "ladder": Target(
+        ladder_texts,
+        EXAMPLES / "embeddings_ladder",
+        ROOT / "reports" / "encoder-bge-m3-ladder.json",
+        "python scripts/embed.py write --target ladder",
+    ),
+}
 
 
 def fetch(manifest: ModelManifest, folder: Path) -> None:
@@ -157,8 +196,10 @@ def main() -> int:
     """Run the command line."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=("fetch", "write", "check"))
+    parser.add_argument("--target", choices=TARGETS, default="sections")
     parser.add_argument("--processor", help="name of the processor for the record of the cost")
     args = parser.parse_args()
+    target = TARGETS[args.target]
     manifest = ModelManifest.load(MANIFEST)
     if args.command == "fetch":
         fetch(manifest, MODEL)
@@ -167,7 +208,7 @@ def main() -> int:
     start = time.perf_counter()
     encoder = load_encoder(manifest, MODEL)
     seconds = {"load_and_verify": time.perf_counter() - start}
-    passages, questions = texts()
+    passages, questions = target.texts()
     values: dict[str, Sequence[float]] = {}
     for name, items in (("per_unit", passages), ("per_question", questions)):
         start = time.perf_counter()
@@ -175,13 +216,13 @@ def main() -> int:
         seconds[name] = (time.perf_counter() - start) / len(items)
     new = Vectors.of(manifest, values)
     if args.command == "check":
-        largest = deviation(Vectors.load(VECTORS, manifest), new, values)
+        largest = deviation(Vectors.load(target.vectors, manifest), new, values)
         print(f"largest deviation of the cosine similarity: {largest:.2e}")
         return int(largest > TOLERANCE)
-    new.save(VECTORS)
+    new.save(target.vectors)
     record = {
         "schema": "encoder-cost@1",
-        "command": "python scripts/embed.py write",
+        "command": target.command,
         "model": manifest.digest,
         "units": len(passages),
         "questions": len(questions),
@@ -194,7 +235,7 @@ def main() -> int:
             **{name: importlib.metadata.version(name) for name in ("onnxruntime", "tokenizers")},
         },
     }
-    COST.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8", newline="\n")
+    target.cost.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {len(values)} vectors")
     return 0
 

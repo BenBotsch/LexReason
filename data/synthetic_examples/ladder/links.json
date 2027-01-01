@@ -1,0 +1,161 @@
+{
+  "schema": "passage-links@1",
+  "links": [
+    {
+      "kind": "exception",
+      "source": "tgb/par-15",
+      "target": "tgb/par-27/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-27/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-16/abs-1",
+      "target": "tgb/par-28/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-28/satz-1",
+        "start": 0,
+        "end": 24
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-18",
+      "target": "tgb/par-30/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-30/satz-1",
+        "start": 0,
+        "end": 25
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-19",
+      "target": "tgb/par-31/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-31/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-20",
+      "target": "tgb/par-32/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-32/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-32",
+      "target": "tgb/par-33/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-33/satz-1",
+        "start": 0,
+        "end": 15
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-21",
+      "target": "tgb/par-34/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-34/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-34",
+      "target": "tgb/par-35/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-35/satz-1",
+        "start": 0,
+        "end": 27
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-22",
+      "target": "tgb/par-36/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-36/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "draft"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-23",
+      "target": "tgb/par-37/satz-1",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-37/satz-1",
+        "start": 0,
+        "end": 15
+      },
+      "review": "draft"
+    },
+    {
+      "kind": "definition",
+      "source": "tgb/par-37/satz-1",
+      "target": "tgb/par-2",
+      "location": {
+        "snapshot": "a75f81a7ac0cbe11d6e215d7aea990938c5610c6e7b11c204a616e0cac7f1937",
+        "address": "tgb/par-37/satz-1",
+        "start": 24,
+        "end": 41
+      },
+      "review": "draft"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-17",
+      "target": "tgb/par-29/satz-1",
+      "location": {
+        "snapshot": "e39ba2b67179dc23ea562b7c8946ed8c23a26aa280fcdcc4e40612b4facffeb9",
+        "address": "tgb/par-29/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "reviewed"
+    },
+    {
+      "kind": "exception",
+      "source": "tgb/par-19",
+      "target": "tgb/par-31/satz-1",
+      "location": {
+        "snapshot": "463efa39805cad4ff1971d43ff726e00a43b141dc223f7fd8b89d738b041ba99",
+        "address": "tgb/par-31/satz-1",
+        "start": 0,
+        "end": 19
+      },
+      "review": "reviewed"
+    }
+  ]
+}

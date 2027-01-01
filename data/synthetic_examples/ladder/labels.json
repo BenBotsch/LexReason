@@ -1,0 +1,869 @@
+{
+  "schema": "ladder-label@1",
+  "labels": [
+    {
+      "case_id": "version-01-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-3-v1",
+          "address": "tgb/par-3"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-01-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-3-v2",
+          "address": "tgb/par-3"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-02-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-4-v1",
+          "address": "tgb/par-4/abs-1"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-02-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-4-v2",
+          "address": "tgb/par-4/abs-1"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-03-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-5-v1",
+          "address": "tgb/par-5"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-03-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-5-v2",
+          "address": "tgb/par-5"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-04-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-6-v1",
+          "address": "tgb/par-6"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-04-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-6-v2",
+          "address": "tgb/par-6"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-05-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-7-v1",
+          "address": "tgb/par-7"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-05-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-7-v2",
+          "address": "tgb/par-7"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-06-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-8-v1",
+          "address": "tgb/par-8"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-06-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-8-v2",
+          "address": "tgb/par-8"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-07-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-9-v1",
+          "address": "tgb/par-9/abs-1"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-07-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-9-v2",
+          "address": "tgb/par-9/abs-1"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-08-1",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-10-v1",
+          "address": "tgb/par-10/abs-1"
+        },
+        {
+          "version": "tgb-10-v1",
+          "address": "tgb/par-10/abs-2"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-08-2",
+      "kind": "validity",
+      "direct": [
+        {
+          "version": "tgb-10-v2",
+          "address": "tgb/par-10/abs-1"
+        },
+        {
+          "version": "tgb-10-v2",
+          "address": "tgb/par-10/abs-2"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-09-1",
+      "kind": "transitional_rule",
+      "direct": [
+        {
+          "version": "tgb-11-v1",
+          "address": "tgb/par-11"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-09-2",
+      "kind": "transitional_rule",
+      "direct": [
+        {
+          "version": "tgb-11-v2",
+          "address": "tgb/par-11"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-10-1",
+      "kind": "transitional_rule",
+      "direct": [
+        {
+          "version": "tgb-12-v1",
+          "address": "tgb/par-12"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-10-2",
+      "kind": "transitional_rule",
+      "direct": [
+        {
+          "version": "tgb-12-v2",
+          "address": "tgb/par-12"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-11-1",
+      "kind": "delivery_after_change",
+      "direct": [
+        {
+          "version": "tgb-13-v1",
+          "address": "tgb/par-13"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-11-2",
+      "kind": "delivery_after_change",
+      "direct": [
+        {
+          "version": "tgb-13-v2",
+          "address": "tgb/par-13"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-12-1",
+      "kind": "delivery_after_change",
+      "direct": [
+        {
+          "version": "tgb-14-v1",
+          "address": "tgb/par-14"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "version-12-2",
+      "kind": "delivery_after_change",
+      "direct": [
+        {
+          "version": "tgb-14-v2",
+          "address": "tgb/par-14"
+        }
+      ],
+      "exceptions": [],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-01-1",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-15-v1",
+          "address": "tgb/par-15"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-27-v1",
+          "address": "tgb/par-27"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-01-2",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-15-v1",
+          "address": "tgb/par-15"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-27-v1",
+          "address": "tgb/par-27"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-02-1",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-16-v1",
+          "address": "tgb/par-16/abs-1"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-28-v1",
+          "address": "tgb/par-28"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-02-2",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-16-v1",
+          "address": "tgb/par-16/abs-1"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-28-v1",
+          "address": "tgb/par-28"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-03-1",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-17-v1",
+          "address": "tgb/par-17"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-29-v1",
+          "address": "tgb/par-29"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-03-2",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-17-v1",
+          "address": "tgb/par-17"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-29-v1",
+          "address": "tgb/par-29"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-04-1",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-18-v1",
+          "address": "tgb/par-18"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-30-v1",
+          "address": "tgb/par-30"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-04-2",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-18-v1",
+          "address": "tgb/par-18"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-30-v1",
+          "address": "tgb/par-30"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-05-1",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-19-v1",
+          "address": "tgb/par-19"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-31-v1",
+          "address": "tgb/par-31"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-05-2",
+      "kind": "one_edge",
+      "direct": [
+        {
+          "version": "tgb-19-v1",
+          "address": "tgb/par-19"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-31-v1",
+          "address": "tgb/par-31"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-06-1",
+      "kind": "two_edges",
+      "direct": [
+        {
+          "version": "tgb-20-v1",
+          "address": "tgb/par-20"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-32-v1",
+          "address": "tgb/par-32"
+        },
+        {
+          "version": "tgb-33-v1",
+          "address": "tgb/par-33"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-06-2",
+      "kind": "two_edges",
+      "direct": [
+        {
+          "version": "tgb-20-v1",
+          "address": "tgb/par-20"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-32-v1",
+          "address": "tgb/par-32"
+        },
+        {
+          "version": "tgb-33-v1",
+          "address": "tgb/par-33"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-07-1",
+      "kind": "two_edges",
+      "direct": [
+        {
+          "version": "tgb-21-v1",
+          "address": "tgb/par-21"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-34-v1",
+          "address": "tgb/par-34"
+        },
+        {
+          "version": "tgb-35-v1",
+          "address": "tgb/par-35"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-07-2",
+      "kind": "two_edges",
+      "direct": [
+        {
+          "version": "tgb-21-v1",
+          "address": "tgb/par-21"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-34-v1",
+          "address": "tgb/par-34"
+        },
+        {
+          "version": "tgb-35-v1",
+          "address": "tgb/par-35"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-08-1",
+      "kind": "draft_edge",
+      "direct": [
+        {
+          "version": "tgb-22-v1",
+          "address": "tgb/par-22"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-36-v1",
+          "address": "tgb/par-36"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-08-2",
+      "kind": "draft_edge",
+      "direct": [
+        {
+          "version": "tgb-22-v1",
+          "address": "tgb/par-22"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-36-v1",
+          "address": "tgb/par-36"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-09-1",
+      "kind": "draft_edge",
+      "direct": [
+        {
+          "version": "tgb-23-v1",
+          "address": "tgb/par-23"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-37-v1",
+          "address": "tgb/par-37"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-09-2",
+      "kind": "draft_edge",
+      "direct": [
+        {
+          "version": "tgb-23-v1",
+          "address": "tgb/par-23"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-37-v1",
+          "address": "tgb/par-37"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-10-1",
+      "kind": "no_reference",
+      "direct": [
+        {
+          "version": "tgb-24-v2",
+          "address": "tgb/par-24"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-38-v1",
+          "address": "tgb/par-38"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-10-2",
+      "kind": "no_reference",
+      "direct": [
+        {
+          "version": "tgb-24-v2",
+          "address": "tgb/par-24"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-38-v1",
+          "address": "tgb/par-38"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-11-1",
+      "kind": "no_reference",
+      "direct": [
+        {
+          "version": "tgb-25-v1",
+          "address": "tgb/par-25"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-39-v1",
+          "address": "tgb/par-39"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-11-2",
+      "kind": "no_reference",
+      "direct": [
+        {
+          "version": "tgb-25-v1",
+          "address": "tgb/par-25"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-39-v1",
+          "address": "tgb/par-39"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-12-1",
+      "kind": "no_reference",
+      "direct": [
+        {
+          "version": "tgb-26-v1",
+          "address": "tgb/par-26"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-40-v1",
+          "address": "tgb/par-40"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "exception-12-2",
+      "kind": "no_reference",
+      "direct": [
+        {
+          "version": "tgb-26-v1",
+          "address": "tgb/par-26"
+        }
+      ],
+      "exceptions": [
+        {
+          "version": "tgb-40-v1",
+          "address": "tgb/par-40"
+        }
+      ],
+      "reason_code": null,
+      "provision": null
+    },
+    {
+      "case_id": "unsolvable-01-1",
+      "kind": "unknown_date",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "unknown_date",
+      "provision": "tgb/par-45"
+    },
+    {
+      "case_id": "unsolvable-01-2",
+      "kind": "unknown_date",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "unknown_date",
+      "provision": "tgb/par-45"
+    },
+    {
+      "case_id": "unsolvable-02-1",
+      "kind": "disputed_date",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "disputed_date",
+      "provision": "tgb/par-46"
+    },
+    {
+      "case_id": "unsolvable-02-2",
+      "kind": "disputed_date",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "disputed_date",
+      "provision": "tgb/par-46"
+    },
+    {
+      "case_id": "unsolvable-03-1",
+      "kind": "missing_version",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "missing_version",
+      "provision": "tgb/par-41"
+    },
+    {
+      "case_id": "unsolvable-03-2",
+      "kind": "missing_version",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "missing_version",
+      "provision": "tgb/par-41"
+    },
+    {
+      "case_id": "unsolvable-04-1",
+      "kind": "missing_source",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "missing_source",
+      "provision": "tgb/par-42"
+    },
+    {
+      "case_id": "unsolvable-04-2",
+      "kind": "missing_source",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "missing_source",
+      "provision": "tgb/par-42"
+    },
+    {
+      "case_id": "unsolvable-05-1",
+      "kind": "unreviewed_version",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "unreviewed_version",
+      "provision": "tgb/par-43"
+    },
+    {
+      "case_id": "unsolvable-05-2",
+      "kind": "unreviewed_version",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "unreviewed_version",
+      "provision": "tgb/par-43"
+    },
+    {
+      "case_id": "unsolvable-06-1",
+      "kind": "unreviewed_rule",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "unreviewed_rule",
+      "provision": "tgb/par-44"
+    },
+    {
+      "case_id": "unsolvable-06-2",
+      "kind": "unreviewed_rule",
+      "direct": [],
+      "exceptions": [],
+      "reason_code": "unreviewed_rule",
+      "provision": "tgb/par-44"
+    }
+  ]
+}

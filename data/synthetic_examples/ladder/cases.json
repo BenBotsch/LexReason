@@ -1,0 +1,729 @@
+{
+  "schema": "dated-question@1",
+  "cases": [
+    {
+      "case_id": "version-01-1",
+      "family": "version-01",
+      "question": "Wird eine angefangene Stunde Mietzeit voll berechnet?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2011-12-31",
+        "delivery_date": "2011-12-31"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-01-2",
+      "family": "version-01",
+      "question": "Ich war nur siebzig Minuten auf dem See. Was muss ich bezahlen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2012-01-01",
+        "delivery_date": "2012-01-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-02-1",
+      "family": "version-02",
+      "question": "Für wen muss der Vermieter eine Schwimmweste bereithalten?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-08-10",
+        "delivery_date": "2019-08-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-02-2",
+      "family": "version-02",
+      "question": "Bekommen auch Erwachsene im Boot eine Rettungsweste?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2020-01-01",
+        "delivery_date": "2020-06-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-03-1",
+      "family": "version-03",
+      "question": "Wer reinigt das Boot nach der Rückgabe?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2011-06-01",
+        "delivery_date": "2011-06-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-03-2",
+      "family": "version-03",
+      "question": "Muss ich das nasse Boot selbst trocken machen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2014-06-01",
+        "delivery_date": "2014-06-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-04-1",
+      "family": "version-04",
+      "question": "Nach wie vielen Metern endet die Nähe des Ufers?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-12-31",
+        "delivery_date": "2019-12-31"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-04-2",
+      "family": "version-04",
+      "question": "Ab welcher Entfernung vom Land darf ich schneller treten?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-07-01",
+        "delivery_date": "2021-07-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-05-1",
+      "family": "version-05",
+      "question": "Welches Signal gibt der Mieter vor einer Brücke?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2005-05-05",
+        "delivery_date": "2005-05-05"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-05-2",
+      "family": "version-05",
+      "question": "Womit mache ich mich bemerkbar, bevor ich unter einer Brücke durchfahre?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2012-01-01",
+        "delivery_date": "2012-05-05"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-06-1",
+      "family": "version-06",
+      "question": "Wann verfällt eine Reservierung?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2018-07-07",
+        "delivery_date": "2018-07-07"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-06-2",
+      "family": "version-06",
+      "question": "Ich kam zwanzig Minuten zu spät zum vorbestellten Boot. Ist es weg?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2022-07-07",
+        "delivery_date": "2022-07-07"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-07-1",
+      "family": "version-07",
+      "question": "Wie lange gilt ein Gutschein?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2010-12-24",
+        "delivery_date": "2010-12-24"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-07-2",
+      "family": "version-07",
+      "question": "Mein Geschenk für eine Bootsfahrt ist zwei Jahre alt. Kann ich es noch einlösen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2013-12-24",
+        "delivery_date": "2013-12-24"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-08-1",
+      "family": "version-08",
+      "question": "Wie viel vom Entgelt erstattet der Vermieter bei Hagel während der Fahrt?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2016-04-01",
+        "delivery_date": "2016-04-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-08-2",
+      "family": "version-08",
+      "question": "Mitten auf dem See fielen Eiskörner vom Himmel. Bekomme ich Geld zurück?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2020-04-01",
+        "delivery_date": "2020-04-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-09-1",
+      "family": "version-09",
+      "question": "Muss der Mieter Kratzer am Rumpf ersetzen?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2019-12-30",
+        "delivery_date": "2020-03-15"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-09-2",
+      "family": "version-09",
+      "question": "Ich habe die Außenwand des Bootes aus Versehen zerschrammt. Hafte ich dafür?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2020-01-02",
+        "delivery_date": "2020-03-15"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-10-1",
+      "family": "version-10",
+      "question": "Was kostet den Dauermieter das Winterlager im Bootshaus?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2011-09-01",
+        "delivery_date": "2012-04-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-10-2",
+      "family": "version-10",
+      "question": "Kann mein Boot in der kalten Jahreszeit umsonst untergestellt werden?",
+      "jurisdiction": "DE",
+      "date_key": "delivery_date",
+      "facts": {
+        "contract_date": "2012-02-01",
+        "delivery_date": "2012-04-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-11-1",
+      "family": "version-11",
+      "question": "Wie schnell stellt der Vermieter ein Ersatzboot, wenn das Boot voll Wasser läuft?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2011-11-15",
+        "delivery_date": "2012-02-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-11-2",
+      "family": "version-11",
+      "question": "Unser Boot ist abgesoffen. Wie lange müssen wir auf ein anderes warten?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2012-01-15",
+        "delivery_date": "2012-02-10"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-12-1",
+      "family": "version-12",
+      "question": "Darf der Vermieter für ein Sonnendach einen Aufpreis verlangen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-10-01",
+        "delivery_date": "2020-07-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "version-12-2",
+      "family": "version-12",
+      "question": "Kostet es extra, wenn wir Schatten über den Sitzen haben wollen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2020-02-01",
+        "delivery_date": "2020-07-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-01-1",
+      "family": "exception-01",
+      "question": "Bis wann muss der Mieter das Boot an den Steg zurückbringen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-01-2",
+      "family": "exception-01",
+      "question": "Heute Nacht ist der Mond ganz rund. Dürfen wir nach Einbruch der Dunkelheit weiterfahren?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-02-1",
+      "family": "exception-02",
+      "question": "Kann der Vermieter von mir ein Pfand verlangen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-02-2",
+      "family": "exception-02",
+      "question": "Ich miete ständig hier. Muss ich trotzdem jedes Mal zehn Taler hinterlegen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-03-1",
+      "family": "exception-03",
+      "question": "Wie alt muss man sein, um ein Tretboot zu lenken?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2015-06-13",
+        "delivery_date": "2015-06-13"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-03-2",
+      "family": "exception-03",
+      "question": "Meine elfjährige Tochter ist mit ihrer Klasse am See. Darf sie ans Steuer?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2015-06-13",
+        "delivery_date": "2015-06-13"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-04-1",
+      "family": "exception-04",
+      "question": "Darf ich Tiere an Bord nehmen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-04-2",
+      "family": "exception-04",
+      "question": "Ich bin blind und werde von meinem Labrador geführt. Darf er mitfahren?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-05-1",
+      "family": "exception-05",
+      "question": "Ist das Befahren der Seerosenfelder erlaubt?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2015-06-13",
+        "delivery_date": "2015-06-13"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-05-2",
+      "family": "exception-05",
+      "question": "Wir haben gerade geheiratet und möchten für ein Foto in die Wasserpflanzen. Geht das?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2015-06-13",
+        "delivery_date": "2015-06-13"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-06-1",
+      "family": "exception-06",
+      "question": "Sind Essen und Getränke an Bord verboten?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-06-2",
+      "family": "exception-06",
+      "question": "Darf ich im Sommer belegte Brote mit ins Boot nehmen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-07-1",
+      "family": "exception-07",
+      "question": "Ist Musik auf dem Wasser erlaubt?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-07-2",
+      "family": "exception-07",
+      "question": "Dürfen wir bei der Feier am See ein Orchester auf ein Boot setzen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-08-1",
+      "family": "exception-08",
+      "question": "Wo darf das Boot anlegen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-08-2",
+      "family": "exception-08",
+      "question": "Es blitzt und donnert. Muss ich wirklich bis zum Vermieter zurückfahren?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-09-1",
+      "family": "exception-09",
+      "question": "Wie viele Personen dürfen in ein Tretboot einsteigen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-09-2",
+      "family": "exception-09",
+      "question": "Wir sind zu sechst und möchten das Boot mit dem Vogelkopf. Passt das?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-10-1",
+      "family": "exception-10",
+      "question": "Wie hoch ist das Entgelt für jede Stunde höchstens?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-10-2",
+      "family": "exception-10",
+      "question": "Am Ostermontag sollte ich neun Taler für eine Stunde zahlen. Ist das zu viel?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-11-1",
+      "family": "exception-11",
+      "question": "Darf ein Tretboot bei Nebel ablegen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-11-2",
+      "family": "exception-11",
+      "question": "Man sieht kaum die Hand vor Augen. Darf trotzdem jemand hinausfahren, um zu helfen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-12-1",
+      "family": "exception-12",
+      "question": "Darf man vom Tretboot aus angeln?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "exception-12-2",
+      "family": "exception-12",
+      "question": "Ich möchte auf dem See einen Hecht fangen. Ist das vom Boot aus möglich?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-06-12",
+        "delivery_date": "2021-06-12"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-01-1",
+      "family": "unsolvable-01",
+      "question": "Sind Wasserpistolen erlaubt?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": null,
+        "delivery_date": "2021-05-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-01-2",
+      "family": "unsolvable-01",
+      "question": "Dürfen wir uns auf dem See gegenseitig nass spritzen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": null,
+        "delivery_date": "2021-05-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-02-1",
+      "family": "unsolvable-02",
+      "question": "Darf der Mieter vom Boot aus ins Wasser springen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-12-31",
+        "delivery_date": "2019-12-31"
+      },
+      "disputed": [
+        "contract_date"
+      ]
+    },
+    {
+      "case_id": "unsolvable-02-2",
+      "family": "unsolvable-02",
+      "question": "Kann ich unterwegs eine Runde schwimmen gehen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-12-31",
+        "delivery_date": "2019-12-31"
+      },
+      "disputed": [
+        "contract_date"
+      ]
+    },
+    {
+      "case_id": "unsolvable-03-1",
+      "family": "unsolvable-03",
+      "question": "Darf der Mieter dem Boot einen eigenen Namen geben?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2005-08-01",
+        "delivery_date": "2005-08-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-03-2",
+      "family": "unsolvable-03",
+      "question": "Können wir unser Tretboot für den Nachmittag taufen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2005-08-01",
+        "delivery_date": "2005-08-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-04-1",
+      "family": "unsolvable-04",
+      "question": "Wie viel wiegt der Anker höchstens?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2008-08-01",
+        "delivery_date": "2008-08-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-04-2",
+      "family": "unsolvable-04",
+      "question": "Wie schwer darf das Eisen sein, das das Boot festhält?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2008-08-01",
+        "delivery_date": "2008-08-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-05-1",
+      "family": "unsolvable-05",
+      "question": "Darf das Lenkrad aus Kunststoff sein?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-08-01",
+        "delivery_date": "2021-08-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-05-2",
+      "family": "unsolvable-05",
+      "question": "Aus welchem Material muss das Steuer bestehen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2021-08-01",
+        "delivery_date": "2021-08-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-06-1",
+      "family": "unsolvable-06",
+      "question": "Wie viele Fender hängen an jeder Seite des Bootes?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-05-01",
+        "delivery_date": "2019-05-01"
+      },
+      "disputed": []
+    },
+    {
+      "case_id": "unsolvable-06-2",
+      "family": "unsolvable-06",
+      "question": "Wie viele Gummipuffer schützen das Boot beim Anstoßen?",
+      "jurisdiction": "DE",
+      "date_key": "contract_date",
+      "facts": {
+        "contract_date": "2019-05-01",
+        "delivery_date": "2019-05-01"
+      },
+      "disputed": []
+    }
+  ]
+}

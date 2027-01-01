@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "study_id": "lex-ret-006",
+  "protocol": "lex.retrieval@3",
+  "dataset": "lexreason-ladder@1",
+  "split": "lex-ladder-v1@1",
+  "variants": [
+    {
+      "id": "bm25",
+      "retriever": "ladder-bm25@1"
+    },
+    {
+      "id": "dense",
+      "retriever": "ladder-dense@1",
+      "index": "ladder-vectors@1"
+    },
+    {
+      "id": "fused",
+      "retriever": "ladder-rrf@1",
+      "index": "ladder-vectors@1"
+    },
+    {
+      "id": "temporal",
+      "retriever": "ladder-temporal@1",
+      "index": "ladder-vectors@1"
+    },
+    {
+      "id": "exceptions",
+      "retriever": "ladder-exceptions@1",
+      "index": "ladder-vectors@1"
+    }
+  ],
+  "fixed": {},
+  "seeds": [
+    17
+  ],
+  "primary": "exception_recall@1",
+  "resampling_unit": "family",
+  "failure_policy": "keep_in_denominator",
+  "network": "disabled"
+}

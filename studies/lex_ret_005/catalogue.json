@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "components": [
+    {
+      "id": "ladder-bm25",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_005.strategy:build",
+      "digest": "a502247c701524ed05ca2aa361e6875d1e5ccd6178c725dbf48d2b650c0ab914",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "ladder-dense",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_005.strategy:build",
+      "digest": "a502247c701524ed05ca2aa361e6875d1e5ccd6178c725dbf48d2b650c0ab914",
+      "params": {},
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "ladder-rrf",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_005.strategy:build",
+      "digest": "a502247c701524ed05ca2aa361e6875d1e5ccd6178c725dbf48d2b650c0ab914",
+      "params": {
+        "depth": 100,
+        "k": 60
+      },
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "ladder-temporal",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_005.strategy:build",
+      "digest": "a502247c701524ed05ca2aa361e6875d1e5ccd6178c725dbf48d2b650c0ab914",
+      "params": {
+        "depth": 100,
+        "k": 60
+      },
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "ladder-exceptions",
+      "version": 1,
+      "kind": "retriever",
+      "entrypoint": "studies.lex_ret_005.strategy:build",
+      "digest": "a502247c701524ed05ca2aa361e6875d1e5ccd6178c725dbf48d2b650c0ab914",
+      "params": {
+        "depth": 100,
+        "k": 60,
+        "max_edges": 2
+      },
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    },
+    {
+      "id": "ladder-vectors",
+      "version": 1,
+      "kind": "index",
+      "entrypoint": "lexreason.dense:Vectors",
+      "digest": "91c3dcd3fb10e07f4c47fbd61e7f7e37fd91f99a12ec37afc2c336924b46b1fe",
+      "params": {
+        "model": "BAAI/bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "manifest": "d2f866ea7467ee435b9b61bf30623ce1c19083dfd7a9faac77b844e456344b5d"
+      },
+      "capabilities": [
+        "offline"
+      ],
+      "license_ref": "MIT"
+    }
+  ],
+  "datasets": {
+    "lexreason-ladder@1": {
+      "id": "lexreason-ladder",
+      "revision": "1",
+      "sha256": "9f1cb06ee0a976bc07519dce651e3344a5bddbc3052da852457152c1cd058661",
+      "source_uri": "https://github.com/BenBotsch/LexReason",
+      "license_ref": "MIT",
+      "allowed_uses": [
+        "evaluation"
+      ],
+      "sensitivity": "public",
+      "group_key": "family",
+      "schema_rev": "dated-question@1"
+    }
+  },
+  "splits": {
+    "lex-ladder-v1@1": {
+      "id": "lex-ladder-v1",
+      "dataset_digest": "9f1cb06ee0a976bc07519dce651e3344a5bddbc3052da852457152c1cd058661",
+      "method": "by-question-type@1",
+      "seed": 0,
+      "partitions": {
+        "exceptions": [
+          "exception-01",
+          "exception-02",
+          "exception-03",
+          "exception-04",
+          "exception-05",
+          "exception-06",
+          "exception-07",
+          "exception-08",
+          "exception-09",
+          "exception-10",
+          "exception-11",
+          "exception-12"
+        ],
+        "unsolvable": [
+          "unsolvable-01",
+          "unsolvable-02",
+          "unsolvable-03",
+          "unsolvable-04",
+          "unsolvable-05",
+          "unsolvable-06"
+        ],
+        "versions": [
+          "version-01",
+          "version-02",
+          "version-03",
+          "version-04",
+          "version-05",
+          "version-06",
+          "version-07",
+          "version-08",
+          "version-09",
+          "version-10",
+          "version-11",
+          "version-12"
+        ]
+      },
+      "exclusions": [],
+      "digest": "806f08010fdc621cdb1f10c975ba37d91d125ca8ca62593eb6bb463242508c61"
+    }
+  },
+  "protocols": [],
+  "studies": [],
+  "runs": [],
+  "predictions": [],
+  "evidence": [],
+  "scores": [],
+  "artifacts": [],
+  "reviews": []
+}

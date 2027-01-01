@@ -22,9 +22,9 @@ The model does not assess a case, select the version of a norm or write text. A 
 
 ## Results
 
-The model was measured on two fictional laws only. On `qgb` with 40 questions, the dense search reached a Recall@5 of 0.967 against 0.750 of the keyword search, and the fusion reached 0.867. The [report](reports/dense-and-rrf-v1.md) contains all values with their intervals. They show the mechanics and no legal quality. The quality on real German law is unmeasured.
+The model was measured on three fictional laws only. On `qgb` with 40 questions, the dense search reached a Recall@5 of 0.967 against 0.750 of the keyword search, and the fusion reached 0.867. The [report](reports/dense-and-rrf-v1.md) contains all values with their intervals. The [report of the ladder](reports/retrieval-ladder-v1.md) contains the values on `tgb`, a law with several versions. They show the mechanics and no legal quality. The quality on real German law is unmeasured.
 
-The [record of the cost](reports/encoder-bge-m3.json) comes from one run on one computer. A unit took 0.21 seconds, a question 0.15 seconds, and the largest physical memory was 1.58 GB.
+The [record of the cost](reports/encoder-bge-m3.json) comes from one run on one computer. A unit took 0.21 seconds, a question 0.15 seconds, and the largest physical memory was 1.58 GB. The vectors of `tgb` have a [record](reports/encoder-bge-m3-ladder.json) of their own.
 
 ## Known limits
 
@@ -35,9 +35,10 @@ The [record of the cost](reports/encoder-bge-m3.json) comes from one run on one 
 
 ## Repeating the vectors
 
-The first command downloads 2.28 GB into the ignored folder `.sources`, and the second one compares new vectors with the committed ones. The studies and the tests need neither the model nor these packages.
+The first command downloads 2.28 GB into the ignored folder `.sources`, and the other ones compare new vectors with the committed ones. The studies and the tests need neither the model nor these packages.
 
 ```sh
 uv run --group embedding python scripts/embed.py fetch
 uv run --group embedding python scripts/embed.py check
+uv run --group embedding python scripts/embed.py check --target ladder
 ```

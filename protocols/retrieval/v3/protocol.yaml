@@ -1,0 +1,75 @@
+{
+  "id": "lex.retrieval",
+  "version": 3,
+  "task": "Rank the units of a law in the version that applies to a case, or abstain with a reason.",
+  "input_schema": "dated-question@1",
+  "label_schema": "ladder-label@1",
+  "metric_specs": [
+    {
+      "name": "applicable_version_accuracy",
+      "version": 2,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions with an applicable version, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    {
+      "name": "correct_abstention_rate",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions without a selectable version, including failed and answered ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    {
+      "name": "exception_recall",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions that need an exception, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    {
+      "name": "ndcg_at_10",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    },
+    {
+      "name": "recall_at_5",
+      "version": 1,
+      "unit": "1",
+      "direction": "higher",
+      "population": "All planned questions, including failed and abstained ones.",
+      "aggregation": "mean",
+      "missing_policy": "keep_in_denominator"
+    }
+  ],
+  "budget": {
+    "context_tokens": {
+      "value": 1000,
+      "unit": "1"
+    },
+    "context_units": {
+      "value": 5,
+      "unit": "1"
+    },
+    "ranking_units": {
+      "value": 10,
+      "unit": "1"
+    },
+    "wall_time": {
+      "value": 600,
+      "unit": "s"
+    }
+  },
+  "stop_rules": [
+    "Stop when a case reads data outside the split."
+  ]
+}

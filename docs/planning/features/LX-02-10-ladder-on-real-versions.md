@@ -63,3 +63,4 @@ The [definition of done](../definition-of-done.md) applies as well.
 ## History
 
 - 2027-01-01: Proposed while LX-02-03 was planned, because no reviewed version of a real provision exists. The feature stays an idea until the maintainer accepts [ADR-019](../../adr/ADR-019-temporal-selection-and-exceptions.md). No implementation and no measurement yet.
+- 2027-01-01: The maintainer accepted ADR-019, and [LX-02-03](LX-02-03-temporal-and-graph.md) built L0 to L4 on a fictional law. This feature stays an idea, because it still needs reviewed versions, questions and links. No implementation and no measurement yet.

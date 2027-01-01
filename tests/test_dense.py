@@ -201,19 +201,20 @@ def test_deviation_finds_another_vector(tmp_path: Path) -> None:
     assert embed.deviation(stored, moved, ["Frage"]) > embed.TOLERANCE
 
 
-def test_stored_vectors_cover_exactly_the_texts() -> None:
-    manifest = ModelManifest.load(MANIFEST)
-    vectors = Vectors.load(embed.VECTORS, manifest)
-    expected = {text for items in embed.texts() for text in items}
+@pytest.mark.parametrize("name", embed.TARGETS)
+def test_stored_vectors_cover_exactly_the_texts(name: str) -> None:
+    manifest, target = ModelManifest.load(MANIFEST), embed.TARGETS[name]
+    vectors = Vectors.load(target.vectors, manifest)
+    expected = {text for items in target.texts() for text in items}
     assert all(len(vectors[text]) == manifest.dimensions for text in expected)
-    index = json.loads((embed.VECTORS / "vectors.json").read_text(encoding="utf-8"))
+    index = json.loads((target.vectors / "vectors.json").read_text(encoding="utf-8"))
     assert len(index["texts"]) == len(expected)
-    assert json.loads(embed.COST.read_text(encoding="utf-8"))["model"] == manifest.digest
+    assert json.loads(target.cost.read_text(encoding="utf-8"))["model"] == manifest.digest
 
 
 def test_package_needs_no_model_library() -> None:
     code = (
-        "import sys, lexreason.dense, studies.lex_ret_003.lab, studies.lex_ret_004.lab;"
+        "import sys, lexreason.dense, studies.lex_ret_004.lab, studies.lex_ret_007.lab;"
         "sys.exit(bool({'onnxruntime', 'tokenizers', 'numpy'} & set(sys.modules)))"
     )
     subprocess.run([sys.executable, "-c", code], cwd=ROOT, check=True)
